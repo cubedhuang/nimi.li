@@ -30,7 +30,10 @@ export async function handle({ event, resolve }) {
 		throw redirect(302, url.href);
 	}
 
+	event.locals.serverTimings = [];
+
 	const languages = await getLanguages(event);
+	event.locals.languages = languages;
 
 	let cookieLang = event.cookies.get('lang');
 	if (cookieLang !== undefined && !Object.hasOwn(languages, cookieLang)) {
@@ -56,8 +59,15 @@ export async function handle({ event, resolve }) {
 	const settings = createSettings(settingsCookie);
 
 	// crazy hack to get the attributes onto the html
-	return resolve(event, {
+	const response = await resolve(event, {
 		transformPageChunk: ({ html }) =>
 			html.replace('<html', `<html ${htmlAppearanceAttributes(settings)}`)
 	});
+
+	const { serverTimings } = event.locals;
+	if (serverTimings.length) {
+		response.headers.set('Server-Timing', serverTimings.join(', '));
+	}
+
+	return response;
 }

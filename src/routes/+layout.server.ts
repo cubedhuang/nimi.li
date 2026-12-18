@@ -1,12 +1,9 @@
-import { getLanguages } from '#lib/server/fetch.js';
 import { SETTINGS_COOKIE } from '#lib/settings/index.js';
 
-export async function load({ cookies, fetch, locals }) {
-	const languages = await getLanguages({ fetch });
-
+export function load({ cookies, locals }) {
 	return {
 		lang: locals.lang,
-		languages,
+		languages: locals.languages,
 		settingsCookie: cookies.get(SETTINGS_COOKIE)
 	};
 }

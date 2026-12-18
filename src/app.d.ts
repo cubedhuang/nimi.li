@@ -4,6 +4,8 @@
 declare namespace App {
 	interface Locals {
 		lang: string;
+		languages: import('@kulupu-linku/sona').Languages;
+		serverTimings: string[];
 	}
 
 	// interface PageData {}
