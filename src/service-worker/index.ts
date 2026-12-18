@@ -5,13 +5,9 @@ import { self } from '$app/service-worker';
 
 const CACHE = `cache-${version}`;
 const GLYPH_CACHE = 'glyphs';
-const PRECACHE_FILES = assets
+const ASSETS: string[] = [...immutable, ...assets]
 	.map((asset) => resolve(asset.path as string))
-	.filter((file) => !file.includes('/fonts/'));
-const ASSETS: string[] = [
-	...immutable.map((asset) => resolve(asset.path)),
-	...PRECACHE_FILES
-];
+	.filter((file) => !/\.woff2?$/.test(file));
 
 const GLYPH_ORIGIN = 'https://raw.githubusercontent.com';
 const GLYPH_PATH_PREFIX = '/lipu-linku/ijo/';
