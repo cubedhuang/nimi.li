@@ -69,6 +69,7 @@
 <a
 	id={signData.id}
 	href={resolve('/[nimi]', { nimi: signData.words[0].id })}
+	data-sveltekit-preload-data="off"
 	onclick={(e) => {
 		e.preventDefault();
 		onclick?.();

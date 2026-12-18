@@ -26,6 +26,7 @@
 
 <a
 	href={resolve('/[nimi]', { nimi: word.id })}
+	data-sveltekit-preload-data="off"
 	onclick={(e) => {
 		e.preventDefault();
 		if (onclick) {

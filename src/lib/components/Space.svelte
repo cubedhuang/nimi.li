@@ -11,6 +11,7 @@
 
 <a
 	{href}
+	data-sveltekit-preload-data="off"
 	class={[
 		'relative interactable overflow-hidden p-4 text-left transition',
 		className ?? 'hover:scale-[1.02]'
