@@ -29,11 +29,7 @@ export type ListWord = Pick<
 	| 'translations'
 	| 'usage_category'
 	| 'usage'
-> & {
-	// terms for searching
-	ku_search?: string[];
-	pu_search?: string;
-};
+>;
 
 export type ListGlyph = Pick<Glyph, 'id' | 'word_id' | 'usage_category'>;
 

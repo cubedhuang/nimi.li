@@ -106,7 +106,7 @@
 	// TODO: restore missing definitions alert
 
 	const sortedWords = $derived(genericFilteredWords.toSorted(genericSorter));
-	const filteredWords = $derived(filter(sortedWords, search));
+	const filteredWords = $derived(filter(sortedWords, search, details, lang));
 </script>
 
 <Search

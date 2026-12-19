@@ -3,10 +3,10 @@ import type { Glyph, Word } from '@kulupu-linku/sona';
 import { RECOGNITION_PERIOD } from '#lib/util.js';
 import type { ListGlyph, ListWord } from '#lib/types.js';
 
-export function toListWord(word: Word, lang: string): ListWord {
+export function toListWord(word: Word): ListWord {
 	const recognition = word.usage[RECOGNITION_PERIOD];
 
-	const listWord: ListWord = {
+	return {
 		id: word.id,
 		word: word.word,
 		author: word.author,
@@ -24,18 +24,6 @@ export function toListWord(word: Word, lang: string): ListWord {
 				? {}
 				: { [RECOGNITION_PERIOD]: recognition }
 	};
-
-	if (word.ku_data) {
-		listWord.ku_search = Object.keys(word.ku_data);
-	}
-
-	if (word.pu_verbatim) {
-		listWord.pu_search =
-			word.pu_verbatim[lang as keyof typeof word.pu_verbatim] ??
-			word.pu_verbatim.en;
-	}
-
-	return listWord;
 }
 
 export function toListGlyph(glyph: Glyph): ListGlyph {

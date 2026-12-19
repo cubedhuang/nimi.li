@@ -12,10 +12,7 @@ export async function load({ fetch, locals }) {
 
 	return {
 		words: Object.fromEntries(
-			Object.entries(words).map(([id, word]) => [
-				id,
-				toListWord(word, locals.lang)
-			])
+			Object.entries(words).map(([id, word]) => [id, toListWord(word)])
 		),
 		glyphs: Object.groupBy(
 			Object.values(glyphs)

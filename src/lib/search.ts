@@ -1,10 +1,15 @@
 import { distance } from 'fastest-levenshtein';
 
-import type { ListWord } from './types';
+import type { ListWord, WordDetail } from './types';
 
 import { getUcsur, normalize } from './util';
 
-export function filter(words: ListWord[], search: string) {
+export function filter(
+	words: ListWord[],
+	search: string,
+	details: Record<string, WordDetail>,
+	lang: string
+) {
 	search = normalize(search);
 
 	if (!search) {
@@ -12,7 +17,14 @@ export function filter(words: ListWord[], search: string) {
 	}
 
 	return words
-		.map((word) => [word, scoreSearch(word, search)] as const)
+		.map(
+			(word) =>
+				[
+					word,
+					scoreSearch(word, search) +
+						scoreDetail(details[word.id], search, lang)
+				] as const
+		)
 		.filter(([, score]) => score > 0)
 		.sort((a, b) => b[1] - a[1])
 		.map(([word]) => word);
@@ -60,14 +72,6 @@ export function scoreSearch(word: ListWord, search: string) {
 		scoreMatch(word.source_language, search) * 20 +
 		scoreMatch(word.author, search) * 20;
 
-	if (word.pu_search) {
-		score += scoreMatch(word.pu_search, search) * 50;
-	}
-
-	if (word.ku_search) {
-		score += scoreMatch(word.ku_search, search) * 10;
-	}
-
 	if (translation.etymology) {
 		score += scoreMatch(translation.etymology, search) * 20;
 	}
@@ -77,4 +81,17 @@ export function scoreSearch(word: ListWord, search: string) {
 	}
 
 	return score;
+}
+
+function scoreDetail(
+	detail: WordDetail | undefined,
+	search: string,
+	lang: string
+) {
+	const pu = detail?.pu_verbatim;
+
+	return (
+		scoreMatch(pu?.[lang as keyof typeof pu] ?? pu?.en, search) * 50 +
+		scoreMatch(Object.keys(detail?.ku_data ?? {}), search) * 10
+	);
 }
