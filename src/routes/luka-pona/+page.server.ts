@@ -5,7 +5,7 @@ import {
 } from '#lib/server/fetch.js';
 import type { SignData } from '#lib/types.js';
 
-export async function load({ fetch, locals, setHeaders }) {
+export async function load({ fetch, locals }) {
 	const [words, sandbox, lukaPona] = await Promise.all([
 		getWords({ fetch, lang: locals.lang }),
 		getSandboxWords({ fetch, lang: locals.lang }),
@@ -28,8 +28,6 @@ export async function load({ fetch, locals, setHeaders }) {
 			};
 		}
 	}
-
-	setHeaders({ 'Cache-Control': 's-maxage=3600' });
 
 	return {
 		signs: Object.values(signs).sort((a, b) =>

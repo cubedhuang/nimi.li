@@ -9,7 +9,7 @@ import {
 import { getOwn, getWordRecognition } from '#lib/util.js';
 import type { WordDetail } from '#lib/types.js';
 
-export async function GET({ fetch, locals, params, setHeaders }) {
+export async function GET({ fetch, locals, params }) {
 	const { id } = params;
 
 	const [words, glyphs, sandboxGlyphs, lipamanka] = await Promise.all([
@@ -26,8 +26,6 @@ export async function GET({ fetch, locals, params, setHeaders }) {
 	if (!word) {
 		error(404, 'Word not found');
 	}
-
-	setHeaders({ 'Cache-Control': 's-maxage=3600' });
 
 	return Response.json({
 		word,

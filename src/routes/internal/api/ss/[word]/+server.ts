@@ -35,7 +35,6 @@ export async function GET({ fetch, params, setHeaders }) {
 	const pngBuffer = await removeWhiteBackground(arrayBuffer);
 
 	setHeaders({
-		'Cache-Control': 's-maxage=31536000',
 		'Content-Type': 'image/png'
 	});
 

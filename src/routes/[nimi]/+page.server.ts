@@ -10,7 +10,7 @@ import {
 import { combinedWordSort, getOwn, getWordRecognition } from '#lib/util.js';
 import { distance } from 'fastest-levenshtein';
 
-export async function load({ fetch, locals, params, setHeaders }) {
+export async function load({ fetch, locals, params }) {
 	const [wordData, glyphs, sandboxGlyphs, lukaPona, lipamanka] =
 		await Promise.all([
 			getWords({ fetch, lang: locals.lang }),
@@ -38,7 +38,6 @@ export async function load({ fetch, locals, params, setHeaders }) {
 
 		if (sandboxWord) {
 			const index = sandboxWords.indexOf(sandboxWord);
-			setHeaders({ 'Cache-Control': 's-maxage=3600' });
 
 			return {
 				word: sandboxWord,
@@ -74,8 +73,6 @@ export async function load({ fetch, locals, params, setHeaders }) {
 
 	const sortedWords = words.sort(combinedWordSort);
 	const index = sortedWords.indexOf(word);
-
-	setHeaders({ 'Cache-Control': 's-maxage=3600' });
 
 	return {
 		word,

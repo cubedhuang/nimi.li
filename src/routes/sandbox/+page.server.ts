@@ -8,15 +8,13 @@ import { toListGlyph, toListWord } from '#lib/server/project.js';
 import { getWordRecognition } from '#lib/util.js';
 import type { ListGlyph } from '#lib/types.js';
 
-export async function load({ fetch, locals, setHeaders }) {
+export async function load({ fetch, locals }) {
 	const [words, glyphs, sandboxGlyphs, languages] = await Promise.all([
 		getSandboxWords({ fetch, lang: locals.lang }),
 		getGlyphs({ fetch, lang: locals.lang }),
 		getSandboxGlyphs({ fetch, lang: locals.lang }),
 		getLanguages({ fetch })
 	]);
-
-	setHeaders({ 'Cache-Control': 's-maxage=3600' });
 
 	return {
 		words: Object.fromEntries(
