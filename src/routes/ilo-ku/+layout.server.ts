@@ -1,7 +1,5 @@
-import { getKu } from '#lib/server/fetch.js';
+import { ku } from '#lib/server/ku.js';
 
-export async function load({ fetch }) {
-	return {
-		phrases: await getKu({ fetch })
-	};
+export function load() {
+	return { phrases: ku };
 }

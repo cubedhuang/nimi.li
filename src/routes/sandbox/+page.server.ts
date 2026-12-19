@@ -1,6 +1,5 @@
 import {
 	getGlyphs,
-	getLanguages,
 	getSandboxGlyphs,
 	getSandboxWords
 } from '#lib/server/fetch.js';
@@ -9,11 +8,10 @@ import { getWordRecognition } from '#lib/util.js';
 import type { ListGlyph } from '#lib/types.js';
 
 export async function load({ fetch, locals }) {
-	const [words, glyphs, sandboxGlyphs, languages] = await Promise.all([
+	const [words, glyphs, sandboxGlyphs] = await Promise.all([
 		getSandboxWords({ fetch, lang: locals.lang }),
 		getGlyphs({ fetch, lang: locals.lang }),
-		getSandboxGlyphs({ fetch, lang: locals.lang }),
-		getLanguages({ fetch })
+		getSandboxGlyphs({ fetch, lang: locals.lang })
 	]);
 
 	return {
@@ -31,7 +29,6 @@ export async function load({ fetch, locals }) {
 				.map(toListGlyph),
 			(glyph) => glyph.word_id
 			// typescript is evil and groupBy gives a Partial<...>
-		) as Record<string, ListGlyph[]>,
-		languages
+		) as Record<string, ListGlyph[]>
 	};
 }

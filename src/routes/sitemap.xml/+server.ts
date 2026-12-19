@@ -1,14 +1,12 @@
 import type { Word } from '@kulupu-linku/sona';
 import type { UsageCategory } from '@kulupu-linku/sona/utils';
-import { getKu, getWords } from '#lib/server/fetch.js';
+import { getWords } from '#lib/server/fetch.js';
+import { ku } from '#lib/server/ku.js';
 
 export async function GET({ fetch }) {
-	const [words, compounds] = await Promise.all([
-		getWords({ fetch, lang: 'en' }),
-		getKu({ fetch })
-	]);
+	const words = await getWords({ fetch, lang: 'en' });
 
-	return new Response(render(Object.values(words), Object.keys(compounds)), {
+	return new Response(render(Object.values(words), Object.keys(ku)), {
 		headers: {
 			'Content-Type': 'application/xml'
 		}

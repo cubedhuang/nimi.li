@@ -1,0 +1,5988 @@
+{
+	"a": {
+		"compound": "a",
+		"uses": {
+			"ah": 94,
+			"oh": 93,
+			"ha": 83,
+			"ooh": 80,
+			"uh": 73,
+			"gosh": 73,
+			"whoa": 69,
+			"wow": 61,
+			"um": 47,
+			"huh": 44,
+			"uh-huh": 39,
+			"quite": 29,
+			"gasp": 28,
+			"really": 27,
+			"mm-hmm": 27,
+			"hmm": 27,
+			"sigh": 27
+		},
+		"glyphs": ["a"]
+	},
+	"akesi": {
+		"compound": "akesi",
+		"uses": {
+			"reptile": 96,
+			"frog": 56
+		},
+		"glyphs": ["akesi"]
+	},
+	"akesi kiwen": {
+		"compound": "akesi kiwen",
+		"uses": {
+			"turtle": 42
+		}
+	},
+	"akesi linja": {
+		"compound": "akesi linja",
+		"uses": {
+			"snake": 75
+		}
+	},
+	"akesi seli": {
+		"compound": "akesi seli",
+		"uses": {
+			"dragon": 50
+		}
+	},
+	"ala": {
+		"compound": "ala",
+		"uses": {
+			"none": 100,
+			"not": 100,
+			"zero": 100,
+			"no": 94,
+			"nothing": 81,
+			"neither": 60,
+			"nor": 30,
+			"hardly": 28
+		},
+		"glyphs": ["ala"]
+	},
+	"alasa": {
+		"compound": "alasa",
+		"uses": {
+			"hunt": 100,
+			"hunting": 87,
+			"search": 75,
+			"pursuit": 75,
+			"pursue": 74,
+			"gather": 61,
+			"finding": 58,
+			"seek": 56,
+			"explore": 44,
+			"chase": 39,
+			"locate": 38,
+			"try": 36,
+			"collect": 33,
+			"quest": 33,
+			"catch": 26
+		},
+		"glyphs": ["alasa"]
+	},
+	"alasa kala": {
+		"compound": "alasa kala",
+		"uses": {
+			"fishing": 53
+		}
+	},
+	"ale": {
+		"compound": "ale",
+		"uses": {
+			"every": 80,
+			"everything": 77,
+			"all": 68,
+			"entire": 64,
+			"universal": 60,
+			"completely": 58,
+			"total": 53,
+			"entirely": 50,
+			"universe": 50,
+			"altogether": 44,
+			"comprehensive": 42,
+			"full": 36,
+			"totally": 35,
+			"each": 33,
+			"fully": 32,
+			"any": 30,
+			"thoroughly": 30,
+			"absolute": 29,
+			"general": 27,
+			"countless": 27,
+			"complete": 26,
+			"whole": 25,
+			"hundred": 21
+		},
+		"glyphs": ["ale"]
+	},
+	"ale la": {
+		"compound": "ale la",
+		"uses": {
+			"overall": 80
+		}
+	},
+	"anpa": {
+		"compound": "anpa",
+		"uses": {
+			"down": 96,
+			"bottom": 79,
+			"lower": 70,
+			"defeat": 58,
+			"below": 58,
+			"beneath": 57,
+			"under": 35,
+			"bow": 30,
+			"underlying": 25
+		},
+		"glyphs": ["anpa"]
+	},
+	"ante": {
+		"compound": "ante",
+		"uses": {
+			"changing": 100,
+			"other": 100,
+			"different": 100,
+			"alter": 94,
+			"modify": 90,
+			"alternative": 76,
+			"change": 75,
+			"convert": 75,
+			"edit": 73,
+			"difference": 71,
+			"transformation": 70,
+			"distinct": 69,
+			"differently": 69,
+			"vary": 67,
+			"transform": 60,
+			"variation": 60,
+			"contrast": 55,
+			"distinction": 55,
+			"replace": 50,
+			"switch": 50,
+			"another": 47,
+			"else": 47,
+			"conversion": 46,
+			"adjustment": 42,
+			"adapt": 40,
+			"affect": 40,
+			"distinguish": 37,
+			"adjust": 37,
+			"amendment": 36,
+			"transition": 33,
+			"opposed": 33,
+			"unlike": 33,
+			"separate": 30,
+			"counterpart": 29,
+			"diversity": 26,
+			"shift": 25,
+			"adaptation": 25
+		},
+		"glyphs": ["ante"]
+	},
+	"ante la": {
+		"compound": "ante la",
+		"uses": {
+			"otherwise": 70
+		}
+	},
+	"anu": {
+		"compound": "anu",
+		"uses": {
+			"or": 100,
+			"whether": 60,
+			"choice": 47,
+			"selection": 36,
+			"decide": 31,
+			"either": 31,
+			"select": 31
+		},
+		"glyphs": ["anu"]
+	},
+	"awen": {
+		"compound": "awen",
+		"uses": {
+			"wait": 100,
+			"await": 100,
+			"stay": 100,
+			"preserve": 90,
+			"remain": 84,
+			"sustain": 83,
+			"retain": 79,
+			"defend": 76,
+			"endure": 75,
+			"continued": 74,
+			"continue": 73,
+			"secure": 72,
+			"continuing": 71,
+			"save": 70,
+			"protect": 67,
+			"keep": 61,
+			"still": 60,
+			"reserve": 58,
+			"protection": 56,
+			"remaining": 56,
+			"continuous": 55,
+			"stability": 55,
+			"maintain": 54,
+			"safe": 53,
+			"security": 50,
+			"stable": 50,
+			"protective": 45,
+			"constant": 45,
+			"defence": 44,
+			"left (remaining)": 42,
+			"defensive": 40,
+			"maintenance": 40,
+			"rescue": 40,
+			"stand": 37,
+			"standing": 36,
+			"steady": 35,
+			"pause": 33,
+			"custody": 33,
+			"safely": 31,
+			"saving": 30,
+			"guard": 30,
+			"reservation": 30,
+			"suspend": 29,
+			"hang": 27,
+			"ongoing": 27,
+			"hesitate": 27,
+			"safety": 27,
+			"delay": 25,
+			"conservation": 25
+		},
+		"glyphs": ["awen"]
+	},
+	"awen sona": {
+		"compound": "awen sona",
+		"uses": {
+			"remember": 45
+		}
+	},
+	"en": {
+		"compound": "en",
+		"uses": {
+			"and": 50,
+			"plus": 50
+		},
+		"glyphs": ["en"]
+	},
+	"epiku": {
+		"compound": "epiku",
+		"uses": {
+			"epic": 50,
+			"awesome": 29,
+			"amazing": 28
+		},
+		"glyphs": ["epiku"]
+	},
+	"esun": {
+		"compound": "esun",
+		"uses": {
+			"trading": 91,
+			"trade": 88,
+			"shopping": 88,
+			"deal": 75,
+			"commerce": 69,
+			"sales": 67,
+			"purchase": 67,
+			"buy": 65,
+			"transaction": 64,
+			"market": 62,
+			"sale": 60,
+			"exchange": 58,
+			"sell": 57,
+			"retail": 56,
+			"business": 48,
+			"shop": 46,
+			"store": 36,
+			"commercial": 36,
+			"financial": 29,
+			"enterprise": 27,
+			"economy": 25,
+			"franchise": 25
+		},
+		"glyphs": ["esun"]
+	},
+	"ijo": {
+		"compound": "ijo",
+		"uses": {
+			"item": 100,
+			"something": 100,
+			"object": 100,
+			"stuff": 100,
+			"thing": 100,
+			"entity": 82,
+			"phenomenon": 67,
+			"material": 63,
+			"matter (n)": 62,
+			"substance": 53,
+			"anything": 50,
+			"element": 38,
+			"asset": 33,
+			"being": 33,
+			"chemical": 32,
+			"subject": 30,
+			"product": 29,
+			"stock": 27,
+			"example": 25
+		},
+		"glyphs": ["ijo"]
+	},
+	"ijo esun": {
+		"compound": "ijo esun",
+		"uses": {
+			"commodity": 44
+		},
+		"glyphs": ["ijo-esun"]
+	},
+	"ijo pana": {
+		"compound": "ijo pana",
+		"uses": {
+			"gift": 43
+		},
+		"glyphs": ["ijo-pana"]
+	},
+	"ike": {
+		"compound": "ike",
+		"uses": {
+			"bad": 100,
+			"harsh": 82,
+			"badly": 81,
+			"mean (adj)": 77,
+			"evil": 75,
+			"negative": 73,
+			"problem": 70,
+			"horrible": 67,
+			"terrible": 61,
+			"unfortunate": 60,
+			"poorly": 59,
+			"offensive": 57,
+			"awful": 55,
+			"trouble": 53,
+			"tragic": 50,
+			"cruel": 46,
+			"wrong": 43,
+			"complexity": 42,
+			"issue": 42,
+			"inappropriate": 42,
+			"unfair": 40,
+			"awkward": 40,
+			"complicated": 39,
+			"vice": 36,
+			"hostile": 33,
+			"difficulty": 31,
+			"nasty": 31,
+			"corruption": 30,
+			"corrupt": 30,
+			"hard (difficult)": 29,
+			"harm": 29,
+			"complex": 29,
+			"danger": 29,
+			"cursed": 29,
+			"challenging": 29,
+			"toxic": 27,
+			"chaos": 27,
+			"difficult": 27,
+			"disorder": 26
+		},
+		"glyphs": ["ike"]
+	},
+	"ike la": {
+		"compound": "ike la",
+		"uses": {
+			"unfortunately": 58,
+			"sadly": 47
+		}
+	},
+	"ike lukin": {
+		"compound": "ike lukin",
+		"uses": {
+			"ugly": 58
+		},
+		"glyphs": ["ike-lukin"]
+	},
+	"ilo": {
+		"compound": "ilo",
+		"uses": {
+			"tool": 100,
+			"device": 95,
+			"equipment": 85,
+			"machine": 84,
+			"app": 73,
+			"hardware": 64,
+			"robot": 59,
+			"technological": 53,
+			"mechanical": 52,
+			"gear": 50,
+			"tech": 47,
+			"mechanism": 46,
+			"technical": 43,
+			"software": 43,
+			"utility": 40,
+			"instrument": 31,
+			"application": 30,
+			"technology": 29,
+			"computer": 26
+		},
+		"glyphs": ["ilo"]
+	},
+	"ilo kalama": {
+		"compound": "ilo kalama",
+		"uses": {
+			"radio": 64,
+			"bell": 42
+		}
+	},
+	"ilo kipisi": {
+		"compound": "ilo kipisi",
+		"uses": {
+			"knife": 63
+		},
+		"glyphs": ["ilo-kipisi"]
+	},
+	"ilo moku": {
+		"compound": "ilo moku",
+		"uses": {
+			"fork": 87
+		}
+	},
+	"ilo musi": {
+		"compound": "ilo musi",
+		"uses": {
+			"toy": 80
+		},
+		"glyphs": ["ilo-musi"]
+	},
+	"ilo open": {
+		"compound": "ilo open",
+		"uses": {
+			"key": 80
+		},
+		"glyphs": ["ilo-open"]
+	},
+	"ilo pi sitelen tawa": {
+		"compound": "ilo pi sitelen tawa",
+		"uses": {
+			"television": 47
+		}
+	},
+	"ilo sitelen": {
+		"compound": "ilo sitelen",
+		"uses": {
+			"pen": 62,
+			"camera": 59
+		}
+	},
+	"ilo sona": {
+		"compound": "ilo sona",
+		"uses": {
+			"computer": 58
+		}
+	},
+	"ilo suno": {
+		"compound": "ilo suno",
+		"uses": {
+			"lamp": 64
+		},
+		"glyphs": ["ilo-suno"]
+	},
+	"ilo tawa": {
+		"compound": "ilo tawa",
+		"uses": {
+			"motor": 53
+		}
+	},
+	"ilo tenpo": {
+		"compound": "ilo tenpo",
+		"uses": {
+			"clock": 92
+		}
+	},
+	"ilo tenpo suno": {
+		"compound": "ilo tenpo suno",
+		"uses": {
+			"sundial": 72
+		}
+	},
+	"ilo toki": {
+		"compound": "ilo toki",
+		"uses": {
+			"telephone": 100,
+			"phone": 90
+		},
+		"glyphs": ["ilo-toki"]
+	},
+	"ilo utala": {
+		"compound": "ilo utala",
+		"uses": {
+			"weapon": 68
+		}
+	},
+	"insa": {
+		"compound": "insa",
+		"uses": {
+			"internal": 100,
+			"inner": 100,
+			"interior": 93,
+			"centre": 91,
+			"guts": 71,
+			"core": 67,
+			"central": 60,
+			"inside": 58,
+			"middle": 56,
+			"belly": 54,
+			"stomach": 41,
+			"internal organ": 38,
+			"within": 35,
+			"insert": 31,
+			"content": 27,
+			"amid": 27,
+			"between": 27
+		},
+		"glyphs": ["insa"]
+	},
+	"insa pi ma tomo": {
+		"compound": "insa pi ma tomo",
+		"uses": {
+			"downtown": 47
+		}
+	},
+	"jaki": {
+		"compound": "jaki",
+		"uses": {
+			"dirty": 93,
+			"trash": 89,
+			"gross": 87,
+			"garbage": 86,
+			"mess": 82,
+			"disgusting": 79,
+			"junk": 75,
+			"bacteria": 67,
+			"nasty": 62,
+			"crap": 47,
+			"waste": 47,
+			"toxic": 47,
+			"infection": 44,
+			"disease": 37,
+			"shit": 33,
+			"virus": 30,
+			"pollution": 27,
+			"bullshit": 27,
+			"illness": 20
+		},
+		"glyphs": ["jaki"]
+	},
+	"jaki ala": {
+		"compound": "jaki ala",
+		"uses": {
+			"clean": 80
+		}
+	},
+	"jan": {
+		"compound": "jan",
+		"uses": {
+			"person": 100,
+			"human": 93,
+			"people": 82,
+			"anybody": 62,
+			"dude": 61,
+			"anyone": 56,
+			"somebody": 50,
+			"character": 50,
+			"guy": 43,
+			"being": 42,
+			"individual": 31,
+			"civilian": 30,
+			"whoever": 30,
+			"citizen": 30,
+			"participant": 29,
+			"Hominidae": 27,
+			"personal": 27
+		},
+		"glyphs": ["jan"]
+	},
+	"jan ala": {
+		"compound": "jan ala",
+		"uses": {
+			"nobody": 90
+		},
+		"glyphs": ["jan-ala"]
+	},
+	"jan alasa": {
+		"compound": "jan alasa",
+		"uses": {
+			"hunter": 94
+		},
+		"glyphs": ["jan-alasa"]
+	},
+	"jan ale": {
+		"compound": "jan ale",
+		"uses": {
+			"everybody": 100,
+			"everyone": 79,
+			"humanity": 50
+		},
+		"glyphs": ["jan-ale"]
+	},
+	"jan awen": {
+		"compound": "jan awen",
+		"uses": {
+			"defender": 57,
+			"guard": 50,
+			"defendant": 41
+		}
+	},
+	"jan esun": {
+		"compound": "jan esun",
+		"uses": {
+			"vendor": 73,
+			"businessperson": 69,
+			"retailer": 55,
+			"customer": 53,
+			"consumer": 41
+		}
+	},
+	"jan ike": {
+		"compound": "jan ike",
+		"uses": {
+			"offender": 62,
+			"asshole": 60,
+			"enemy": 57
+		},
+		"glyphs": ["jan-ike"]
+	},
+	"jan jo": {
+		"compound": "jan jo",
+		"uses": {
+			"owner": 53
+		}
+	},
+	"jan kama": {
+		"compound": "jan kama",
+		"uses": {
+			"visitor": 63
+		}
+	},
+	"jan kepeken": {
+		"compound": "jan kepeken",
+		"uses": {
+			"user": 83
+		}
+	},
+	"jan kulupu": {
+		"compound": "jan kulupu",
+		"uses": {
+			"member": 50
+		},
+		"glyphs": ["jan-kulupu"]
+	},
+	"jan kute": {
+		"compound": "jan kute",
+		"uses": {
+			"listener": 95,
+			"audience": 41
+		}
+	},
+	"jan lawa": {
+		"compound": "jan lawa",
+		"uses": {
+			"boss": 94,
+			"administrator": 92,
+			"leader": 91,
+			"supervisor": 87,
+			"chief": 86,
+			"commander": 86,
+			"manager": 86,
+			"captain": 82,
+			"master": 80,
+			"chairman": 80,
+			"director": 71,
+			"president": 70,
+			"governor": 70,
+			"minister": 67,
+			"officer": 60,
+			"emperor": 57,
+			"congressman": 56,
+			"senator": 55,
+			"king": 54,
+			"employer": 50,
+			"sheriff": 48,
+			"coordinator": 44,
+			"mayor": 43,
+			"lawmaker": 42,
+			"politician": 42
+		},
+		"glyphs": ["jan-lawa"]
+	},
+	"jan lili": {
+		"compound": "jan lili",
+		"uses": {
+			"child": 60,
+			"baby": 45
+		},
+		"glyphs": ["jan-lili"]
+	},
+	"jan lukin": {
+		"compound": "jan lukin",
+		"uses": {
+			"viewer": 85,
+			"observer": 81,
+			"witness": 64,
+			"inspector": 56,
+			"reader": 44
+		}
+	},
+	"jan ma": {
+		"compound": "jan ma",
+		"uses": {
+			"citizen": 50
+		}
+	},
+	"jan mani": {
+		"compound": "jan mani",
+		"uses": {
+			"banker": 75
+		}
+	},
+	"jan moku": {
+		"compound": "jan moku",
+		"uses": {
+			"eater": 73,
+			"chef": 43
+		}
+	},
+	"jan moli": {
+		"compound": "jan moli",
+		"uses": {
+			"dead person": 100,
+			"killer": 60
+		}
+	},
+	"jan musi": {
+		"compound": "jan musi",
+		"uses": {
+			"player": 81,
+			"performer": 50,
+			"actor": 43
+		}
+	},
+	"jan olin": {
+		"compound": "jan olin",
+		"uses": {
+			"lover": 83,
+			"spouse": 70,
+			"sweetheart": 58,
+			"beloved": 55,
+			"wife": 50
+		},
+		"glyphs": ["jan-olin", "jan-olin2"]
+	},
+	"jan pali": {
+		"compound": "jan pali",
+		"uses": {
+			"worker": 93,
+			"maker": 86,
+			"employee": 85,
+			"producer": 73,
+			"developer": 69,
+			"participant": 52,
+			"practitioner": 50,
+			"manufacturer": 47,
+			"personnel": 43,
+			"creator": 41,
+			"contractor": 41
+		},
+		"glyphs": ["jan-pali"]
+	},
+	"jan pana": {
+		"compound": "jan pana",
+		"uses": {
+			"provider": 90,
+			"donor": 89,
+			"dealer": 45
+		}
+	},
+	"jan pi alasa sona": {
+		"compound": "jan pi alasa sona",
+		"uses": {
+			"researcher": 60,
+			"detective": 42
+		}
+	},
+	"jan pi kalama musi": {
+		"compound": "jan pi kalama musi",
+		"uses": {
+			"musician": 42
+		}
+	},
+	"jan pi kama jo": {
+		"compound": "jan pi kama jo",
+		"uses": {
+			"receiver": 80,
+			"recipient": 79
+		}
+	},
+	"jan pi kama sona": {
+		"compound": "jan pi kama sona",
+		"uses": {
+			"learner": 92,
+			"student": 83
+		}
+	},
+	"jan pi kama suli": {
+		"compound": "jan pi kama suli",
+		"uses": {
+			"teenager": 45
+		}
+	},
+	"jan pi mute lili": {
+		"compound": "jan pi mute lili",
+		"uses": {
+			"few (a few people)": 46
+		}
+	},
+	"jan pi pana sona": {
+		"compound": "jan pi pana sona",
+		"uses": {
+			"educator": 68,
+			"instructor": 60,
+			"teacher": 58,
+			"mentor": 41
+		}
+	},
+	"jan pi sona esun": {
+		"compound": "jan pi sona esun",
+		"uses": {
+			"economist": 56
+		}
+	},
+	"jan pi tawa musi": {
+		"compound": "jan pi tawa musi",
+		"uses": {
+			"dancer": 67
+		}
+	},
+	"jan pi toki pona": {
+		"compound": "jan pi toki pona",
+		"uses": {
+			"Toki Pona speaker": 57
+		}
+	},
+	"jan poka": {
+		"compound": "jan poka",
+		"uses": {
+			"companion": 80,
+			"neighbour": 53,
+			"partner": 42
+		},
+		"glyphs": ["jan-poka"]
+	},
+	"jan pona": {
+		"compound": "jan pona",
+		"uses": {
+			"pal": 100,
+			"friend": 96,
+			"buddy": 86,
+			"ally": 43,
+			"mate": 42
+		},
+		"glyphs": ["jan-pona"]
+	},
+	"jan sama": {
+		"compound": "jan sama",
+		"uses": {
+			"peer": 75,
+			"sibling": 64,
+			"brother": 54,
+			"twin": 43
+		},
+		"glyphs": ["jan-sama"]
+	},
+	"jan seme": {
+		"compound": "jan seme",
+		"uses": {
+			"who": 91,
+			"whom": 70
+		},
+		"glyphs": ["jan-seme"]
+	},
+	"jan sewi": {
+		"compound": "jan sewi",
+		"uses": {
+			"saint": 60
+		},
+		"glyphs": ["jan-sewi", "jan-sewi2"]
+	},
+	"jan sin": {
+		"compound": "jan sin",
+		"uses": {
+			"newcomer": 100,
+			"freshman": 71,
+			"rookie": 70
+		},
+		"glyphs": ["jan-sin"]
+	},
+	"jan sitelen": {
+		"compound": "jan sitelen",
+		"uses": {
+			"painter": 69,
+			"author": 57,
+			"writer": 56
+		}
+	},
+	"jan sona": {
+		"compound": "jan sona",
+		"uses": {
+			"scholar": 83,
+			"scientist": 59,
+			"expert": 50,
+			"specialist": 50,
+			"intellectual": 50
+		},
+		"glyphs": ["jan-sona"]
+	},
+	"jan sona pi tenpo pini": {
+		"compound": "jan sona pi tenpo pini",
+		"uses": {
+			"historian": 42
+		}
+	},
+	"jan suli": {
+		"compound": "jan suli",
+		"uses": {
+			"adult": 91
+		},
+		"glyphs": ["jan-suli"]
+	},
+	"jan tawa": {
+		"compound": "jan tawa",
+		"uses": {
+			"traveller": 92
+		}
+	},
+	"jan toki": {
+		"compound": "jan toki",
+		"uses": {
+			"spokesperson": 86,
+			"speaker": 82,
+			"narrator": 77,
+			"caller": 63,
+			"correspondent": 50,
+			"reporter": 44
+		},
+		"glyphs": ["jan-toki"]
+	},
+	"jan utala": {
+		"compound": "jan utala",
+		"uses": {
+			"warrior": 95,
+			"fighter": 92,
+			"soldier": 92,
+			"competitor": 69,
+			"opponent": 50,
+			"rival": 47
+		},
+		"glyphs": ["jan-utala"]
+	},
+	"jasima": {
+		"compound": "jasima",
+		"uses": {
+			"reflect": 59,
+			"opposite": 40,
+			"reverse": 35
+		},
+		"glyphs": ["jasima"]
+	},
+	"jelo": {
+		"compound": "jelo",
+		"uses": {
+			"yellow": 94,
+			"golden": 25
+		},
+		"glyphs": ["jelo"]
+	},
+	"jo": {
+		"compound": "jo",
+		"uses": {
+			"have": 100,
+			"possess": 95,
+			"carry": 90,
+			"contain": 75,
+			"own": 73,
+			"hold": 71,
+			"possession": 68,
+			"ownership": 67,
+			"consist": 42,
+			"include": 42,
+			"comprise": 41,
+			"grasp": 33,
+			"equip": 31,
+			"bring": 29,
+			"grip": 27
+		},
+		"glyphs": ["jo"]
+	},
+	"jo ala": {
+		"compound": "jo ala",
+		"uses": {
+			"lack": 45
+		}
+	},
+	"jo e ilo utala": {
+		"compound": "jo e ilo utala",
+		"uses": {
+			"armed": 46
+		}
+	},
+	"kala": {
+		"compound": "kala",
+		"uses": {
+			"fish": 100,
+			"sea creature": 82,
+			"salmon": 62
+		},
+		"glyphs": ["kala"]
+	},
+	"kala suli": {
+		"compound": "kala suli",
+		"uses": {
+			"whale": 71
+		}
+	},
+	"kalama": {
+		"compound": "kalama",
+		"uses": {
+			"sound": 100,
+			"noise": 79,
+			"tone": 50,
+			"bang": 27
+		},
+		"glyphs": ["kalama"]
+	},
+	"kalama ala": {
+		"compound": "kalama ala",
+		"uses": {
+			"silence": 87,
+			"silent": 85,
+			"quiet": 64
+		}
+	},
+	"kalama musi": {
+		"compound": "kalama musi",
+		"uses": {
+			"music": 64,
+			"song": 55
+		},
+		"glyphs": ["kalama-musi"]
+	},
+	"kama": {
+		"compound": "kama",
+		"uses": {
+			"coming": 93,
+			"come": 91,
+			"arrival": 90,
+			"arrive": 88,
+			"become": 78,
+			"upcoming": 71,
+			"emerging": 69,
+			"emerge": 67,
+			"happen": 62,
+			"occur": 54,
+			"next": 36,
+			"developmental": 33,
+			"arise": 33,
+			"visit": 31,
+			"induce": 31,
+			"trigger": 29,
+			"phenomenon": 27,
+			"event": 27
+		},
+		"glyphs": ["kama"]
+	},
+	"kama ante": {
+		"compound": "kama ante",
+		"uses": {
+			"evolve": 50
+		}
+	},
+	"kama jo": {
+		"compound": "kama jo",
+		"uses": {
+			"receive": 82,
+			"acquire": 79,
+			"obtain": 75,
+			"acquisition": 75,
+			"get": 74,
+			"take": 73,
+			"gain": 52,
+			"download": 50,
+			"pickup": 47,
+			"collect": 44
+		}
+	},
+	"kama lili": {
+		"compound": "kama lili",
+		"uses": {
+			"decrease": 47
+		}
+	},
+	"kama lon": {
+		"compound": "kama lon",
+		"uses": {
+			"enroll": 47
+		}
+	},
+	"kama pona": {
+		"compound": "kama pona",
+		"uses": {
+			"recovery": 57,
+			"welcome (interj)": 56,
+			"recover": 50
+		},
+		"glyphs": ["kama-pona"]
+	},
+	"kama sona": {
+		"compound": "kama sona",
+		"uses": {
+			"learning": 100,
+			"realize": 100,
+			"learn": 94,
+			"study (v)": 59,
+			"discover": 45
+		},
+		"glyphs": ["kama-sona"]
+	},
+	"kama suli": {
+		"compound": "kama suli",
+		"uses": {
+			"increasing": 80,
+			"growing": 80,
+			"grow": 73,
+			"growth": 64,
+			"expansion": 53,
+			"increased": 50,
+			"increase": 45,
+			"inflation": 42
+		}
+	},
+	"kama telo": {
+		"compound": "kama telo",
+		"uses": {
+			"melt": 56
+		}
+	},
+	"kasi": {
+		"compound": "kasi",
+		"uses": {
+			"plant": 95,
+			"bush": 61,
+			"herb": 40,
+			"tree": 32
+		},
+		"glyphs": ["kasi"]
+	},
+	"kasi kule": {
+		"compound": "kasi kule",
+		"uses": {
+			"flower": 42
+		},
+		"glyphs": ["kasi-kule"]
+	},
+	"kasi nasa": {
+		"compound": "kasi nasa",
+		"uses": {
+			"marijuana": 75
+		}
+	},
+	"kasi suli": {
+		"compound": "kasi suli",
+		"uses": {
+			"tree": 47
+		}
+	},
+	"kasi telo": {
+		"compound": "kasi telo",
+		"uses": {
+			"seaweed": 75
+		}
+	},
+	"ken": {
+		"compound": "ken",
+		"uses": {
+			"able": 100,
+			"potential": 94,
+			"ability": 93,
+			"capability": 92,
+			"capable": 90,
+			"may": 88,
+			"possible": 86,
+			"could": 81,
+			"eligible": 80,
+			"can": 79,
+			"possibility": 75,
+			"permission": 69,
+			"likelihood": 60,
+			"chance": 57,
+			"probability": 56,
+			"maybe": 53,
+			"opportunity": 53,
+			"available": 53,
+			"possibly": 50,
+			"odds": 45,
+			"patentially": 40,
+			"perhaps": 40,
+			"liberty": 36,
+			"might": 33,
+			"option": 33,
+			"viable": 33,
+			"enable": 33,
+			"privilege": 31,
+			"allow": 30,
+			"likely": 30,
+			"prospect": 27,
+			"freedom": 27
+		},
+		"glyphs": ["ken"]
+	},
+	"ken ala": {
+		"compound": "ken ala",
+		"uses": {
+			"unable": 100,
+			"impossible": 80,
+			"disabled": 54
+		}
+	},
+	"ken ike": {
+		"compound": "ken ike",
+		"uses": {
+			"risk": 50
+		}
+	},
+	"ken la": {
+		"compound": "ken la",
+		"uses": {
+			"patentially": 50,
+			"perhaps": 50,
+			"maybe": 47,
+			"possibly": 42
+		}
+	},
+	"ken lukin": {
+		"compound": "ken lukin",
+		"uses": {
+			"visible": 47
+		}
+	},
+	"ken moli": {
+		"compound": "ken moli",
+		"uses": {
+			"mortality": 47
+		}
+	},
+	"ken tawa": {
+		"compound": "ken tawa",
+		"uses": {
+			"mobile": 50
+		}
+	},
+	"kepeken": {
+		"compound": "kepeken",
+		"uses": {
+			"use": 93,
+			"utilize": 75,
+			"via": 60,
+			"employ": 50,
+			"used": 40,
+			"operate": 27,
+			"interact": 26,
+			"equip": 25
+		},
+		"glyphs": ["kepeken"]
+	},
+	"kepeken tenpo lili": {
+		"compound": "kepeken tenpo lili",
+		"uses": {
+			"quick": 50
+		}
+	},
+	"kijetesantakalu": {
+		"compound": "kijetesantakalu",
+		"uses": {
+			"procyonid": 53,
+			"Musteloidea": 30
+		},
+		"glyphs": ["kijetesantakalu"]
+	},
+	"kili": {
+		"compound": "kili",
+		"uses": {
+			"fruit": 95,
+			"vegetable": 94,
+			"apple": 82,
+			"kumquat": 42,
+			"fungus": 33,
+			"nut": 29,
+			"bean": 29,
+			"onion": 28,
+			"tomato": 27
+		},
+		"glyphs": ["kili"]
+	},
+	"kin": {
+		"compound": "kin",
+		"uses": {
+			"also": 79,
+			"too": 73,
+			"indeed": 25,
+			"especially": 25
+		},
+		"glyphs": ["kin"]
+	},
+	"kin la": {
+		"compound": "kin la",
+		"uses": {
+			"moreover": 60
+		}
+	},
+	"kipisi": {
+		"compound": "kipisi",
+		"uses": {
+			"split": 69,
+			"division": 65,
+			"slice": 62,
+			"cut": 56,
+			"divide": 55,
+			"chop": 50,
+			"segment": 50,
+			"section": 42,
+			"portion": 38,
+			"piece": 35,
+			"part": 33,
+			"half": 31,
+			"rip": 31,
+			"clip": 30,
+			"separation": 30,
+			"chunk": 28,
+			"carve": 27,
+			"separate": 25,
+			"sector": 25,
+			"percentage": 25
+		},
+		"glyphs": ["kipisi"]
+	},
+	"kiwen": {
+		"compound": "kiwen",
+		"uses": {
+			"solid": 100,
+			"rock": 93,
+			"stone": 84,
+			"hard object": 79,
+			"concrete": 60,
+			"metal": 57,
+			"steel": 56,
+			"iron": 50,
+			"stiff": 44,
+			"firm": 44,
+			"silver": 31,
+			"plastic": 25
+		},
+		"glyphs": ["kiwen"]
+	},
+	"kiwen kasi": {
+		"compound": "kiwen kasi",
+		"uses": {
+			"wood": 53,
+			"wooden": 43
+		},
+		"glyphs": ["kiwen-kasi"]
+	},
+	"kiwen uta": {
+		"compound": "kiwen uta",
+		"uses": {
+			"tooth": 88
+		}
+	},
+	"ko": {
+		"compound": "ko",
+		"uses": {
+			"goo": 88,
+			"semisolid": 86,
+			"powder": 73,
+			"paste": 73,
+			"clay": 60,
+			"sand": 38,
+			"dust": 36,
+			"substance": 33,
+			"cream": 33,
+			"dough": 30,
+			"mud": 28
+		},
+		"glyphs": ["ko"]
+	},
+	"ko pan": {
+		"compound": "ko pan",
+		"uses": {
+			"flour": 73
+		}
+	},
+	"kokosila": {
+		"compound": "kokosila",
+		"uses": {
+			"speak another language in a Toki Pona only environment": 50
+		},
+		"glyphs": ["kokosila"]
+	},
+	"kon": {
+		"compound": "kon",
+		"uses": {
+			"air": 100,
+			"soul": 100,
+			"spirit": 86,
+			"gas": 83,
+			"essence": 65,
+			"atmosphere": 64,
+			"oxygen": 60,
+			"breathe": 60,
+			"breath": 57,
+			"meaning": 55,
+			"intangible": 53,
+			"invisible entity": 45,
+			"breathing": 45,
+			"definition": 34,
+			"abstract": 33,
+			"breeze": 33,
+			"smell": 29
+		},
+		"glyphs": ["kon"]
+	},
+	"kon tawa": {
+		"compound": "kon tawa",
+		"uses": {
+			"wind": 73
+		}
+	},
+	"kule": {
+		"compound": "kule",
+		"uses": {
+			"colour": 100,
+			"diverse": 36,
+			"LGBTQ+": 35,
+			"paint": 33,
+			"lesbian": 30,
+			"gay": 30,
+			"spectrum": 27
+		},
+		"glyphs": ["kule"]
+	},
+	"kulupu": {
+		"compound": "kulupu",
+		"uses": {
+			"organization": 100,
+			"group": 100,
+			"community": 95,
+			"collective": 91,
+			"tribe": 83,
+			"squad": 80,
+			"bunch": 75,
+			"tribal": 75,
+			"cluster": 71,
+			"league": 70,
+			"society": 67,
+			"collection": 67,
+			"association": 65,
+			"crew": 64,
+			"team": 60,
+			"club": 57,
+			"coalition": 54,
+			"set": 54,
+			"socially": 53,
+			"gathering": 53,
+			"institution": 50,
+			"category": 50,
+			"gang": 46,
+			"meeting": 45,
+			"assembly": 45,
+			"network": 44,
+			"pile": 44,
+			"crowd": 41,
+			"ethnic": 40,
+			"bureau": 38,
+			"partnership": 38,
+			"social": 38,
+			"class": 38,
+			"array": 36,
+			"stack": 35,
+			"committee": 33,
+			"public": 33,
+			"affiliation": 33,
+			"combination": 31,
+			"sequence": 29,
+			"pack": 27,
+			"establishment": 27,
+			"conference": 25,
+			"franchise": 25,
+			"demographic": 25,
+			"company": 25,
+			"rally": 25
+		},
+		"glyphs": ["kulupu"]
+	},
+	"kulupu ilo": {
+		"compound": "kulupu ilo",
+		"uses": {
+			"kit": 42
+		}
+	},
+	"kulupu lawa": {
+		"compound": "kulupu lawa",
+		"uses": {
+			"council": 65,
+			"senate": 55,
+			"congress": 43,
+			"administration": 42
+		}
+	},
+	"kulupu mama": {
+		"compound": "kulupu mama",
+		"uses": {
+			"family": 57
+		}
+	},
+	"kulupu pi kalama musi": {
+		"compound": "kulupu pi kalama musi",
+		"uses": {
+			"band": 47
+		}
+	},
+	"kulupu utala": {
+		"compound": "kulupu utala",
+		"uses": {
+			"army": 76,
+			"military": 55
+		}
+	},
+	"kulupu utala telo": {
+		"compound": "kulupu utala telo",
+		"uses": {
+			"navy": 44
+		}
+	},
+	"kute": {
+		"compound": "kute",
+		"uses": {
+			"hear": 100,
+			"listen": 93,
+			"ear": 90,
+			"hearing": 89
+		},
+		"glyphs": ["kute"]
+	},
+	"la": {
+		"compound": "la",
+		"uses": {
+			"if": 88,
+			"while": 48,
+			"depending": 43,
+			"regarding": 38,
+			"than": 33
+		},
+		"glyphs": ["la"]
+	},
+	"lanpan": {
+		"compound": "lanpan",
+		"uses": {
+			"steal": 48,
+			"seize": 42,
+			"grab": 25
+		},
+		"glyphs": ["lanpan"]
+	},
+	"lape": {
+		"compound": "lape",
+		"uses": {
+			"sleep": 100,
+			"asleep": 80,
+			"rest": 58,
+			"lay": 31,
+			"lie (be in flat position)": 26
+		},
+		"glyphs": ["lape"]
+	},
+	"lape ala": {
+		"compound": "lape ala",
+		"uses": {
+			"awake": 64
+		}
+	},
+	"laso": {
+		"compound": "laso",
+		"uses": {
+			"blue": 81,
+			"teal": 71,
+			"green": 47
+		},
+		"glyphs": ["laso"]
+	},
+	"laso kasi": {
+		"compound": "laso kasi",
+		"uses": {
+			"green": 47
+		},
+		"glyphs": ["laso-kasi"]
+	},
+	"laso loje": {
+		"compound": "laso loje",
+		"uses": {
+			"purple (2020)": 41
+		}
+	},
+	"lawa": {
+		"compound": "lawa",
+		"uses": {
+			"govern": 100,
+			"head": 100,
+			"authority": 79,
+			"control": 77,
+			"ruling": 75,
+			"regulatory": 70,
+			"leading": 70,
+			"manage": 65,
+			"administrative": 64,
+			"leadership": 63,
+			"rule": 60,
+			"law": 60,
+			"lead": 57,
+			"management": 54,
+			"legal": 50,
+			"mind": 50,
+			"enforce": 50,
+			"judicial": 50,
+			"oversee": 50,
+			"conduct": 47,
+			"official": 47,
+			"regulate": 45,
+			"brain": 45,
+			"policy": 44,
+			"administer": 44,
+			"regulation": 36,
+			"executive": 36,
+			"cognitive": 36,
+			"guide": 36,
+			"drive": 36,
+			"mandate": 36,
+			"ownership": 33,
+			"administration": 33,
+			"government": 30,
+			"command": 30,
+			"dominate": 29,
+			"psychological": 29,
+			"institutional": 27,
+			"legislation": 27,
+			"jurisdiction": 25,
+			"main": 25,
+			"regime": 25
+		},
+		"glyphs": ["lawa"]
+	},
+	"leko": {
+		"compound": "leko",
+		"uses": {
+			"square": 64,
+			"cube": 50,
+			"block": 43,
+			"stair": 39,
+			"brick": 31,
+			"polyhedron": 30
+		},
+		"glyphs": ["leko"]
+	},
+	"len": {
+		"compound": "len",
+		"uses": {
+			"clothing": 100,
+			"cloth": 100,
+			"clothes": 93,
+			"fabric": 92,
+			"outfit": 74,
+			"privacy": 67,
+			"cover": 64,
+			"dress": 58,
+			"jacket": 47,
+			"wear": 45,
+			"shirt": 42,
+			"t-shirt": 40,
+			"hide": 37,
+			"blanket": 36,
+			"cotton": 33,
+			"private": 32,
+			"wrap": 31,
+			"costume": 30,
+			"silk": 27,
+			"suit (n)": 26,
+			"hidden": 25,
+			"underwear": 25,
+			"canvas": 25,
+			"coverage": 25,
+			"flag": 25
+		},
+		"glyphs": ["len"]
+	},
+	"len ala": {
+		"compound": "len ala",
+		"uses": {
+			"naked": 43
+		}
+	},
+	"len jaki": {
+		"compound": "len jaki",
+		"uses": {
+			"laundry": 70
+		}
+	},
+	"len lawa": {
+		"compound": "len lawa",
+		"uses": {
+			"hat": 100,
+			"headscarf": 81,
+			"cap": 64
+		},
+		"glyphs": ["len-lawa"]
+	},
+	"len luka": {
+		"compound": "len luka",
+		"uses": {
+			"glove": 88
+		},
+		"glyphs": ["len-luka"]
+	},
+	"len noka": {
+		"compound": "len noka",
+		"uses": {
+			"boot": 75,
+			"shoe": 71,
+			"sock": 67,
+			"pants": 56
+		},
+		"glyphs": ["len-noka"]
+	},
+	"len pi weka telo": {
+		"compound": "len pi weka telo",
+		"uses": {
+			"towel": 47
+		}
+	},
+	"len sinpin": {
+		"compound": "len sinpin",
+		"uses": {
+			"mask": 42
+		}
+	},
+	"lete": {
+		"compound": "lete",
+		"uses": {
+			"cold": 100,
+			"raw": 58,
+			"frozen": 45,
+			"freeze": 27,
+			"cool": 25
+		},
+		"glyphs": ["lete"]
+	},
+	"lili": {
+		"compound": "lili",
+		"uses": {
+			"small": 100,
+			"little": 100,
+			"short": 91,
+			"slight": 91,
+			"reduce": 83,
+			"junior": 83,
+			"slightly": 80,
+			"minimize": 75,
+			"narrow": 71,
+			"bit": 69,
+			"minor": 69,
+			"partly": 67,
+			"reduction": 64,
+			"brief": 63,
+			"young": 62,
+			"fewer": 60,
+			"less": 59,
+			"diminish": 57,
+			"tiny": 56,
+			"barely": 54,
+			"decrease": 53,
+			"minimal": 53,
+			"somewhat": 50,
+			"partially": 50,
+			"thin": 45,
+			"inch": 45,
+			"shallow": 45,
+			"subtle": 44,
+			"lightly": 42,
+			"kinda": 41,
+			"hardly": 39,
+			"partial": 36,
+			"tight": 33,
+			"particle": 31,
+			"mere": 29,
+			"mild": 27,
+			"ounce": 27,
+			"quarter": 27,
+			"gram": 26,
+			"shortage": 25
+		},
+		"glyphs": ["lili"]
+	},
+	"linja": {
+		"compound": "linja",
+		"uses": {
+			"line": 100,
+			"cord": 100,
+			"string": 100,
+			"rope": 92,
+			"thread": 65,
+			"fibre": 54,
+			"cable": 43,
+			"link": 43,
+			"connection": 38,
+			"ray": 36,
+			"streak": 36,
+			"row": 36,
+			"wire": 33,
+			"hair": 30,
+			"sequence": 29,
+			"chain": 27,
+			"connect": 27,
+			"straight": 25
+		},
+		"glyphs": ["linja"]
+	},
+	"linja kiwen": {
+		"compound": "linja kiwen",
+		"uses": {
+			"chain": 55
+		}
+	},
+	"linja lawa": {
+		"compound": "linja lawa",
+		"uses": {
+			"hair": 60
+		}
+	},
+	"linja monsi": {
+		"compound": "linja monsi",
+		"uses": {
+			"tail": 54
+		}
+	},
+	"linja uta": {
+		"compound": "linja uta",
+		"uses": {
+			"moustache": 43
+		}
+	},
+	"lipu": {
+		"compound": "lipu",
+		"uses": {
+			"paper": 93,
+			"book": 92,
+			"ticket": 90,
+			"document": 88,
+			"article": 86,
+			"card": 85,
+			"page": 82,
+			"magazine": 70,
+			"sheet": 69,
+			"file": 64,
+			"website": 60,
+			"essay": 57,
+			"novel": 50,
+			"letter (in mail)": 47,
+			"sign": 43,
+			"publication": 41,
+			"doc": 39,
+			"certificate": 39,
+			"literature": 38,
+			"journal": 38,
+			"flat": 37,
+			"blog": 36,
+			"list": 36,
+			"pad": 30,
+			"poster": 27,
+			"newspaper": 27,
+			"form": 26,
+			"tag": 25
+		},
+		"glyphs": ["lipu"]
+	},
+	"lipu kasi": {
+		"compound": "lipu kasi",
+		"uses": {
+			"leaf": 50
+		},
+		"glyphs": ["lipu-kasi"]
+	},
+	"lipu lawa": {
+		"compound": "lipu lawa",
+		"uses": {
+			"constitution": 42
+		}
+	},
+	"lipu moku": {
+		"compound": "lipu moku",
+		"uses": {
+			"menu": 50
+		}
+	},
+	"lipu nimi": {
+		"compound": "lipu nimi",
+		"uses": {
+			"dictionary": 50
+		},
+		"glyphs": ["lipu-nimi"]
+	},
+	"lipu tenpo": {
+		"compound": "lipu tenpo",
+		"uses": {
+			"calendar": 45
+		},
+		"glyphs": ["lipu-tenpo", "lipu*tenpo", "lipu^tenpo"]
+	},
+	"loje": {
+		"compound": "loje",
+		"uses": {
+			"red": 95
+		},
+		"glyphs": ["loje"]
+	},
+	"loje laso": {
+		"compound": "loje laso",
+		"uses": {
+			"purple (2021)": 55
+		}
+	},
+	"loje walo": {
+		"compound": "loje walo",
+		"uses": {
+			"pink": 71
+		},
+		"glyphs": ["loje-walo"]
+	},
+	"lon": {
+		"compound": "lon",
+		"uses": {
+			"at": 100,
+			"existing": 100,
+			"real": 100,
+			"exist": 100,
+			"located": 93,
+			"presence": 89,
+			"yep": 87,
+			"existence": 87,
+			"actual": 86,
+			"on": 83,
+			"true": 81,
+			"living": 73,
+			"yes": 71,
+			"truth": 67,
+			"reality": 64,
+			"physical": 62,
+			"yeah": 62,
+			"upon": 60,
+			"genuine": 60,
+			"truly": 60,
+			"in": 57,
+			"alive": 56,
+			"position": 55,
+			"accurate": 52,
+			"exactly": 50,
+			"occupy": 50,
+			"live": 47,
+			"attendance": 46,
+			"certainly": 45,
+			"indeed": 42,
+			"attend": 42,
+			"right (not wrong)": 41,
+			"life": 40,
+			"definitely": 40,
+			"legitimate": 36,
+			"honestly": 36,
+			"onto": 36,
+			"location": 35,
+			"correct": 33,
+			"validity": 33,
+			"correctly": 33,
+			"occur": 31,
+			"precisely": 30,
+			"certain": 30,
+			"status": 30,
+			"physically": 30,
+			"placement": 29,
+			"sure": 27,
+			"mm-hmm": 27,
+			"fact": 27,
+			"amid": 27,
+			"availability": 27,
+			"frankly": 25,
+			"of course": 25,
+			"regarding": 25
+		},
+		"glyphs": ["lon"]
+	},
+	"lon ala": {
+		"compound": "lon ala",
+		"uses": {
+			"fake": 57,
+			"false": 50
+		}
+	},
+	"lon ale": {
+		"compound": "lon ale",
+		"uses": {
+			"everywhere": 45
+		}
+	},
+	"lon anpa": {
+		"compound": "lon anpa",
+		"uses": {
+			"under": 47
+		}
+	},
+	"lon insa": {
+		"compound": "lon insa",
+		"uses": {
+			"within": 53
+		}
+	},
+	"lon la": {
+		"compound": "lon la",
+		"uses": {
+			"actually": 55
+		}
+	},
+	"lon ma ante": {
+		"compound": "lon ma ante",
+		"uses": {
+			"elsewhere": 60,
+			"abroad": 56
+		}
+	},
+	"lon monsi": {
+		"compound": "lon monsi",
+		"uses": {
+			"behind": 52
+		}
+	},
+	"lon ni": {
+		"compound": "lon ni",
+		"uses": {
+			"there": 67,
+			"here": 58
+		}
+	},
+	"lon poka": {
+		"compound": "lon poka",
+		"uses": {
+			"around": 69,
+			"near": 65,
+			"alongside": 58,
+			"nearby": 56,
+			"close (adj)": 53,
+			"accompany": 43,
+			"beside": 43
+		}
+	},
+	"lon seme": {
+		"compound": "lon seme",
+		"uses": {
+			"where": 70
+		}
+	},
+	"lon sewi": {
+		"compound": "lon sewi",
+		"uses": {
+			"above": 45,
+			"over": 41
+		}
+	},
+	"lon sinpin": {
+		"compound": "lon sinpin",
+		"uses": {
+			"ahead": 59
+		}
+	},
+	"luka": {
+		"compound": "luka",
+		"uses": {
+			"hand": 100,
+			"arm": 68,
+			"five": 64,
+			"wrist": 50,
+			"touch": 33,
+			"palm": 32,
+			"handful": 29,
+			"gesture": 27,
+			"tap": 26,
+			"reach": 25,
+			"elbow": 25
+		},
+		"glyphs": ["luka"]
+	},
+	"luka luka tu": {
+		"compound": "luka luka tu",
+		"uses": {
+			"dozen": 47,
+			"twelve": 43
+		},
+		"glyphs": ["luka-luka-tu"]
+	},
+	"luka tu": {
+		"compound": "luka tu",
+		"uses": {
+			"seven": 53
+		},
+		"glyphs": ["luka-tu", "luka^tu"]
+	},
+	"luka waso": {
+		"compound": "luka waso",
+		"uses": {
+			"wing": 77
+		}
+	},
+	"lukin": {
+		"compound": "lukin",
+		"uses": {
+			"see": 100,
+			"observe": 92,
+			"look at": 86,
+			"sight": 85,
+			"gaze": 83,
+			"observation": 83,
+			"check": 77,
+			"view": 74,
+			"scan": 67,
+			"watch": 65,
+			"visual": 64,
+			"inspection": 60,
+			"examine": 60,
+			"vision": 60,
+			"notice": 53,
+			"surveillance": 50,
+			"attention": 50,
+			"appearance": 50,
+			"examination": 47,
+			"detect": 46,
+			"assess": 40,
+			"stare": 38,
+			"perception": 36,
+			"perceive": 36,
+			"try": 36,
+			"glance": 33,
+			"impression": 33,
+			"reading": 31,
+			"regard (v)": 29,
+			"apparent": 27,
+			"visible": 27,
+			"read": 27,
+			"seek": 26,
+			"eye": 26,
+			"investigation": 25,
+			"monitor": 25,
+			"encounter": 25
+		},
+		"glyphs": ["lukin"]
+	},
+	"lukin ala": {
+		"compound": "lukin ala",
+		"uses": {
+			"overlook": 45,
+			"blind": 44
+		}
+	},
+	"lukin lili": {
+		"compound": "lukin lili",
+		"uses": {
+			"glance": 56
+		}
+	},
+	"lupa": {
+		"compound": "lupa",
+		"uses": {
+			"hole": 94,
+			"door": 87,
+			"orifice": 79,
+			"pit": 77,
+			"window": 57,
+			"gate": 45,
+			"entrance": 40,
+			"opening": 27,
+			"gap": 27,
+			"dig": 21
+		},
+		"glyphs": ["lupa"]
+	},
+	"lupa ma": {
+		"compound": "lupa ma",
+		"uses": {
+			"cave": 46
+		}
+	},
+	"ma": {
+		"compound": "ma",
+		"uses": {
+			"territory": 100,
+			"country": 100,
+			"land": 93,
+			"realm": 91,
+			"area": 81,
+			"region": 80,
+			"field": 80,
+			"soil": 73,
+			"place": 73,
+			"earth": 71,
+			"province": 70,
+			"zone": 69,
+			"ground": 64,
+			"nation": 62,
+			"environmental": 57,
+			"environment": 54,
+			"location": 50,
+			"site": 50,
+			"world": 45,
+			"domain": 45,
+			"national": 45,
+			"nature": 43,
+			"setting": 40,
+			"landscape": 40,
+			"continent": 40,
+			"outdoors": 38,
+			"habitat": 36,
+			"dirt": 33,
+			"sector": 31,
+			"yard": 29,
+			"kingdom": 28,
+			"venue": 27,
+			"outside": 26,
+			"acre": 25
+		},
+		"glyphs": ["ma"]
+	},
+	"ma Elena": {
+		"compound": "ma Elena",
+		"uses": {
+			"Greece": 58
+		}
+	},
+	"ma Mewika": {
+		"compound": "ma Mewika",
+		"uses": {
+			"United States": 75
+		}
+	},
+	"ma Nijon": {
+		"compound": "ma Nijon",
+		"uses": {
+			"Japan": 61
+		}
+	},
+	"ma ala": {
+		"compound": "ma ala",
+		"uses": {
+			"nowhere": 45
+		}
+	},
+	"ma ale": {
+		"compound": "ma ale",
+		"uses": {
+			"worldwide": 42
+		},
+		"glyphs": ["ma-ale"]
+	},
+	"ma kasi": {
+		"compound": "ma kasi",
+		"uses": {
+			"garden": 73
+		},
+		"glyphs": ["ma-kasi"]
+	},
+	"ma mama": {
+		"compound": "ma mama",
+		"uses": {
+			"homeland": 60
+		}
+	},
+	"ma sewi": {
+		"compound": "ma sewi",
+		"uses": {
+			"heaven": 61
+		}
+	},
+	"ma suli": {
+		"compound": "ma suli",
+		"uses": {
+			"continent": 50
+		}
+	},
+	"ma tomo": {
+		"compound": "ma tomo",
+		"uses": {
+			"city": 83,
+			"town": 60
+		},
+		"glyphs": ["ma-tomo"]
+	},
+	"ma utala": {
+		"compound": "ma utala",
+		"uses": {
+			"arena": 50
+		}
+	},
+	"mama": {
+		"compound": "mama",
+		"uses": {
+			"parent": 100,
+			"parental": 90,
+			"mama": 88,
+			"mommy": 80,
+			"mom": 75,
+			"creator": 53,
+			"mother": 50,
+			"foster": 44,
+			"originator": 43,
+			"father": 40,
+			"daddy": 38,
+			"founder": 30,
+			"dad": 25
+		},
+		"glyphs": ["mama"]
+	},
+	"mama mama": {
+		"compound": "mama mama",
+		"uses": {
+			"grandma": 67,
+			"grandmother": 50
+		},
+		"glyphs": ["mama-mama"]
+	},
+	"mama meli": {
+		"compound": "mama meli",
+		"uses": {
+			"mother": 50
+		},
+		"glyphs": ["mama-meli", "mama-meli2"]
+	},
+	"mama mije": {
+		"compound": "mama mije",
+		"uses": {
+			"dad": 67,
+			"father": 50,
+			"daddy": 50
+		},
+		"glyphs": ["mama-mije", "mama-mije2"]
+	},
+	"mani": {
+		"compound": "mani",
+		"uses": {
+			"money": 100,
+			"cash": 93,
+			"monetary": 83,
+			"currency": 82,
+			"treasure": 73,
+			"wealth": 71,
+			"worth": 70,
+			"cattle": 68,
+			"dollar": 67,
+			"financial": 64,
+			"funding": 57,
+			"fiscal": 54,
+			"wage": 50,
+			"fee": 50,
+			"cost": 47,
+			"valuable": 43,
+			"pension": 40,
+			"expense": 39,
+			"economic": 39,
+			"fund": 39,
+			"revenue": 38,
+			"budget": 38,
+			"salary": 38,
+			"credit": 36,
+			"compensation": 33,
+			"earnings": 33,
+			"price": 33,
+			"value": 32,
+			"income": 31,
+			"subsidy": 31,
+			"profit": 31,
+			"cow": 30,
+			"toll": 30,
+			"payment": 29,
+			"large domesticated animal": 27,
+			"wealthy": 25
+		},
+		"glyphs": ["mani"]
+	},
+	"mani kama": {
+		"compound": "mani kama",
+		"uses": {
+			"income": 46
+		}
+	},
+	"mani lili": {
+		"compound": "mani lili",
+		"uses": {
+			"cent": 54
+		}
+	},
+	"mani mute": {
+		"compound": "mani mute",
+		"uses": {
+			"expensive": 55
+		}
+	},
+	"mani tomo": {
+		"compound": "mani tomo",
+		"uses": {
+			"rent": 43
+		}
+	},
+	"meli": {
+		"compound": "meli",
+		"uses": {
+			"female": 100,
+			"lady": 79,
+			"woman": 77,
+			"girl": 50,
+			"wife": 40,
+			"cisgender woman": 31,
+			"transgender woman": 29,
+			"ma’am": 27
+		},
+		"glyphs": ["meli"]
+	},
+	"meli olin": {
+		"compound": "meli olin",
+		"uses": {
+			"girlfriend": 47
+		}
+	},
+	"meso": {
+		"compound": "meso",
+		"uses": {
+			"average": 53,
+			"moderate": 50,
+			"medium": 47,
+			"intermediate": 29,
+			"ordinary": 29
+		},
+		"glyphs": ["meso"]
+	},
+	"mi": {
+		"compound": "mi",
+		"uses": {
+			"me": 100,
+			"I": 100,
+			"my": 100,
+			"mine": 63,
+			"our": 63,
+			"myself": 47,
+			"us": 43,
+			"we": 38,
+			"self": 38,
+			"ours": 36,
+			"ourselves": 26
+		},
+		"glyphs": ["mi"]
+	},
+	"mi la": {
+		"compound": "mi la",
+		"uses": {
+			"personally": 80
+		}
+	},
+	"mi mute": {
+		"compound": "mi mute",
+		"uses": {
+			"we": 56,
+			"us": 48,
+			"ourselves": 48
+		}
+	},
+	"mi pakala": {
+		"compound": "mi pakala",
+		"uses": {
+			"I’m sorry": 73
+		}
+	},
+	"mi tawa": {
+		"compound": "mi tawa",
+		"uses": {
+			"bye (said by person leaving)": 75
+		}
+	},
+	"mije": {
+		"compound": "mije",
+		"uses": {
+			"male": 94,
+			"man": 90,
+			"husband": 55,
+			"cisgender man": 50,
+			"sir": 35,
+			"boyfriend": 29,
+			"guy": 29,
+			"gentleman": 24,
+			"transgender man": 18
+		},
+		"glyphs": ["mije"]
+	},
+	"misikeke": {
+		"compound": "misikeke",
+		"uses": {
+			"medication": 46,
+			"medicine": 42,
+			"cure": 40,
+			"pill": 30,
+			"medical": 30
+		},
+		"glyphs": ["misikeke"]
+	},
+	"moku": {
+		"compound": "moku",
+		"uses": {
+			"eating": 100,
+			"eat": 100,
+			"food": 100,
+			"consume": 97,
+			"dining": 88,
+			"consumption": 83,
+			"meal": 83,
+			"swallow": 68,
+			"nutrition": 50,
+			"dinner": 50,
+			"drinking": 47,
+			"chew": 44,
+			"groceries": 43,
+			"absorb": 35,
+			"drink": 27,
+			"lunch": 26
+		},
+		"glyphs": ["moku"]
+	},
+	"moku lili": {
+		"compound": "moku lili",
+		"uses": {
+			"snack": 64
+		}
+	},
+	"moku suwi": {
+		"compound": "moku suwi",
+		"uses": {
+			"dessert": 47
+		}
+	},
+	"moku telo": {
+		"compound": "moku telo",
+		"uses": {
+			"soup": 42
+		}
+	},
+	"moli": {
+		"compound": "moli",
+		"uses": {
+			"death": 100,
+			"killing": 100,
+			"dead": 94,
+			"die": 75,
+			"dying": 69,
+			"kill": 64,
+			"deadly": 38,
+			"execution": 27
+		},
+		"glyphs": ["moli"]
+	},
+	"moli telo": {
+		"compound": "moli telo",
+		"uses": {
+			"drown": 60
+		}
+	},
+	"monsi": {
+		"compound": "monsi",
+		"uses": {
+			"butt": 93,
+			"back (anatomy)": 73,
+			"ass": 67,
+			"behind": 35
+		},
+		"glyphs": ["monsi"]
+	},
+	"monsuta": {
+		"compound": "monsuta",
+		"uses": {
+			"scary": 60,
+			"fear": 59,
+			"monster": 58,
+			"horror": 42,
+			"scare": 38,
+			"disturbing": 30,
+			"terror": 30,
+			"beast": 29,
+			"afraid": 27,
+			"demon": 25
+		},
+		"glyphs": ["monsuta"]
+	},
+	"mu": {
+		"compound": "mu",
+		"uses": {
+			"woof": 100,
+			"meow": 100,
+			"animal vocalization": 93,
+			"ribbit": 93,
+			"purr": 92,
+			"neigh": 88,
+			"cock-a-doodle-doo": 58
+		},
+		"glyphs": ["mu"]
+	},
+	"mun": {
+		"compound": "mun",
+		"uses": {
+			"moon": 95,
+			"celestial body": 80,
+			"star": 25,
+			"planet": 19
+		},
+		"glyphs": ["mun"]
+	},
+	"musi": {
+		"compound": "musi",
+		"uses": {
+			"entertainment": 100,
+			"fun": 100,
+			"funny": 91,
+			"play": 87,
+			"game": 86,
+			"comedy": 83,
+			"art": 58,
+			"artistic": 50,
+			"fascinating": 38,
+			"humour": 36,
+			"interesting": 31,
+			"irony": 28,
+			"sport": 27,
+			"enjoy": 27,
+			"creative": 27,
+			"playoffs": 25
+		},
+		"glyphs": ["musi"]
+	},
+	"musi ala": {
+		"compound": "musi ala",
+		"uses": {
+			"boring": 53,
+			"seriously": 44
+		}
+	},
+	"musi supa": {
+		"compound": "musi supa",
+		"uses": {
+			"board game": 88
+		}
+	},
+	"mute": {
+		"compound": "mute",
+		"uses": {
+			"plenty": 100,
+			"many": 100,
+			"much": 100,
+			"multiple": 100,
+			"very": 93,
+			"lots": 92,
+			"several": 86,
+			"numerous": 80,
+			"various": 75,
+			"most": 70,
+			"quantity": 64,
+			"twenty": 59,
+			"fifty": 55,
+			"thousand": 50,
+			"nine": 50,
+			"majority": 48,
+			"incredibly": 45,
+			"million": 44,
+			"fifteen": 40,
+			"dozen": 40,
+			"amount": 40,
+			"twelve": 39,
+			"eight": 38,
+			"countless": 36,
+			"hundred": 36,
+			"billion": 35,
+			"greatly": 33,
+			"frequent": 33,
+			"mostly": 32,
+			"highly": 32,
+			"excessive": 31,
+			"exceed": 30,
+			"six": 30,
+			"trillion": 29,
+			"quite": 29,
+			"deeply": 29,
+			"thirty": 29,
+			"dose": 27,
+			"particularly": 27,
+			"increasingly": 26,
+			"ten": 26,
+			"extremely": 25
+		},
+		"glyphs": ["mute"]
+	},
+	"mute ike": {
+		"compound": "mute ike",
+		"uses": {
+			"too much": 69
+		}
+	},
+	"mute pona": {
+		"compound": "mute pona",
+		"uses": {
+			"sufficient": 42
+		}
+	},
+	"n": {
+		"compound": "n",
+		"uses": {
+			"um": 47,
+			"mmm": 40,
+			"hmm": 33
+		},
+		"glyphs": ["n"]
+	},
+	"namako": {
+		"compound": "namako",
+		"uses": {
+			"spice": 82,
+			"extra": 65,
+			"additional": 50,
+			"adornment": 50,
+			"extension": 38,
+			"bonus": 37,
+			"salt": 32,
+			"fancy": 31,
+			"special": 27
+		},
+		"glyphs": ["namako"]
+	},
+	"nanpa": {
+		"compound": "nanpa",
+		"uses": {
+			"number": 100,
+			"count": 80,
+			"score": 57,
+			"rating": 46,
+			"rank": 44,
+			"measurement": 43,
+			"ranking": 43,
+			"statistical": 42,
+			"quantity": 36,
+			"calculate": 35,
+			"grade": 33,
+			"percentage": 33,
+			"edition": 31,
+			"percent": 30,
+			"statistics": 30,
+			"version": 27
+		},
+		"glyphs": ["nanpa"]
+	},
+	"nanpa luka": {
+		"compound": "nanpa luka",
+		"uses": {
+			"fifth": 50
+		}
+	},
+	"nanpa luka tu": {
+		"compound": "nanpa luka tu",
+		"uses": {
+			"seventh": 60
+		}
+	},
+	"nanpa luka wan": {
+		"compound": "nanpa luka wan",
+		"uses": {
+			"sixth": 42
+		}
+	},
+	"nanpa pini": {
+		"compound": "nanpa pini",
+		"uses": {
+			"last": 70,
+			"final": 44
+		}
+	},
+	"nanpa tu": {
+		"compound": "nanpa tu",
+		"uses": {
+			"second (2nd)": 83,
+			"secondary": 50
+		}
+	},
+	"nanpa tu tu": {
+		"compound": "nanpa tu tu",
+		"uses": {
+			"fourth": 71
+		}
+	},
+	"nanpa tu wan": {
+		"compound": "nanpa tu wan",
+		"uses": {
+			"third": 71
+		}
+	},
+	"nanpa wan": {
+		"compound": "nanpa wan",
+		"uses": {
+			"first": 63,
+			"original": 60,
+			"primary": 55
+		}
+	},
+	"nasa": {
+		"compound": "nasa",
+		"uses": {
+			"weird": 100,
+			"strange": 88,
+			"unusual": 88,
+			"odd": 83,
+			"drunk": 64,
+			"silly": 58,
+			"wild": 50,
+			"ridiculous": 36,
+			"psychoactive": 31,
+			"nonsense": 27,
+			"confuse": 27,
+			"suspicious": 25
+		},
+		"glyphs": ["nasa"]
+	},
+	"nasin": {
+		"compound": "nasin",
+		"uses": {
+			"road": 100,
+			"way": 100,
+			"doctrine": 92,
+			"method": 91,
+			"path": 83,
+			"manner": 80,
+			"avenue": 80,
+			"route": 75,
+			"direction": 73,
+			"street": 71,
+			"orientation": 70,
+			"trail": 70,
+			"mode": 69,
+			"technique": 67,
+			"layout": 56,
+			"system": 56,
+			"course": 55,
+			"passage": 54,
+			"process": 54,
+			"track": 53,
+			"format": 52,
+			"ideology": 50,
+			"tactic": 48,
+			"custom": 45,
+			"aisle": 44,
+			"journey": 44,
+			"lane": 43,
+			"norm": 40,
+			"guideline": 39,
+			"style": 39,
+			"regular": 38,
+			"procedure": 35,
+			"protocol": 33,
+			"order": 33,
+			"plan": 33,
+			"channel": 32,
+			"routine": 31,
+			"strategy": 30,
+			"pattern": 28,
+			"theme": 27,
+			"composition": 25,
+			"policy": 25,
+			"angle": 25,
+			"tendency": 25
+		},
+		"glyphs": ["nasin"]
+	},
+	"nasin len": {
+		"compound": "nasin len",
+		"uses": {
+			"fashion": 70
+		}
+	},
+	"nasin mani": {
+		"compound": "nasin mani",
+		"uses": {
+			"capitalism": 56
+		}
+	},
+	"nasin moku": {
+		"compound": "nasin moku",
+		"uses": {
+			"diet": 60
+		}
+	},
+	"nasin pona": {
+		"compound": "nasin pona",
+		"uses": {
+			"solution": 42
+		}
+	},
+	"nasin sewi": {
+		"compound": "nasin sewi",
+		"uses": {
+			"religion": 69
+		}
+	},
+	"nasin toki": {
+		"compound": "nasin toki",
+		"uses": {
+			"accent": 44
+		}
+	},
+	"nena": {
+		"compound": "nena",
+		"uses": {
+			"hill": 67,
+			"nose": 50,
+			"ridge": 33,
+			"button": 33,
+			"peak": 29,
+			"mountain": 25,
+			"pile": 22,
+			"breast": 19,
+			"mount": 18,
+			"fold": 13
+		},
+		"glyphs": ["nena"]
+	},
+	"nena suli": {
+		"compound": "nena suli",
+		"uses": {
+			"mountain": 50
+		}
+	},
+	"ni": {
+		"compound": "ni",
+		"uses": {
+			"this": 100,
+			"that": 86,
+			"these": 83,
+			"those": 77,
+			"particular": 31,
+			"specifically": 27,
+			"there": 25
+		},
+		"glyphs": ["ni"]
+	},
+	"ni la": {
+		"compound": "ni la",
+		"uses": {
+			"thus": 75
+		}
+	},
+	"nimi": {
+		"compound": "nimi",
+		"uses": {
+			"word": 100,
+			"name": 100,
+			"term": 55,
+			"title": 50,
+			"lyrics": 40,
+			"label": 33,
+			"brand": 29,
+			"so-called": 29
+		},
+		"glyphs": ["nimi"]
+	},
+	"nimi ijo": {
+		"compound": "nimi ijo",
+		"uses": {
+			"noun": 100
+		}
+	},
+	"nimi kon": {
+		"compound": "nimi kon",
+		"uses": {
+			"content word": 50
+		}
+	},
+	"nimi pali": {
+		"compound": "nimi pali",
+		"uses": {
+			"verb": 92
+		}
+	},
+	"noka": {
+		"compound": "noka",
+		"uses": {
+			"leg": 93,
+			"foot": 67,
+			"lap": 55,
+			"ankle": 50,
+			"kick": 43,
+			"heel": 38,
+			"knee": 33,
+			"base": 31
+		},
+		"glyphs": ["noka"]
+	},
+	"o": {
+		"compound": "o",
+		"uses": {
+			"hey": 50,
+			"shall": 42,
+			"should": 37,
+			"ought": 29,
+			"must": 24,
+			"please": 16,
+			"let": 10,
+			"dare": 9,
+			"mandate": 9,
+			"dear": 6
+		},
+		"glyphs": ["o"]
+	},
+	"o kama pona": {
+		"compound": "o kama pona",
+		"uses": {
+			"welcome (interj)": 41
+		}
+	},
+	"oko": {
+		"compound": "oko",
+		"uses": {
+			"eye": 68,
+			"vision": 30
+		},
+		"glyphs": ["oko"]
+	},
+	"olin": {
+		"compound": "olin",
+		"uses": {
+			"loving": 100,
+			"love": 96,
+			"romance": 69,
+			"romantic": 60,
+			"compassion": 50,
+			"attraction": 40,
+			"intimate": 33,
+			"passion": 29,
+			"beloved": 27,
+			"loyalty": 23,
+			"loyal": 20,
+			"faithful": 20,
+			"dear": 17,
+			"mercy": 16,
+			"darling": 16,
+			"passionate": 16,
+			"care": 14,
+			"appreciation": 13,
+			"crush": 13,
+			"respect": 13
+		},
+		"glyphs": ["olin"]
+	},
+	"ona": {
+		"compound": "ona",
+		"uses": {
+			"its": 100,
+			"her": 95,
+			"them": 90,
+			"their": 83,
+			"he": 80,
+			"she": 80,
+			"him": 80,
+			"they": 79,
+			"it": 73,
+			"his": 73,
+			"themselves": 53,
+			"itself": 47,
+			"himself": 36,
+			"herself": 36
+		},
+		"glyphs": ["ona"]
+	},
+	"ona sama": {
+		"compound": "ona sama",
+		"uses": {
+			"herself": 57,
+			"himself": 57,
+			"itself": 42
+		}
+	},
+	"open": {
+		"compound": "open",
+		"uses": {
+			"open": 100,
+			"begin": 100,
+			"start": 91,
+			"beginning": 82,
+			"initiate": 73,
+			"starting": 69,
+			"opening": 60,
+			"initial": 40,
+			"access": 36,
+			"entry": 36,
+			"engage": 33,
+			"launch": 33,
+			"starter": 32,
+			"introduction": 25,
+			"origin": 25
+		},
+		"glyphs": ["open"]
+	},
+	"pakala": {
+		"compound": "pakala",
+		"uses": {
+			"destruction": 100,
+			"broken": 100,
+			"mistake": 82,
+			"damage": 81,
+			"damn": 79,
+			"goddamn": 75,
+			"ruin": 75,
+			"burst": 75,
+			"accident": 73,
+			"destroy": 71,
+			"heck": 67,
+			"error": 67,
+			"hurt": 67,
+			"crash": 65,
+			"injure": 65,
+			"harm": 64,
+			"fail": 64,
+			"break": 63,
+			"failure": 57,
+			"fault": 57,
+			"injury": 55,
+			"flaw": 53,
+			"crack": 52,
+			"collapse": 50,
+			"snap": 48,
+			"fuck": 47,
+			"fucking": 42,
+			"trouble": 40,
+			"rip": 38,
+			"explode": 33,
+			"crush": 33,
+			"wound": 33,
+			"violate": 30,
+			"offense": 29,
+			"strike": 29,
+			"boom": 27,
+			"crap": 27
+		},
+		"glyphs": ["pakala"]
+	},
+	"pali": {
+		"compound": "pali",
+		"uses": {
+			"do": 100,
+			"work": 100,
+			"construct": 94,
+			"produce": 93,
+			"make": 93,
+			"activity": 93,
+			"job": 92,
+			"build": 92,
+			"production": 91,
+			"working": 90,
+			"labour": 90,
+			"action": 87,
+			"task": 86,
+			"create": 84,
+			"function": 83,
+			"occupation": 81,
+			"operating": 69,
+			"project": 67,
+			"execute": 67,
+			"manufacturing": 64,
+			"craft": 64,
+			"develop": 60,
+			"generate": 60,
+			"compose": 58,
+			"assemble": 58,
+			"act": 57,
+			"profession": 55,
+			"assignment": 53,
+			"creation": 50,
+			"enact": 50,
+			"commit": 50,
+			"perform": 50,
+			"operation": 50,
+			"service": 48,
+			"effort": 48,
+			"implement": 47,
+			"operate": 47,
+			"accomplish": 47,
+			"implementation": 45,
+			"processing": 43,
+			"behaviour": 43,
+			"behave": 43,
+			"career": 41,
+			"actively": 40,
+			"employment": 40,
+			"practice": 38,
+			"development": 38,
+			"execution": 36,
+			"invent": 36,
+			"industry": 36,
+			"role": 35,
+			"procedure": 35,
+			"functional": 35,
+			"construction": 33,
+			"achieve": 33,
+			"prepare": 33,
+			"interact": 32,
+			"undergo": 31,
+			"accomplishment": 31,
+			"undertake": 29,
+			"busy": 29,
+			"behavioural": 28,
+			"productive": 27,
+			"industrial": 27,
+			"plan": 25,
+			"participation": 25,
+			"manipulate": 25
+		},
+		"glyphs": ["pali"]
+	},
+	"pali ala": {
+		"compound": "pali ala",
+		"uses": {
+			"unemployment": 67
+		}
+	},
+	"pali ike": {
+		"compound": "pali ike",
+		"uses": {
+			"sin": 58,
+			"crime": 55
+		}
+	},
+	"pali kulupu": {
+		"compound": "pali kulupu",
+		"uses": {
+			"collaboration": 56,
+			"cooperate": 53
+		}
+	},
+	"pali musi": {
+		"compound": "pali musi",
+		"uses": {
+			"performance": 42
+		}
+	},
+	"pali nanpa": {
+		"compound": "pali nanpa",
+		"uses": {
+			"calculation": 67
+		}
+	},
+	"pali pi kama sona": {
+		"compound": "pali pi kama sona",
+		"uses": {
+			"experiment": 47
+		}
+	},
+	"pali sijelo": {
+		"compound": "pali sijelo",
+		"uses": {
+			"workout": 55,
+			"exercise": 41
+		}
+	},
+	"pali sin": {
+		"compound": "pali sin",
+		"uses": {
+			"rebuild": 64
+		}
+	},
+	"palisa": {
+		"compound": "palisa",
+		"uses": {
+			"stick": 100,
+			"rod": 94,
+			"stake": 80,
+			"pole": 67,
+			"branch": 60,
+			"staff": 41,
+			"straight": 25,
+			"bar": 25,
+			"stem": 18,
+			"beam": 18
+		},
+		"glyphs": ["palisa"]
+	},
+	"palisa luka": {
+		"compound": "palisa luka",
+		"uses": {
+			"finger": 41
+		}
+	},
+	"pan": {
+		"compound": "pan",
+		"uses": {
+			"bread": 100,
+			"grain": 81,
+			"wheat": 67,
+			"rice": 53,
+			"corn": 30,
+			"carbohydrate": 25
+		},
+		"glyphs": ["pan"]
+	},
+	"pan linja": {
+		"compound": "pan linja",
+		"uses": {
+			"noodles": 55
+		}
+	},
+	"pan suwi": {
+		"compound": "pan suwi",
+		"uses": {
+			"cake": 69
+		}
+	},
+	"pana": {
+		"compound": "pana",
+		"uses": {
+			"give": 100,
+			"put": 93,
+			"deliver": 90,
+			"grant": 85,
+			"delivery": 82,
+			"send": 80,
+			"submit": 78,
+			"provide": 73,
+			"transfer": 71,
+			"distribute": 65,
+			"distribution": 58,
+			"donate": 57,
+			"appoint": 55,
+			"contribute": 53,
+			"output": 52,
+			"yield": 50,
+			"publishing": 50,
+			"given": 50,
+			"share": 50,
+			"deploy": 47,
+			"offering": 47,
+			"assign": 47,
+			"deposit": 45,
+			"convey": 44,
+			"offer": 40,
+			"input": 40,
+			"emission": 40,
+			"lend": 40,
+			"supply": 40,
+			"release": 37,
+			"pour": 37,
+			"publish": 37,
+			"provision": 36,
+			"gift": 36,
+			"export": 36,
+			"shared": 36,
+			"serve": 35,
+			"spend": 35,
+			"spread": 33,
+			"attach": 33,
+			"administer": 33,
+			"devote": 33,
+			"serving": 33,
+			"donation": 33,
+			"contribution": 31,
+			"added": 31,
+			"post": 31,
+			"toss": 30,
+			"apply": 30,
+			"transmission": 30,
+			"present": 29,
+			"bring": 29,
+			"add": 29,
+			"install": 28,
+			"show": 26,
+			"introduce": 26,
+			"dedicate": 25,
+			"exhibit": 25,
+			"insert": 25
+		},
+		"glyphs": ["pana"]
+	},
+	"pana e sona": {
+		"compound": "pana e sona",
+		"uses": {
+			"educate": 42
+		}
+	},
+	"pana e telo loje": {
+		"compound": "pana e telo loje",
+		"uses": {
+			"bleed": 41
+		}
+	},
+	"pana mani": {
+		"compound": "pana mani",
+		"uses": {
+			"payment": 43,
+			"donation": 42
+		}
+	},
+	"pana pona": {
+		"compound": "pana pona",
+		"uses": {
+			"assistance": 50
+		}
+	},
+	"pana sona": {
+		"compound": "pana sona",
+		"uses": {
+			"teach": 68,
+			"teaching": 54,
+			"educate": 50,
+			"instruct": 42
+		}
+	},
+	"pi ma ante": {
+		"compound": "pi ma ante",
+		"uses": {
+			"foreign": 44
+		}
+	},
+	"pi ma mute": {
+		"compound": "pi ma mute",
+		"uses": {
+			"international": 44
+		}
+	},
+	"pi tenpo pini": {
+		"compound": "pi tenpo pini",
+		"uses": {
+			"historical": 50
+		}
+	},
+	"pilin": {
+		"compound": "pilin",
+		"uses": {
+			"emotion": 100,
+			"feeling": 100,
+			"feel": 92,
+			"sentiment": 83,
+			"mood": 80,
+			"emotionally": 76,
+			"heart": 70,
+			"sense": 69,
+			"attitude": 64,
+			"emotional": 62,
+			"opinion": 55,
+			"notion": 55,
+			"impression": 50,
+			"perceive": 50,
+			"assume": 50,
+			"hypothesis": 50,
+			"deem": 47,
+			"thinking": 40,
+			"believe": 40,
+			"assumption": 40,
+			"thought": 39,
+			"speculation": 38,
+			"conscience": 36,
+			"suppose": 36,
+			"experience": 35,
+			"stimulus": 33,
+			"reaction": 30,
+			"suspicion": 30,
+			"belief": 29,
+			"perception": 27,
+			"touch": 27,
+			"idea": 27,
+			"estimated": 25,
+			"consider": 25,
+			"outlook": 25,
+			"think": 24,
+			"mentally": 24
+		},
+		"glyphs": ["pilin"]
+	},
+	"pilin ante": {
+		"compound": "pilin ante",
+		"uses": {
+			"disagree": 50
+		}
+	},
+	"pilin ike": {
+		"compound": "pilin ike",
+		"uses": {
+			"upset": 85,
+			"sad": 80,
+			"guilt": 58,
+			"uncomfortable": 57,
+			"suffer": 55,
+			"stress": 50,
+			"frustration": 48,
+			"disappointed": 47,
+			"disappointment": 46,
+			"grief": 44
+		},
+		"glyphs": ["pilin-ike"]
+	},
+	"pilin nasa": {
+		"compound": "pilin nasa",
+		"uses": {
+			"confusion": 45
+		},
+		"glyphs": ["pilin-nasa"]
+	},
+	"pilin pona": {
+		"compound": "pilin pona",
+		"uses": {
+			"glad": 93,
+			"happy": 92,
+			"pleased": 83,
+			"joy": 76,
+			"satisfaction": 73,
+			"happiness": 71,
+			"comfortable": 70,
+			"pleasure": 70,
+			"grateful": 56,
+			"happily": 44,
+			"well-being": 42
+		},
+		"glyphs": ["pilin-pona"]
+	},
+	"pilin sama": {
+		"compound": "pilin sama",
+		"uses": {
+			"sympathy": 50
+		},
+		"glyphs": ["pilin-sama"]
+	},
+	"pilin uta": {
+		"compound": "pilin uta",
+		"uses": {
+			"flavour": 57,
+			"taste": 54
+		}
+	},
+	"pilin utala": {
+		"compound": "pilin utala",
+		"uses": {
+			"angry": 60,
+			"rage": 53,
+			"anger": 50,
+			"mad": 43
+		}
+	},
+	"pilin wawa": {
+		"compound": "pilin wawa",
+		"uses": {
+			"confident": 45,
+			"excitement": 43
+		}
+	},
+	"pimeja": {
+		"compound": "pimeja",
+		"uses": {
+			"black": 100,
+			"dark": 100,
+			"darkness": 100,
+			"shadow": 50,
+			"shade": 47
+		},
+		"glyphs": ["pimeja"]
+	},
+	"pini": {
+		"compound": "pini",
+		"uses": {
+			"end": 100,
+			"finish": 94,
+			"shut": 87,
+			"ending": 80,
+			"conclude": 70,
+			"outcome": 70,
+			"cease": 70,
+			"close (v)": 65,
+			"closed": 64,
+			"latter": 55,
+			"quit": 55,
+			"final": 50,
+			"stop": 47,
+			"complete": 47,
+			"off": 44,
+			"cancel": 43,
+			"conclusion": 40,
+			"result": 40,
+			"previous": 36,
+			"pause": 33,
+			"interrupt": 32,
+			"lock": 30,
+			"over": 29
+		},
+		"glyphs": ["pini"]
+	},
+	"pini ala": {
+		"compound": "pini ala",
+		"uses": {
+			"endless": 58
+		}
+	},
+	"pini la": {
+		"compound": "pini la",
+		"uses": {
+			"finally": 80,
+			"ultimately": 47
+		}
+	},
+	"pini pali": {
+		"compound": "pini pali",
+		"uses": {
+			"retire": 43
+		}
+	},
+	"pipi": {
+		"compound": "pipi",
+		"uses": {
+			"bug": 100,
+			"insect": 92,
+			"spider": 48
+		},
+		"glyphs": ["pipi"]
+	},
+	"poka": {
+		"compound": "poka",
+		"uses": {
+			"side": 100,
+			"hip": 67,
+			"beside": 57,
+			"aside": 45,
+			"closely": 40,
+			"left (not right)": 25,
+			"sidebar": 25,
+			"alongside": 25
+		},
+		"glyphs": ["poka"]
+	},
+	"poki": {
+		"compound": "poki",
+		"uses": {
+			"container": 100,
+			"jar": 92,
+			"box": 90,
+			"package": 89,
+			"bag": 87,
+			"basket": 71,
+			"bucket": 67,
+			"bottle": 65,
+			"pot": 64,
+			"cabinet": 61,
+			"classify": 55,
+			"drawer": 50,
+			"storage": 50,
+			"locker": 50,
+			"case": 45,
+			"bowl": 42,
+			"sack": 40,
+			"cup": 36,
+			"pack": 33,
+			"cage": 33,
+			"purse": 31,
+			"trunk": 29,
+			"pitcher": 27,
+			"cell": 26
+		},
+		"glyphs": ["poki"]
+	},
+	"poki len": {
+		"compound": "poki len",
+		"uses": {
+			"sack": 60
+		},
+		"glyphs": ["poki-len"]
+	},
+	"poki lipu": {
+		"compound": "poki lipu",
+		"uses": {
+			"envelope": 77
+		}
+	},
+	"poki seli": {
+		"compound": "poki seli",
+		"uses": {
+			"oven": 50
+		},
+		"glyphs": ["poki-seli"]
+	},
+	"poki sike": {
+		"compound": "poki sike",
+		"uses": {
+			"barrel": 55
+		}
+	},
+	"poki tawa": {
+		"compound": "poki tawa",
+		"uses": {
+			"cart": 60
+		}
+	},
+	"poki telo": {
+		"compound": "poki telo",
+		"uses": {
+			"cup": 45
+		},
+		"glyphs": ["poki-telo"]
+	},
+	"poki wawa": {
+		"compound": "poki wawa",
+		"uses": {
+			"battery": 67
+		}
+	},
+	"pona": {
+		"compound": "pona",
+		"uses": {
+			"good": 100,
+			"appropriate": 90,
+			"nice": 88,
+			"acceptable": 81,
+			"proper": 80,
+			"simply": 80,
+			"OK": 80,
+			"fine": 80,
+			"quality": 79,
+			"valid": 75,
+			"pleasant": 73,
+			"friendly": 72,
+			"positive": 70,
+			"well": 70,
+			"benefit": 69,
+			"simple": 69,
+			"virtue": 67,
+			"alright": 64,
+			"correct": 60,
+			"repair": 57,
+			"fix": 57,
+			"right (not wrong)": 55,
+			"advantage": 55,
+			"cool": 55,
+			"okay": 54,
+			"fixed": 54,
+			"helpful": 53,
+			"validity": 53,
+			"kind": 53,
+			"ethical": 50,
+			"merit": 50,
+			"peaceful": 50,
+			"ideal": 50,
+			"improve": 50,
+			"successfully": 50,
+			"improvement": 47,
+			"correction": 46,
+			"grace": 45,
+			"fair": 45,
+			"successful": 43,
+			"ease": 43,
+			"heal": 43,
+			"supportive": 42,
+			"approval": 41,
+			"awesome": 41,
+			"correctly": 40,
+			"adequate": 40,
+			"effectiveness": 40,
+			"reasonable": 38,
+			"decent": 38,
+			"thanks": 36,
+			"welfare": 36,
+			"peace": 36,
+			"wonderful": 36,
+			"plain": 36,
+			"properly": 36,
+			"fairly": 36,
+			"civil": 36,
+			"terrific": 36,
+			"improved": 33,
+			"worthy": 33,
+			"well-being": 33,
+			"lovely": 33,
+			"natural": 33,
+			"resolve": 33,
+			"easy": 33,
+			"elementary": 33,
+			"enhance": 33,
+			"efficiency": 32,
+			"mercy": 32,
+			"useful": 31,
+			"justice": 31,
+			"elegant": 31,
+			"beautiful": 31,
+			"courtesy": 31,
+			"effective": 31,
+			"comfortable": 30,
+			"reliability": 29,
+			"perfect": 29,
+			"please": 28,
+			"relieve": 28,
+			"basic": 27,
+			"better": 27,
+			"honest": 27,
+			"solve": 27,
+			"free": 27,
+			"success": 26,
+			"fascinating": 25,
+			"qualify": 25,
+			"morality": 25,
+			"easily": 25,
+			"excellent": 25,
+			"sufficient": 25
+		},
+		"glyphs": ["pona"]
+	},
+	"pona a": {
+		"compound": "pona a",
+		"uses": {
+			"fantastic": 47
+		}
+	},
+	"pona la": {
+		"compound": "pona la",
+		"uses": {
+			"fortunately": 77
+		}
+	},
+	"pona lukin": {
+		"compound": "pona lukin",
+		"uses": {
+			"pretty": 80,
+			"attractive": 58,
+			"beauty": 42
+		},
+		"glyphs": ["pona-lukin"]
+	},
+	"pona mute": {
+		"compound": "pona mute",
+		"uses": {
+			"excellent": 42
+		},
+		"glyphs": ["pona-mute"]
+	},
+	"pona sijelo": {
+		"compound": "pona sijelo",
+		"uses": {
+			"health": 60
+		}
+	},
+	"pona tawa": {
+		"compound": "pona tawa",
+		"uses": {
+			"suit (v)": 62
+		}
+	},
+	"pu": {
+		"compound": "pu",
+		"uses": {
+			"interact with Toki Pona: The Language of Good": 82,
+			"officially": 27
+		},
+		"glyphs": ["pu"]
+	},
+	"sama": {
+		"compound": "sama",
+		"uses": {
+			"equal": 100,
+			"alike": 100,
+			"similar": 90,
+			"equivalent": 87,
+			"as": 80,
+			"similarly": 62,
+			"equality": 55,
+			"equally": 54,
+			"like": 47,
+			"identical": 45,
+			"likewise": 40,
+			"related": 40,
+			"relation": 36,
+			"constant": 36,
+			"associated": 36,
+			"relate": 35,
+			"seem": 33,
+			"even": 33,
+			"copy": 31,
+			"mutual": 29,
+			"equity": 29,
+			"resemble": 27,
+			"fellow": 25
+		},
+		"glyphs": ["sama"]
+	},
+	"sama ala": {
+		"compound": "sama ala",
+		"uses": {
+			"unlike": 56
+		}
+	},
+	"sama lukin": {
+		"compound": "sama lukin",
+		"uses": {
+			"look like": 50
+		}
+	},
+	"seli": {
+		"compound": "seli",
+		"uses": {
+			"heat": 100,
+			"fire": 100,
+			"hot": 92,
+			"burning": 85,
+			"flame": 83,
+			"burn": 70,
+			"warm": 65,
+			"warming": 58,
+			"bake": 36,
+			"temperature": 36,
+			"cook": 31,
+			"boil": 30,
+			"cooking": 27,
+			"tropical": 17
+		},
+		"glyphs": ["seli"]
+	},
+	"selo": {
+		"compound": "selo",
+		"uses": {
+			"skin": 83,
+			"boundary": 65,
+			"surface": 60,
+			"peel": 50,
+			"outer": 50,
+			"shape": 44,
+			"layer": 42,
+			"outline": 40,
+			"edge": 40,
+			"external": 36,
+			"border": 32,
+			"frame": 30,
+			"margin": 29,
+			"shell": 27,
+			"barrier": 22,
+			"cover": 21,
+			"appearance": 17
+		},
+		"glyphs": ["selo"]
+	},
+	"selo kiwen": {
+		"compound": "selo kiwen",
+		"uses": {
+			"shell": 55
+		}
+	},
+	"selo soweli": {
+		"compound": "selo soweli",
+		"uses": {
+			"leather": 56
+		},
+		"glyphs": ["selo-soweli"]
+	},
+	"seme": {
+		"compound": "seme",
+		"uses": {
+			"what": 100,
+			"which": 69,
+			"huh": 44
+		},
+		"glyphs": ["seme"]
+	},
+	"sewi": {
+		"compound": "sewi",
+		"uses": {
+			"upper": 100,
+			"divine": 100,
+			"sacred": 80,
+			"top": 76,
+			"holy": 73,
+			"sky": 71,
+			"elevated": 69,
+			"high": 60,
+			"spiritual": 50,
+			"raise": 50,
+			"supreme": 50,
+			"highly": 47,
+			"peak": 43,
+			"God": 39,
+			"rise": 37,
+			"above": 36,
+			"superior": 36,
+			"magical": 30,
+			"summit": 27,
+			"weather": 25,
+			"upstairs": 25,
+			"religious": 25,
+			"arise": 25
+		},
+		"glyphs": ["sewi"]
+	},
+	"sijelo": {
+		"compound": "sijelo",
+		"uses": {
+			"body": 100,
+			"torso": 64,
+			"flesh": 50,
+			"physically": 40,
+			"form": 35,
+			"figure": 32,
+			"self": 23,
+			"physical": 23
+		},
+		"glyphs": ["sijelo"]
+	},
+	"sijelo pona": {
+		"compound": "sijelo pona",
+		"uses": {
+			"healthy": 54
+		}
+	},
+	"sike": {
+		"compound": "sike",
+		"uses": {
+			"circle": 100,
+			"round": 100,
+			"sphere": 82,
+			"ball": 77,
+			"loop": 71,
+			"cycle": 70,
+			"wheel": 64,
+			"disc": 59,
+			"globe": 55,
+			"circuit": 46,
+			"spin": 36,
+			"ring": 33,
+			"surround": 31,
+			"curve": 25,
+			"rolling": 25,
+			"spot": 25,
+			"orbit": 23,
+			"twist": 21,
+			"roll": 20
+		},
+		"glyphs": ["sike"]
+	},
+	"sike kon": {
+		"compound": "sike kon",
+		"uses": {
+			"balloon": 56
+		}
+	},
+	"sike lili": {
+		"compound": "sike lili",
+		"uses": {
+			"dot": 43
+		},
+		"glyphs": ["sike-lili"]
+	},
+	"sike mama": {
+		"compound": "sike mama",
+		"uses": {
+			"egg": 67
+		}
+	},
+	"sin": {
+		"compound": "sin",
+		"uses": {
+			"new": 100,
+			"newly": 92,
+			"fresh": 87,
+			"back (i.e. as before or returned)": 40,
+			"again": 40,
+			"unprecedented": 33,
+			"innovative": 32,
+			"modern": 30,
+			"another": 27,
+			"additionally": 27,
+			"recent": 27,
+			"repeat": 26,
+			"innovation": 25,
+			"young": 23
+		},
+		"glyphs": ["sin"]
+	},
+	"sina": {
+		"compound": "sina",
+		"uses": {
+			"you": 94,
+			"your": 88,
+			"yours": 83,
+			"yourself": 67
+		},
+		"glyphs": ["sina"]
+	},
+	"sinpin": {
+		"compound": "sinpin",
+		"uses": {
+			"front": 92,
+			"face (n)": 62,
+			"wall": 50,
+			"chest (anatomy)": 27,
+			"ahead": 24,
+			"barrier": 22
+		},
+		"glyphs": ["sinpin"]
+	},
+	"sitelen": {
+		"compound": "sitelen",
+		"uses": {
+			"picture": 100,
+			"image": 97,
+			"graphic": 93,
+			"symbol": 89,
+			"drawing": 88,
+			"illustration": 86,
+			"photo": 85,
+			"illustrate": 75,
+			"writing": 75,
+			"painting": 75,
+			"write": 75,
+			"written": 73,
+			"depict": 68,
+			"draw": 67,
+			"photograph": 64,
+			"portrait": 55,
+			"icon": 53,
+			"representation": 50,
+			"mark": 47,
+			"portray": 45,
+			"record": 40,
+			"render": 36,
+			"text": 33,
+			"note": 30,
+			"sign": 29,
+			"pattern": 28,
+			"graph": 27,
+			"poster": 27,
+			"compose": 25,
+			"letter (of alphabet)": 24
+		},
+		"glyphs": ["sitelen"]
+	},
+	"sitelen esun": {
+		"compound": "sitelen esun",
+		"uses": {
+			"advertisement": 55,
+			"ad": 50
+		}
+	},
+	"sitelen lape": {
+		"compound": "sitelen lape",
+		"uses": {
+			"dream": 70
+		}
+	},
+	"sitelen musi": {
+		"compound": "sitelen musi",
+		"uses": {
+			"comics": 63,
+			"meme": 44
+		}
+	},
+	"sitelen selo": {
+		"compound": "sitelen selo",
+		"uses": {
+			"tattoo": 41
+		}
+	},
+	"sitelen sona": {
+		"compound": "sitelen sona",
+		"uses": {
+			"chart": 46
+		}
+	},
+	"sitelen tawa": {
+		"compound": "sitelen tawa",
+		"uses": {
+			"video": 89,
+			"film": 70,
+			"footage": 70,
+			"movie": 56
+		},
+		"glyphs": ["sitelen-tawa"]
+	},
+	"sitelen tawa sona": {
+		"compound": "sitelen tawa sona",
+		"uses": {
+			"documentary": 42
+		}
+	},
+	"soko": {
+		"compound": "soko",
+		"uses": {
+			"mushroom": 53,
+			"fungus": 42
+		},
+		"glyphs": ["soko"]
+	},
+	"sona": {
+		"compound": "sona",
+		"uses": {
+			"know": 100,
+			"knowledge": 100,
+			"information": 100,
+			"understand": 94,
+			"understanding": 93,
+			"aware": 83,
+			"info": 79,
+			"wisdom": 73,
+			"awareness": 68,
+			"known": 62,
+			"data": 60,
+			"wise": 58,
+			"recognition": 55,
+			"recognize": 50,
+			"expertise": 42,
+			"intelligence": 40,
+			"smart": 38,
+			"sure": 36,
+			"experienced": 33,
+			"insight": 31,
+			"educational": 28,
+			"identify": 28,
+			"remember": 27,
+			"conscious": 27,
+			"clever": 27,
+			"cognitive": 27,
+			"logical": 27,
+			"familiar": 27,
+			"logic": 25,
+			"acknowledge": 25,
+			"skill": 25
+		},
+		"glyphs": ["sona"]
+	},
+	"sona ala": {
+		"compound": "sona ala",
+		"uses": {
+			"ignorance": 91,
+			"ignorant": 87,
+			"unknown": 57,
+			"uncertainty": 47
+		},
+		"glyphs": ["sona-ala"]
+	},
+	"sona nanpa": {
+		"compound": "sona nanpa",
+		"uses": {
+			"mathematics": 62
+		},
+		"glyphs": ["sona-nanpa"]
+	},
+	"sona toki": {
+		"compound": "sona toki",
+		"uses": {
+			"linguistics": 71
+		},
+		"glyphs": ["sona-toki"]
+	},
+	"soweli": {
+		"compound": "soweli",
+		"uses": {
+			"animal": 95,
+			"deer": 87,
+			"creature": 71,
+			"dog": 67,
+			"cat": 61,
+			"llama": 58,
+			"goat": 56,
+			"Musteloidea": 50,
+			"beast": 43,
+			"lion": 42,
+			"pig": 40,
+			"capybara": 40,
+			"wolf": 36,
+			"horse": 32,
+			"mouse (2020)": 30,
+			"tiger": 29,
+			"large domesticated animal": 27,
+			"Hominidae": 27,
+			"procyonid": 26,
+			"monkey": 26,
+			"rabbit": 25
+		},
+		"glyphs": ["soweli"]
+	},
+	"soweli len": {
+		"compound": "soweli len",
+		"uses": {
+			"sheep": 50
+		}
+	},
+	"soweli lili": {
+		"compound": "soweli lili",
+		"uses": {
+			"Glires or Eulipotyphla (2021)": 64,
+			"mouse (2020)": 50
+		}
+	},
+	"soweli suli": {
+		"compound": "soweli suli",
+		"uses": {
+			"elephant": 60
+		}
+	},
+	"soweli tawa": {
+		"compound": "soweli tawa",
+		"uses": {
+			"horse": 44
+		}
+	},
+	"suli": {
+		"compound": "suli",
+		"uses": {
+			"importance": 100,
+			"big": 100,
+			"large": 100,
+			"important": 92,
+			"significant": 87,
+			"matter (v)": 86,
+			"significantly": 80,
+			"grand": 80,
+			"huge": 79,
+			"vast": 77,
+			"weight": 77,
+			"tall": 77,
+			"crucial": 75,
+			"prominent": 73,
+			"extensive": 73,
+			"fat": 70,
+			"broad": 70,
+			"long": 69,
+			"substantial": 69,
+			"significance": 67,
+			"size": 67,
+			"giant": 65,
+			"heavy": 65,
+			"wide": 64,
+			"extended": 64,
+			"considerable": 63,
+			"thick": 62,
+			"major": 60,
+			"tremendous": 56,
+			"extent": 55,
+			"magnitude": 54,
+			"great": 53,
+			"length": 50,
+			"vital": 50,
+			"height": 50,
+			"importantly": 47,
+			"greatly": 47,
+			"severe": 44,
+			"dramatically": 42,
+			"mass": 42,
+			"essential": 40,
+			"largely": 40,
+			"relevant": 40,
+			"massive": 40,
+			"fundamental": 38,
+			"emphasize": 38,
+			"stretch": 37,
+			"enormous": 37,
+			"extend": 37,
+			"heavily": 36,
+			"critical": 33,
+			"expansion": 33,
+			"expand": 33,
+			"depth": 32,
+			"volume": 31,
+			"extension": 31,
+			"age": 31,
+			"profound": 30,
+			"deeply": 29,
+			"density": 29,
+			"widely": 29,
+			"influential": 28,
+			"dominant": 27,
+			"grow": 27,
+			"growth": 27,
+			"dramatic": 27,
+			"super": 27,
+			"emphasis": 27,
+			"remarkable": 25,
+			"mainly": 25
+		},
+		"glyphs": ["suli"]
+	},
+	"suli la": {
+		"compound": "suli la",
+		"uses": {
+			"especially": 42
+		}
+	},
+	"suno": {
+		"compound": "suno",
+		"uses": {
+			"sun": 94,
+			"solar": 93,
+			"light": 77,
+			"sunlight": 75,
+			"bright": 64,
+			"shine": 60
+		},
+		"glyphs": ["suno"]
+	},
+	"supa": {
+		"compound": "supa",
+		"uses": {
+			"platform": 86,
+			"table": 83,
+			"shelf": 80,
+			"board": 67,
+			"furniture": 50,
+			"flat": 47,
+			"lie (be in flat position)": 47,
+			"level": 44,
+			"desk": 43,
+			"deck": 40,
+			"couch": 40,
+			"stage": 38,
+			"seat": 38,
+			"bench": 38,
+			"tablet": 33,
+			"surface": 30,
+			"chair": 29,
+			"counter": 28,
+			"pad": 25
+		},
+		"glyphs": ["supa"]
+	},
+	"supa lape": {
+		"compound": "supa lape",
+		"uses": {
+			"bed": 86
+		},
+		"glyphs": ["supa-lape"]
+	},
+	"supa moku": {
+		"compound": "supa moku",
+		"uses": {
+			"plate": 46
+		},
+		"glyphs": ["supa-moku"]
+	},
+	"supa monsi": {
+		"compound": "supa monsi",
+		"uses": {
+			"seat": 44
+		},
+		"glyphs": ["supa-monsi"]
+	},
+	"suwi": {
+		"compound": "suwi",
+		"uses": {
+			"sweet": 100,
+			"cute": 92,
+			"candy": 65,
+			"sugar": 58,
+			"gentle": 33,
+			"dessert": 32,
+			"tender": 31,
+			"soft": 27,
+			"darling": 26,
+			"treat": 25
+		},
+		"glyphs": ["suwi"]
+	},
+	"tan": {
+		"compound": "tan",
+		"uses": {
+			"from": 93,
+			"reason": 86,
+			"because of": 80,
+			"by": 70,
+			"source": 64,
+			"behalf of": 40,
+			"basis": 40,
+			"origin": 40,
+			"motive": 38,
+			"cause": 36,
+			"purpose": 33,
+			"per": 33,
+			"since": 32,
+			"factor": 29,
+			"incentive": 27
+		},
+		"glyphs": ["tan"]
+	},
+	"tan seme": {
+		"compound": "tan seme",
+		"uses": {
+			"why": 80
+		}
+	},
+	"taso": {
+		"compound": "taso",
+		"uses": {
+			"but": 100,
+			"only": 100,
+			"solely": 82,
+			"however": 82,
+			"exclusively": 80,
+			"although": 80,
+			"though": 79,
+			"just": 71,
+			"exclusive": 70,
+			"despite": 69,
+			"nonetheless": 67,
+			"mere": 64,
+			"merely": 58,
+			"except": 53,
+			"nevertheless": 50,
+			"yet": 50,
+			"sole": 50,
+			"whereas": 45,
+			"regardless": 33,
+			"exception": 27
+		},
+		"glyphs": ["taso"]
+	},
+	"tawa": {
+		"compound": "tawa",
+		"uses": {
+			"motion": 100,
+			"go": 100,
+			"toward": 100,
+			"move": 100,
+			"movement": 94,
+			"towards": 93,
+			"to": 93,
+			"for": 81,
+			"transit": 80,
+			"travel": 69,
+			"trip": 60,
+			"transportation": 60,
+			"walk": 58,
+			"advance": 56,
+			"onto": 55,
+			"transport": 50,
+			"pass": 50,
+			"walking": 47,
+			"migration": 46,
+			"departure": 45,
+			"from the perspective of": 44,
+			"push": 43,
+			"march": 38,
+			"slide": 36,
+			"proceed": 36,
+			"forth": 36,
+			"drift": 35,
+			"according to": 33,
+			"mobile": 30,
+			"until": 30,
+			"transfer": 29,
+			"cross": 29,
+			"till": 27,
+			"approach": 27,
+			"forward": 26,
+			"momentum": 25,
+			"attend": 25,
+			"progress": 25
+		},
+		"glyphs": ["tawa"]
+	},
+	"tawa anpa": {
+		"compound": "tawa anpa",
+		"uses": {
+			"descend": 60
+		}
+	},
+	"tawa insa": {
+		"compound": "tawa insa",
+		"uses": {
+			"into": 50
+		}
+	},
+	"tawa musi": {
+		"compound": "tawa musi",
+		"uses": {
+			"dance": 83,
+			"dancing": 58
+		}
+	},
+	"tawa pona": {
+		"compound": "tawa pona",
+		"uses": {
+			"bye (said by person staying)": 75,
+			"goodbye": 54
+		},
+		"glyphs": ["tawa-pona"]
+	},
+	"tawa sewi": {
+		"compound": "tawa sewi",
+		"uses": {
+			"jump": 50,
+			"leap": 43
+		}
+	},
+	"tawa sike": {
+		"compound": "tawa sike",
+		"uses": {
+			"roll": 53,
+			"spin": 43
+		}
+	},
+	"tawa sinpin": {
+		"compound": "tawa sinpin",
+		"uses": {
+			"forward": 47
+		}
+	},
+	"tawa telo": {
+		"compound": "tawa telo",
+		"uses": {
+			"swim": 60
+		}
+	},
+	"tawa waso": {
+		"compound": "tawa waso",
+		"uses": {
+			"flight": 50
+		}
+	},
+	"tawa wawa": {
+		"compound": "tawa wawa",
+		"uses": {
+			"run": 53,
+			"running": 48
+		}
+	},
+	"telo": {
+		"compound": "telo",
+		"uses": {
+			"fluid": 100,
+			"water": 94,
+			"wet": 73,
+			"wash": 52,
+			"pond": 45,
+			"pool": 42,
+			"drink": 33,
+			"shower": 30,
+			"lake": 29
+		},
+		"glyphs": ["telo"]
+	},
+	"telo ala": {
+		"compound": "telo ala",
+		"uses": {
+			"dry": 62
+		}
+	},
+	"telo jelo": {
+		"compound": "telo jelo",
+		"uses": {
+			"piss": 46
+		}
+	},
+	"telo kasi": {
+		"compound": "telo kasi",
+		"uses": {
+			"tea": 44
+		}
+	},
+	"telo kili": {
+		"compound": "telo kili",
+		"uses": {
+			"juice": 86
+		}
+	},
+	"telo loje": {
+		"compound": "telo loje",
+		"uses": {
+			"blood": 43
+		}
+	},
+	"telo nasa": {
+		"compound": "telo nasa",
+		"uses": {
+			"alcohol": 75,
+			"beer": 69
+		}
+	},
+	"telo selo": {
+		"compound": "telo selo",
+		"uses": {
+			"sweat": 43
+		}
+	},
+	"telo sewi": {
+		"compound": "telo sewi",
+		"uses": {
+			"rain": 41
+		}
+	},
+	"telo suli": {
+		"compound": "telo suli",
+		"uses": {
+			"ocean": 82,
+			"sea": 65
+		}
+	},
+	"telo uta": {
+		"compound": "telo uta",
+		"uses": {
+			"spit": 64
+		}
+	},
+	"telo wawa": {
+		"compound": "telo wawa",
+		"uses": {
+			"gasoline": 47
+		}
+	},
+	"tenpo": {
+		"compound": "tenpo",
+		"uses": {
+			"time": 100,
+			"timing": 72,
+			"session": 71,
+			"occasion": 65,
+			"phase": 64,
+			"moment": 56,
+			"date": 50,
+			"circumstance": 50,
+			"hour": 47,
+			"appointment": 44,
+			"scenario": 42,
+			"event": 40,
+			"season": 39,
+			"period": 38,
+			"interval": 31,
+			"situation": 31,
+			"instance": 25
+		},
+		"glyphs": ["tenpo"]
+	},
+	"tenpo ala": {
+		"compound": "tenpo ala",
+		"uses": {
+			"never": 50
+		}
+	},
+	"tenpo ale": {
+		"compound": "tenpo ale",
+		"uses": {
+			"forever": 50,
+			"constantly": 42
+		}
+	},
+	"tenpo esun": {
+		"compound": "tenpo esun",
+		"uses": {
+			"week": 80
+		}
+	},
+	"tenpo kama": {
+		"compound": "tenpo kama",
+		"uses": {
+			"future": 93,
+			"later": 41
+		}
+	},
+	"tenpo lete": {
+		"compound": "tenpo lete",
+		"uses": {
+			"winter": 100
+		}
+	},
+	"tenpo lili": {
+		"compound": "tenpo lili",
+		"uses": {
+			"minute": 60,
+			"second (unit of time)": 50
+		}
+	},
+	"tenpo mun": {
+		"compound": "tenpo mun",
+		"uses": {
+			"month": 75
+		}
+	},
+	"tenpo musi": {
+		"compound": "tenpo musi",
+		"uses": {
+			"festival": 46
+		}
+	},
+	"tenpo mute la": {
+		"compound": "tenpo mute la",
+		"uses": {
+			"typically": 64,
+			"usually": 55,
+			"tend": 43,
+			"commonly": 41
+		}
+	},
+	"tenpo ni": {
+		"compound": "tenpo ni",
+		"uses": {
+			"now": 60,
+			"current": 43
+		},
+		"glyphs": ["tenpo-ni"]
+	},
+	"tenpo ni la": {
+		"compound": "tenpo ni la",
+		"uses": {
+			"currently": 83
+		}
+	},
+	"tenpo pi jan lili": {
+		"compound": "tenpo pi jan lili",
+		"uses": {
+			"childhood": 53
+		}
+	},
+	"tenpo pi pali ala": {
+		"compound": "tenpo pi pali ala",
+		"uses": {
+			"vacation": 62
+		}
+	},
+	"tenpo pimeja": {
+		"compound": "tenpo pimeja",
+		"uses": {
+			"night": 70
+		}
+	},
+	"tenpo pimeja ni": {
+		"compound": "tenpo pimeja ni",
+		"uses": {
+			"tonight": 60
+		}
+	},
+	"tenpo pini": {
+		"compound": "tenpo pini",
+		"uses": {
+			"past": 92,
+			"deadline": 44,
+			"history": 43
+		}
+	},
+	"tenpo pini la": {
+		"compound": "tenpo pini la",
+		"uses": {
+			"previously": 53
+		}
+	},
+	"tenpo sama": {
+		"compound": "tenpo sama",
+		"uses": {
+			"meantime": 45
+		}
+	},
+	"tenpo sama la": {
+		"compound": "tenpo sama la",
+		"uses": {
+			"meanwhile": 50
+		}
+	},
+	"tenpo seli": {
+		"compound": "tenpo seli",
+		"uses": {
+			"summer": 73
+		}
+	},
+	"tenpo seme": {
+		"compound": "tenpo seme",
+		"uses": {
+			"when": 45
+		}
+	},
+	"tenpo sike": {
+		"compound": "tenpo sike",
+		"uses": {
+			"year": 56
+		}
+	},
+	"tenpo suli": {
+		"compound": "tenpo suli",
+		"uses": {
+			"era": 59,
+			"longtime": 57,
+			"century": 50
+		}
+	},
+	"tenpo suno": {
+		"compound": "tenpo suno",
+		"uses": {
+			"day": 80
+		}
+	},
+	"tenpo suno kama": {
+		"compound": "tenpo suno kama",
+		"uses": {
+			"tomorrow": 65
+		}
+	},
+	"tenpo suno ni": {
+		"compound": "tenpo suno ni",
+		"uses": {
+			"today": 64
+		}
+	},
+	"tenpo suno olin": {
+		"compound": "tenpo suno olin",
+		"uses": {
+			"Valentine’s Day": 44
+		}
+	},
+	"tenpo suno pini": {
+		"compound": "tenpo suno pini",
+		"uses": {
+			"yesterday": 47
+		}
+	},
+	"toki": {
+		"compound": "toki",
+		"uses": {
+			"speech": 100,
+			"talk": 100,
+			"conversation": 100,
+			"say": 100,
+			"communicate": 100,
+			"speak": 100,
+			"communication": 100,
+			"hello": 100,
+			"language": 94,
+			"tell": 93,
+			"statement": 92,
+			"hi": 88,
+			"discuss": 83,
+			"discussion": 82,
+			"discourse": 75,
+			"mention": 73,
+			"comment": 67,
+			"refer": 62,
+			"message": 61,
+			"express": 60,
+			"remark": 60,
+			"dialogue": 60,
+			"reporting": 56,
+			"call": 56,
+			"narrative": 53,
+			"commentary": 50,
+			"disclose": 50,
+			"respond": 50,
+			"contact": 50,
+			"verbal": 47,
+			"admit": 47,
+			"proposal": 47,
+			"tale": 46,
+			"story": 44,
+			"declare": 44,
+			"interview": 44,
+			"answer": 43,
+			"testify": 43,
+			"report": 42,
+			"expression": 42,
+			"phrase": 41,
+			"excuse": 40,
+			"hey": 40,
+			"response": 39,
+			"reply": 39,
+			"greet": 36,
+			"confess": 33,
+			"declaration": 33,
+			"interaction": 33,
+			"suggest": 33,
+			"quote": 32,
+			"state": 31,
+			"preach": 31,
+			"describe": 30,
+			"negotiate": 30,
+			"specify": 27,
+			"claim": 27,
+			"feedback": 26,
+			"counsel": 25,
+			"coverage": 25,
+			"proposition": 25,
+			"suggestion": 25,
+			"accuse": 25,
+			"consult": 25
+		},
+		"glyphs": ["toki"]
+	},
+	"toki Inli": {
+		"compound": "toki Inli",
+		"uses": {
+			"English": 88
+		}
+	},
+	"toki Lasina": {
+		"compound": "toki Lasina",
+		"uses": {
+			"Latin": 60
+		}
+	},
+	"toki ike": {
+		"compound": "toki ike",
+		"uses": {
+			"complain": 50,
+			"criticize": 43
+		},
+		"glyphs": ["toki-ike"]
+	},
+	"toki insa": {
+		"compound": "toki insa",
+		"uses": {
+			"thinking": 50
+		}
+	},
+	"toki lawa": {
+		"compound": "toki lawa",
+		"uses": {
+			"command": 50
+		}
+	},
+	"toki musi": {
+		"compound": "toki musi",
+		"uses": {
+			"poetry": 58,
+			"joke": 50
+		}
+	},
+	"toki open": {
+		"compound": "toki open",
+		"uses": {
+			"introduction": 44
+		}
+	},
+	"toki sona": {
+		"compound": "toki sona",
+		"uses": {
+			"lecture": 43
+		},
+		"glyphs": ["toki-sona"]
+	},
+	"toki suli": {
+		"compound": "toki suli",
+		"uses": {
+			"announcement": 73
+		}
+	},
+	"toki tawa sewi": {
+		"compound": "toki tawa sewi",
+		"uses": {
+			"pray": 44
+		}
+	},
+	"toki utala": {
+		"compound": "toki utala",
+		"uses": {
+			"argument": 53
+		},
+		"glyphs": ["toki-utala"]
+	},
+	"toki wile": {
+		"compound": "toki wile",
+		"uses": {
+			"plea": 46
+		}
+	},
+	"tomo": {
+		"compound": "tomo",
+		"uses": {
+			"building": 100,
+			"house": 94,
+			"housing": 86,
+			"chamber": 85,
+			"home": 82,
+			"room": 81,
+			"shelter": 80,
+			"residence": 68,
+			"suite": 59,
+			"domestic": 58,
+			"structural": 54,
+			"structure": 53,
+			"residential": 50,
+			"facility": 50,
+			"establishment": 45,
+			"household": 43,
+			"cabin": 42,
+			"apartment": 42,
+			"station": 39,
+			"hall": 38,
+			"venue": 33,
+			"institute": 33,
+			"construction": 33
+		},
+		"glyphs": ["tomo"]
+	},
+	"tomo anpa": {
+		"compound": "tomo anpa",
+		"uses": {
+			"basement": 85
+		}
+	},
+	"tomo esun": {
+		"compound": "tomo esun",
+		"uses": {
+			"shop": 54,
+			"store": 43
+		}
+	},
+	"tomo lape": {
+		"compound": "tomo lape",
+		"uses": {
+			"bedroom": 79
+		},
+		"glyphs": ["tomo-lape"]
+	},
+	"tomo lawa": {
+		"compound": "tomo lawa",
+		"uses": {
+			"headquarters": 71,
+			"courtroom": 69
+		}
+	},
+	"tomo len": {
+		"compound": "tomo len",
+		"uses": {
+			"tent": 62
+		}
+	},
+	"tomo lipu": {
+		"compound": "tomo lipu",
+		"uses": {
+			"library": 91
+		}
+	},
+	"tomo mani": {
+		"compound": "tomo mani",
+		"uses": {
+			"bank": 67
+		},
+		"glyphs": ["tomo-mani"]
+	},
+	"tomo moku": {
+		"compound": "tomo moku",
+		"uses": {
+			"restaurant": 75,
+			"kitchen": 50
+		},
+		"glyphs": ["tomo-moku"]
+	},
+	"tomo musi": {
+		"compound": "tomo musi",
+		"uses": {
+			"theatre": 44
+		}
+	},
+	"tomo pali": {
+		"compound": "tomo pali",
+		"uses": {
+			"studio": 67,
+			"factory": 59,
+			"workshop": 56,
+			"office": 56
+		},
+		"glyphs": ["tomo-pali"]
+	},
+	"tomo pi pali sona": {
+		"compound": "tomo pi pali sona",
+		"uses": {
+			"lab": 43
+		}
+	},
+	"tomo pi pona sijelo": {
+		"compound": "tomo pi pona sijelo",
+		"uses": {
+			"clinic": 53,
+			"hospital": 41
+		}
+	},
+	"tomo pi sitelen tawa": {
+		"compound": "tomo pi sitelen tawa",
+		"uses": {
+			"cinema": 58
+		}
+	},
+	"tomo pi tomo tawa": {
+		"compound": "tomo pi tomo tawa",
+		"uses": {
+			"garage": 59
+		}
+	},
+	"tomo sewi": {
+		"compound": "tomo sewi",
+		"uses": {
+			"temple": 70,
+			"church": 67
+		}
+	},
+	"tomo sona": {
+		"compound": "tomo sona",
+		"uses": {
+			"academy": 67,
+			"classroom": 57,
+			"school": 56
+		},
+		"glyphs": ["tomo-sona"]
+	},
+	"tomo suli": {
+		"compound": "tomo suli",
+		"uses": {
+			"tower": 53
+		}
+	},
+	"tomo tawa": {
+		"compound": "tomo tawa",
+		"uses": {
+			"car": 81,
+			"vehicle": 64,
+			"wagon": 50,
+			"van": 50,
+			"shuttle": 41
+		},
+		"glyphs": ["tomo-tawa"]
+	},
+	"tomo tawa kon": {
+		"compound": "tomo tawa kon",
+		"uses": {
+			"plane": 50,
+			"aircraft": 45
+		}
+	},
+	"tomo tawa telo": {
+		"compound": "tomo tawa telo",
+		"uses": {
+			"boat": 76,
+			"ship": 56
+		}
+	},
+	"tomo telo": {
+		"compound": "tomo telo",
+		"uses": {
+			"bathroom": 64
+		},
+		"glyphs": ["tomo-telo"]
+	},
+	"tomo waso": {
+		"compound": "tomo waso",
+		"uses": {
+			"nest": 46
+		}
+	},
+	"tonsi": {
+		"compound": "tonsi",
+		"uses": {
+			"non-binary person": 59,
+			"transgender person": 56,
+			"gender non-conforming person": 53,
+			"intersex person": 36
+		},
+		"glyphs": ["tonsi"]
+	},
+	"tu": {
+		"compound": "tu",
+		"uses": {
+			"two": 100,
+			"pair": 88,
+			"double": 80,
+			"both": 64,
+			"twice": 50,
+			"couple": 50,
+			"cut": 38,
+			"divide": 35
+		},
+		"glyphs": ["tu"]
+	},
+	"tu tu": {
+		"compound": "tu tu",
+		"uses": {
+			"four": 57
+		},
+		"glyphs": ["tu-tu"]
+	},
+	"tu wan": {
+		"compound": "tu wan",
+		"uses": {
+			"three": 57
+		},
+		"glyphs": ["tu-wan"]
+	},
+	"unpa": {
+		"compound": "unpa",
+		"uses": {
+			"sex": 100,
+			"sexual": 95,
+			"sexually": 92,
+			"fucking": 42,
+			"fuck": 40
+		},
+		"glyphs": ["unpa"]
+	},
+	"uta": {
+		"compound": "uta",
+		"uses": {
+			"mouth": 100,
+			"lip": 47,
+			"kiss": 44,
+			"jaw": 42,
+			"bite": 31,
+			"chew": 25
+		},
+		"glyphs": ["uta"]
+	},
+	"utala": {
+		"compound": "utala",
+		"uses": {
+			"fight": 100,
+			"fighting": 100,
+			"battle": 100,
+			"combat": 94,
+			"conflict": 93,
+			"contend": 90,
+			"assault": 88,
+			"attack": 82,
+			"versus": 69,
+			"violent": 67,
+			"compete": 67,
+			"challenge": 64,
+			"violence": 63,
+			"hit": 63,
+			"struggle": 60,
+			"war": 58,
+			"contest": 56,
+			"oppose": 50,
+			"dispute": 50,
+			"competitive": 40,
+			"tackle": 40,
+			"competition": 38,
+			"aggressive": 36,
+			"resist": 36,
+			"beat": 35,
+			"opposed": 33,
+			"punch": 33,
+			"hostile": 33,
+			"confront": 31,
+			"riot": 30,
+			"opposition": 30,
+			"against": 29,
+			"strike": 29
+		},
+		"glyphs": ["utala"]
+	},
+	"utala ala": {
+		"compound": "utala ala",
+		"uses": {
+			"peace": 45
+		}
+	},
+	"walo": {
+		"compound": "walo",
+		"uses": {
+			"white": 100,
+			"pale": 74
+		},
+		"glyphs": ["walo"]
+	},
+	"wan": {
+		"compound": "wan",
+		"uses": {
+			"one": 93,
+			"united": 92,
+			"unity": 90,
+			"combined": 70,
+			"unite": 67,
+			"single": 64,
+			"unit": 60,
+			"blend": 50,
+			"combine": 44,
+			"union": 43,
+			"bind": 40,
+			"solo": 40,
+			"whole": 38,
+			"integration": 37,
+			"integrate": 36,
+			"component": 28,
+			"alone": 27,
+			"together": 26,
+			"segment": 25,
+			"mix": 25,
+			"particular": 25,
+			"independent": 24,
+			"portion": 24,
+			"slice": 23,
+			"primary": 23,
+			"combination": 23,
+			"part": 22
+		},
+		"glyphs": ["wan"]
+	},
+	"waso": {
+		"compound": "waso",
+		"uses": {
+			"bird": 100,
+			"chicken": 44,
+			"duck": 40,
+			"turkey": 33,
+			"eagle": 30,
+			"bat": 23
+		},
+		"glyphs": ["waso"]
+	},
+	"waso telo": {
+		"compound": "waso telo",
+		"uses": {
+			"duck": 60
+		}
+	},
+	"wawa": {
+		"compound": "wawa",
+		"uses": {
+			"strength": 100,
+			"power": 100,
+			"powerful": 92,
+			"strong": 88,
+			"energy": 88,
+			"strongly": 82,
+			"force": 73,
+			"intense": 71,
+			"bold": 68,
+			"intensity": 65,
+			"reinforce": 63,
+			"strengthen": 62,
+			"firmly": 62,
+			"charge": 53,
+			"brave": 47,
+			"rapid": 42,
+			"electrical": 42,
+			"might": 40,
+			"tough": 35,
+			"electricity": 33,
+			"fast": 30,
+			"rapidly": 30,
+			"compelling": 27,
+			"confident": 27,
+			"quickly": 27,
+			"glory": 25,
+			"boost": 25,
+			"severe": 25
+		},
+		"glyphs": ["wawa"]
+	},
+	"wawa ala": {
+		"compound": "wawa ala",
+		"uses": {
+			"weak": 80,
+			"weakness": 50
+		}
+	},
+	"weka": {
+		"compound": "weka",
+		"uses": {
+			"rid": 100,
+			"removal": 100,
+			"remove": 93,
+			"eliminate": 80,
+			"apart": 80,
+			"omit": 80,
+			"missing": 73,
+			"away": 73,
+			"absence": 71,
+			"loss": 69,
+			"delete": 67,
+			"dismiss": 67,
+			"distant": 64,
+			"leave": 64,
+			"abandon": 63,
+			"far": 60,
+			"vanish": 60,
+			"disappear": 47,
+			"avoid": 47,
+			"out": 45,
+			"exclude": 45,
+			"escape": 42,
+			"distance": 42,
+			"drain": 40,
+			"flee": 38,
+			"withdraw": 33,
+			"reject": 33,
+			"ban": 31,
+			"sweep": 31,
+			"exit": 31,
+			"resign": 31,
+			"separation": 30,
+			"skip": 29,
+			"strip": 29,
+			"wipe": 27,
+			"fade": 27,
+			"lack": 27,
+			"remote": 25,
+			"lose": 25,
+			"separate": 25
+		},
+		"glyphs": ["weka"]
+	},
+	"weka sona": {
+		"compound": "weka sona",
+		"uses": {
+			"forget": 60
+		}
+	},
+	"wile": {
+		"compound": "wile",
+		"uses": {
+			"want": 100,
+			"wish": 94,
+			"intend": 93,
+			"require": 90,
+			"need": 88,
+			"desire": 87,
+			"intention": 84,
+			"willing": 83,
+			"will": 81,
+			"intent": 80,
+			"preference": 79,
+			"motivation": 75,
+			"necessity": 73,
+			"yearn": 71,
+			"ought": 71,
+			"necessary": 70,
+			"hope": 67,
+			"willingness": 67,
+			"ambition": 67,
+			"prefer": 67,
+			"requirement": 64,
+			"required": 61,
+			"must": 59,
+			"obligation": 56,
+			"decision": 54,
+			"should": 53,
+			"demand": 50,
+			"eager": 50,
+			"request": 47,
+			"agenda": 41,
+			"goal": 40,
+			"would": 38,
+			"select": 38,
+			"motive": 38,
+			"interested": 36,
+			"criteria": 36,
+			"dare": 36,
+			"opt": 36,
+			"choose": 35,
+			"consent": 35,
+			"expectation": 33,
+			"shall": 33,
+			"urge": 33,
+			"determination": 33,
+			"pick": 33,
+			"objective": 33,
+			"depend": 32,
+			"elect": 31,
+			"dependent": 31,
+			"deserve": 30,
+			"selection": 29,
+			"incentive": 27,
+			"strive": 27,
+			"choice": 27,
+			"supposed": 25,
+			"interest": 25,
+			"enthusiasm": 25
+		},
+		"glyphs": ["wile"]
+	},
+	"wile ala": {
+		"compound": "wile ala",
+		"uses": {
+			"reluctant": 50
+		}
+	},
+	"wile moku": {
+		"compound": "wile moku",
+		"uses": {
+			"hunger": 91,
+			"hungry": 77
+		}
+	},
+	"wile sona": {
+		"compound": "wile sona",
+		"uses": {
+			"curiosity": 90,
+			"inquiry": 53,
+			"question": 50,
+			"curious": 47
+		}
+	},
+	"yupekosi": {
+		"compound": "yupekosi",
+		"uses": {
+			"change a creative work and unintentionally make it worse": 50
+		},
+		"glyphs": ["yupekosi"]
+	},
+	"ali": {
+		"compound": "ali",
+		"uses": {
+			"all": 32,
+			"entire": 27,
+			"universe": 21
+		},
+		"glyphs": ["ali"]
+	},
+	"pi": {
+		"compound": "pi",
+		"uses": {
+			"concerning": 20,
+			"about": 9
+		},
+		"glyphs": ["pi"]
+	},
+	"samu": {
+		"compound": "samu",
+		"uses": {
+			"wanting to create new words": 40
+		},
+		"glyphs": ["samu"]
+	},
+	"apeja": {
+		"compound": "apeja",
+		"uses": {
+			"shame": 40,
+			"embarrassed": 27,
+			"guilt": 17
+		},
+		"glyphs": ["apeja"]
+	},
+	"mulapisu": {
+		"compound": "mulapisu",
+		"uses": {
+			"pizza": 40
+		},
+		"glyphs": ["mulapisu"]
+	},
+	"majuna": {
+		"compound": "majuna",
+		"uses": {
+			"elderly": 36,
+			"old": 33,
+			"senior": 21,
+			"historical": 20,
+			"ancient": 17,
+			"elder": 15
+		},
+		"glyphs": ["majuna"]
+	},
+	"powe": {
+		"compound": "powe",
+		"uses": {
+			"fake": 36,
+			"pretend": 33,
+			"trick": 31,
+			"false": 25,
+			"myth": 21,
+			"lie (saying untruth)": 21,
+			"fraud": 20,
+			"trap": 19,
+			"illusion": 15,
+			"fantasy": 14
+		},
+		"glyphs": ["powe"]
+	},
+	"misa suli": {
+		"compound": "misa suli",
+		"uses": {
+			"capybara": 30
+		}
+	},
+	"isipin": {
+		"compound": "isipin",
+		"uses": {
+			"think": 29,
+			"consciousness": 18,
+			"imagination": 15,
+			"theory": 13
+		},
+		"glyphs": ["isipin"]
+	},
+	"unu": {
+		"compound": "unu",
+		"uses": {
+			"purple": 27
+		},
+		"glyphs": ["unu"]
+	},
+	"pake": {
+		"compound": "pake",
+		"uses": {
+			"prevent": 30,
+			"stop": 27,
+			"lock": 20,
+			"forbid": 20,
+			"wall": 17,
+			"interrupt": 16,
+			"intervention": 14,
+			"deny": 13,
+			"limitation": 13,
+			"cease": 13,
+			"restrict": 13
+		},
+		"glyphs": ["pake"]
+	},
+	"linluwi": {
+		"compound": "linluwi",
+		"uses": {
+			"network": 25,
+			"Internet": 15,
+			"virtual": 13,
+			"web": 9,
+			"digital": 8,
+			"connection": 8,
+			"net": 7
+		},
+		"glyphs": ["linluwi"]
+	},
+	"kapesi": {
+		"compound": "kapesi",
+		"uses": {
+			"brown": 24,
+			"grey": 7
+		},
+		"glyphs": ["kapesi"]
+	},
+	"wa": {
+		"compound": "wa",
+		"uses": {
+			"whoa": 23,
+			"wow": 11
+		},
+		"glyphs": ["wa"]
+	},
+	"kiki": {
+		"compound": "kiki",
+		"uses": {
+			"spiky": 21,
+			"sharp": 14,
+			"angle": 8,
+			"point": 6
+		},
+		"glyphs": ["kiki"]
+	},
+	"sutopatikuna": {
+		"compound": "sutopatikuna",
+		"uses": {
+			"platypus": 20
+		},
+		"glyphs": ["sutopatikuna"]
+	},
+	"misa": {
+		"compound": "misa",
+		"uses": {
+			"Glires or Eulipotyphla": 18,
+			"capybara": 10
+		},
+		"glyphs": ["misa"]
+	},
+	"kan": {
+		"compound": "kan",
+		"uses": {
+			"alongside": 17,
+			"together": 16,
+			"with": 13,
+			"associated": 9,
+			"involved": 8,
+			"amid": 7
+		},
+		"glyphs": ["kan"]
+	},
+	"waleja": {
+		"compound": "waleja",
+		"uses": {
+			"context": 15,
+			"circumstance": 14,
+			"attention": 10,
+			"theme": 9,
+			"situation": 8,
+			"background": 8,
+			"emphasize": 8,
+			"emphasis": 7,
+			"topic": 6,
+			"case": 5,
+			"subject": 4,
+			"premise": 4
+		},
+		"glyphs": ["waleja"]
+	},
+	"kuntu": {
+		"compound": "kuntu",
+		"uses": {
+			"laughter": 14,
+			"chuckle": 13,
+			"laugh": 8,
+			"comedy": 8
+		},
+		"glyphs": ["kuntu"]
+	},
+	"ete": {
+		"compound": "ete",
+		"uses": {
+			"exceed": 20,
+			"beyond": 14
+		},
+		"glyphs": ["ete"]
+	},
+	"loka": {
+		"compound": "loka",
+		"uses": {
+			"limb": 13
+		},
+		"glyphs": ["loka"]
+	},
+	"po": {
+		"compound": "po",
+		"uses": {
+			"four": 10
+		},
+		"glyphs": ["po"]
+	},
+	"taki": {
+		"compound": "taki",
+		"uses": {
+			"bond": 10,
+			"attract": 8,
+			"attach": 8,
+			"clip": 4
+		},
+		"glyphs": ["taki"]
+	},
+	"oke": {
+		"compound": "oke",
+		"uses": {
+			"OK": 10,
+			"alright": 9,
+			"fine": 7
+		},
+		"glyphs": ["oke"]
+	},
+	"ke": {
+		"compound": "ke",
+		"uses": {
+			"alright": 9
+		},
+		"glyphs": ["ke"]
+	},
+	"teje": {
+		"compound": "teje",
+		"uses": {
+			"right (not left)": 9
+		},
+		"glyphs": ["teje"]
+	},
+	"soto": {
+		"compound": "soto",
+		"uses": {
+			"left (not right)": 8
+		},
+		"glyphs": ["soto"]
+	},
+	"pata": {
+		"compound": "pata",
+		"uses": {
+			"sibling": 7,
+			"cousin": 6
+		},
+		"glyphs": ["pata"]
+	},
+	"kamalawala": {
+		"compound": "kamalawala",
+		"uses": {
+			"revolution": 7
+		},
+		"glyphs": ["kamalawala"]
+	},
+	"likujo": {
+		"compound": "likujo",
+		"uses": {
+			"seven": 7,
+			"gathering": 7,
+			"collection": 3
+		},
+		"glyphs": ["likujo"]
+	},
+	"peto": {
+		"compound": "peto",
+		"uses": {
+			"cry": 7
+		},
+		"glyphs": ["peto"]
+	},
+	"pomotolo": {
+		"compound": "pomotolo",
+		"uses": {
+			"tomato": 7
+		},
+		"glyphs": ["pomotolo"]
+	},
+	"te": {
+		"compound": "te",
+		"uses": {
+			"(opening quotation particle)": 7
+		},
+		"glyphs": ["te"]
+	},
+	"to": {
+		"compound": "to",
+		"uses": {
+			"(closing quotation particle)": 7
+		},
+		"glyphs": ["to"]
+	},
+	"usawi": {
+		"compound": "usawi",
+		"uses": {
+			"magic": 7
+		},
+		"glyphs": ["usawi"]
+	},
+	"Pingo": {
+		"compound": "Pingo",
+		"uses": {
+			"car": 6
+		},
+		"glyphs": ["Pingo"]
+	},
+	"kese": {
+		"compound": "kese",
+		"uses": {
+			"LGBTQ+": 6
+		},
+		"glyphs": ["kese"]
+	},
+	"san": {
+		"compound": "san",
+		"uses": {
+			"three": 4
+		},
+		"glyphs": ["san"]
+	},
+	"ewe": {
+		"compound": "ewe",
+		"uses": {
+			"stone": 3
+		},
+		"glyphs": ["ewe"]
+	}
+}

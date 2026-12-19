@@ -1,14 +1,18 @@
 import { client } from '@kulupu-linku/sona/client';
 import { PUBLIC_BASE_URL } from '$app/env/public';
 import { getRequestEvent } from '$app/server';
-import { fetchKu } from './ku';
 import type {
 	CacheStorage as CfCacheStorage,
 	Response as CfResponse
 } from '@cloudflare/workers-types';
-import { env, waitUntil } from 'cloudflare:workers';
+import { waitUntil } from 'cloudflare:workers';
 
-const CACHE_PREFIX = 'https://nimi.li/_cache/';
+// NOTE: bump if the cache shape ever changes
+const CACHE_PREFIX = 'https://nimi.li/_cache/v2/';
+
+// stale while revalidate
+const EDGE_FRESH_MS = 60 * 60 * 1000;
+const EDGE_TTL_SECONDS = 7 * 24 * 60 * 60;
 
 type Cached<T> = { data: T; lastUpdated: number };
 
@@ -38,7 +42,7 @@ function putMemory(key: string, data: unknown) {
 	}
 }
 
-type CacheSource = 'memory' | 'edge' | 'kv' | 'kv-stale' | 'origin';
+type CacheSource = 'memory' | 'edge' | 'edge-stale' | 'origin';
 
 function startTiming(key: string) {
 	let timings: string[];
@@ -62,19 +66,12 @@ function getEdgeCache() {
 	return (caches as unknown as CfCacheStorage).default;
 }
 
-function getKv() {
-	try {
-		return env.CACHE_KV;
-	} catch {
-		return undefined;
-	}
-}
-
-async function putCache(cacheKey: string, data: unknown) {
-	const response = new Response(JSON.stringify(data), {
+async function putCache<T>(cacheKey: string, data: T) {
+	const entry: Cached<T> = { data, lastUpdated: Date.now() };
+	const response = new Response(JSON.stringify(entry), {
 		headers: {
 			'Content-Type': 'application/json',
-			'Cache-Control': 's-maxage=3600'
+			'Cache-Control': `s-maxage=${EDGE_TTL_SECONDS}`
 		}
 	}) as unknown as CfResponse;
 	await getEdgeCache().put(cacheKey, response);
@@ -93,8 +90,8 @@ export function ensureOk<
 }
 
 async function makeCachedRequest<T>(key: string, fetchData: () => Promise<T>) {
-	const kv = getKv();
-	if (!kv) {
+	// not available while building
+	if (typeof caches === 'undefined') {
 		return await fetchData();
 	}
 
@@ -106,53 +103,38 @@ async function makeCachedRequest<T>(key: string, fetchData: () => Promise<T>) {
 		return remembered.data as T;
 	}
 
-	const cache = getEdgeCache();
 	const cacheKey = `${CACHE_PREFIX}${key}`;
-	const cached = await cache.match(cacheKey);
-	if (cached) {
-		const data = (await cached.json()) as T;
+
+	async function refresh() {
+		const data = await fetchData();
 		putMemory(key, data);
-		endTiming('edge');
-		return data;
-	}
-
-	const kvCached = (await kv.get(key, 'json')) as Cached<T> | null;
-
-	const oneHour = 60 * 60 * 1000;
-	const isStale = !kvCached || Date.now() - kvCached.lastUpdated > oneHour;
-
-	if (!isStale) {
-		waitUntil(putCache(cacheKey, kvCached.data));
-		putMemory(key, kvCached.data);
-		endTiming('kv');
-		return kvCached.data;
-	}
-
-	const refresh = fetchData().then(async (data) => {
-		putMemory(key, data);
-		await Promise.all([
-			putCache(cacheKey, data),
-			kv.put(
-				key,
-				JSON.stringify({
-					data,
-					lastUpdated: Date.now()
-				} satisfies Cached<T>)
-			)
-		]).catch((e) => console.error('cache write failed', key, e));
-
-		return data;
-	});
-
-	if (kvCached) {
 		waitUntil(
-			refresh.catch((e) => console.error('refresh failed', key, e))
+			putCache(cacheKey, data).catch((e) =>
+				console.error('cache write failed', key, e)
+			)
 		);
-		endTiming('kv-stale');
-		return kvCached.data;
+		return data;
 	}
 
-	const data = await refresh;
+	const response = await getEdgeCache().match(cacheKey);
+	if (response) {
+		const { data, lastUpdated } = (await response.json()) as Cached<T>;
+		// also keeps this isolate from starting another refresh while one runs
+		putMemory(key, data);
+
+		if (Date.now() - lastUpdated <= EDGE_FRESH_MS) {
+			endTiming('edge');
+			return data;
+		}
+
+		waitUntil(
+			refresh().catch((e) => console.error('refresh failed', key, e))
+		);
+		endTiming('edge-stale');
+		return data;
+	}
+
+	const data = await refresh();
 	endTiming('origin');
 	return data;
 }
@@ -223,15 +205,6 @@ export async function getLukaPonaSigns({
 	);
 }
 
-export async function getLanguages({ fetch }: RequestEvent) {
-	return makeCachedRequest('languages', () =>
-		client({ fetch, baseUrl: PUBLIC_BASE_URL })
-			.v2.languages.$get()
-			.then(ensureOk)
-			.then((res) => res.json())
-	);
-}
-
 export async function getLipamanka({ fetch }: RequestEvent) {
 	return makeCachedRequest('lipamanka', async () => {
 		const rawText = await fetch('https://lipamanka.gay/essays/dictionary')
@@ -259,8 +232,4 @@ export async function getLipamanka({ fetch }: RequestEvent) {
 		console.error('lipamanka failed', e);
 		return {} as Record<string, string>;
 	});
-}
-
-export async function getKu({ fetch }: RequestEvent) {
-	return makeCachedRequest('ku', () => fetchKu({ fetch }));
 }

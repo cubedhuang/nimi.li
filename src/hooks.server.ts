@@ -1,6 +1,6 @@
 import { redirect } from '@sveltejs/kit';
+import languages from 'virtual:languages';
 
-import { getLanguages } from '#lib/server/fetch.js';
 import { negotiateLanguage } from '#lib/server/language.js';
 import {
 	SETTINGS_COOKIE,
@@ -31,9 +31,6 @@ export async function handle({ event, resolve }) {
 	}
 
 	event.locals.serverTimings = [];
-
-	const languages = await getLanguages(event);
-	event.locals.languages = languages;
 
 	let cookieLang = event.cookies.get('lang');
 	if (cookieLang !== undefined && !Object.hasOwn(languages, cookieLang)) {
