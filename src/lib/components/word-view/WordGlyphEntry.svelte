@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { resolve } from '$app/paths';
 
-	import type { ListGlyph, ListWord } from '#lib/types.js';
+	import type { DictionaryWord } from '#lib/types.js';
 
 	import {
 		categoryTextColors,
@@ -12,16 +12,15 @@
 	import { getShownGlyphs } from './getShownGlyphs';
 
 	interface Props {
-		word: ListWord;
-		glyphs: ListGlyph[] | undefined;
+		word: DictionaryWord;
 		eager?: boolean;
 		onclick?: () => void;
 	}
 
-	const { word, glyphs, eager, onclick }: Props = $props();
+	const { word, eager, onclick }: Props = $props();
 	const settings = getSettings();
 
-	const shownGlyphs = $derived(getShownGlyphs(word, glyphs));
+	const shownGlyphs = $derived(getShownGlyphs(word));
 </script>
 
 <a
@@ -38,7 +37,7 @@
 	    focus-visible:z-10 focus-visible:outline-2 focus-visible:outline-solid hv:bg-secondary hv:text-secondary-foreground"
 >
 	{#if settings.sitelenMode === 'pona'}
-		{#if shownGlyphs?.length}
+		{#if shownGlyphs.length}
 			<p class="flex justify-center py-1">
 				{#each shownGlyphs as glyph (glyph.id)}
 					<img

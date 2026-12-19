@@ -25,6 +25,11 @@ export function parseSettingsCookie(
 	}
 }
 
+export function getSettingsCookie() {
+	const value = document.cookie.match(/(?:^|; )settings=([^;]*)/)?.[1];
+	return value && decodeURIComponent(value);
+}
+
 export function writeSettingsCookie(values: Record<string, unknown>) {
 	if (!browser) return;
 

@@ -9,6 +9,12 @@
 	const { data } = $props();
 	const settings = getSettings();
 
+	const words = $derived(
+		Object.values(data.words).filter(
+			(word) => word.usage_category !== 'sandbox'
+		)
+	);
+
 	let search = $state('');
 
 	let books = $state(
@@ -37,8 +43,7 @@
 
 <WordView
 	bind:search
-	words={Object.values(data.words)}
-	glyphs={data.glyphs}
+	{words}
 	bind:books
 	bind:sortingMethod={settings.sortingMethod}
 	revealWord={(referred) => {

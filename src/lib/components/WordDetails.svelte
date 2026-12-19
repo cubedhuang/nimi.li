@@ -4,7 +4,7 @@
 		categoryTextColors,
 		getUcsur
 	} from '#lib/util.js';
-	import type { ListGlyph, ListWord, WordDetail } from '#lib/types.js';
+	import type { DictionaryWord } from '#lib/types.js';
 
 	import Copy from '#lib/components/Copy.svelte';
 	import Details from '#lib/components/Details.svelte';
@@ -21,17 +21,13 @@
 	import GlyphInfo from './GlyphInfo.svelte';
 
 	interface Props {
-		word: ListWord | null;
-		glyphs: ListGlyph[] | undefined;
-		details: Record<string, WordDetail>;
+		word: DictionaryWord | null;
 		onrefer: (word: string) => void;
 		onclose: (word: string) => void;
 	}
 
 	let {
 		word: possibleWord = $bindable(),
-		glyphs,
-		details,
 		onrefer,
 		onclose
 	}: Props = $props();
@@ -49,8 +45,7 @@
 	onclose={(word) => onclose(word.id)}
 >
 	{#snippet children(word)}
-		{@const detail = details[word.id]}
-		{@const audioUrl = detail?.audio[0]?.link}
+		{@const audioUrl = word.audio[0]?.link}
 
 		<div class="flex items-end">
 			<h2 lang="tok" class="text-2xl">{word.word}</h2>
@@ -63,9 +58,9 @@
 					more
 				</a>
 
-				{#if detail?.resources?.sona_pona}
+				{#if word.resources?.sona_pona}
 					<a
-						href={detail.resources.sona_pona}
+						href={word.resources.sona_pona}
 						target="_blank"
 						rel="external noreferrer noopener"
 						class="interactable p-1"
@@ -192,13 +187,13 @@
 			</p>
 		{/if}
 
-		{#if detail?.lipamanka}
+		{#if word.lipamanka}
 			<div class="mt-2">
-				<LipamankaData {word} content={detail.lipamanka} />
+				<LipamankaData {word} content={word.lipamanka} />
 			</div>
 		{/if}
 
-		{#if detail?.pu_verbatim?.en}
+		{#if word.pu_verbatim?.en}
 			<h3 class="mt-2 flex items-center text-lg">
 				pu definition
 				<a
@@ -212,10 +207,10 @@
 				</a>
 			</h3>
 
-			<PuData data={detail.pu_verbatim} />
+			<PuData data={word.pu_verbatim} />
 		{/if}
 
-		{#if detail?.ku_data}
+		{#if word.ku_data}
 			<h3 class="mt-2 flex items-center text-lg">
 				ku translations
 				<a
@@ -229,20 +224,20 @@
 				</a>
 			</h3>
 
-			<KuData data={detail.ku_data} />
+			<KuData data={word.ku_data} />
 		{/if}
 
 		<h3 class="mt-2 text-lg">origin</h3>
 
 		<WordEtymology {word} />
 
-		{#if glyphs?.length && detail}
+		{#if word.glyphs.length}
 			<h3 class="mt-2 mb-1 text-lg">sitelen pona</h3>
 			<GlyphInfo
-				glyphs={detail.glyphs}
+				glyphs={word.glyphs}
 				showSandbox={word.usage_category === 'sandbox' ||
-					glyphs[0].usage_category === 'obscure' ||
-					glyphs[0].usage_category === 'sandbox'}
+					word.glyphs[0].usage_category === 'obscure' ||
+					word.glyphs[0].usage_category === 'sandbox'}
 			/>
 		{:else if word.representations?.ligatures?.length}
 			<h3 class="mt-2 text-lg">sitelen pona</h3>

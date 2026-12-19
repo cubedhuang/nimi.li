@@ -1,7 +1,5 @@
-import type { Language } from '@kulupu-linku/sona';
+import type { Language, Word } from '@kulupu-linku/sona';
 import type { Book, UsageCategory } from '@kulupu-linku/sona/utils';
-
-import type { ListWord } from './types';
 
 /** use whenever getting a user-defined string on an object to prevent bad stuff */
 export function getOwn<T>(
@@ -59,18 +57,18 @@ export const categoryIndex = Object.fromEntries(
 	usageCategories.map((category, index) => [category, index] as const)
 ) as Record<UsageCategory, number>;
 
-export function azWordSort(a: ListWord, b: ListWord) {
+export function azWordSort(a: Word, b: Word) {
 	return a.word.toLowerCase().localeCompare(b.word.toLowerCase());
 }
 
-export function recognitionWordSort(a: ListWord, b: ListWord) {
+export function recognitionWordSort(a: Word, b: Word) {
 	const result = getWordRecognition(b) - getWordRecognition(a);
 
 	if (result === 0) return azWordSort(a, b);
 	return result;
 }
 
-export function combinedWordSort(a: ListWord, b: ListWord) {
+export function combinedWordSort(a: Word, b: Word) {
 	if (a.usage_category === b.usage_category) return azWordSort(a, b);
 	return categoryIndex[a.usage_category] - categoryIndex[b.usage_category];
 }
@@ -109,7 +107,7 @@ export function getUsageCategoryFromPercent(
 	return 'sandbox';
 }
 
-export function getUcsur(word: ListWord) {
+export function getUcsur(word: Word) {
 	if (!word.representations?.ucsur) return '';
 
 	return String.fromCodePoint(

@@ -7,7 +7,11 @@
 
 	const { data } = $props();
 
-	let words = $derived(Object.values(data.words));
+	const words = $derived(
+		Object.values(data.words).filter(
+			(word) => word.usage_category === 'sandbox'
+		)
+	);
 </script>
 
 <Meta
@@ -34,7 +38,6 @@
 
 <WordView
 	{words}
-	glyphs={data.glyphs}
 	revealWord={(referred) => {
 		if (!words.some((word) => word.word === referred)) {
 			goto(resolve('/[nimi]', { nimi: referred }));

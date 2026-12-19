@@ -1,5 +1,5 @@
 <script lang="ts">
-	import type { ListGlyph, ListWord } from '#lib/types.js';
+	import type { DictionaryWord } from '#lib/types.js';
 
 	import { categoryBackgroundColors } from '#lib/util.js';
 	import { getSettings } from '#lib/settings/index.js';
@@ -10,23 +10,22 @@
 	import { getShownGlyphs } from './getShownGlyphs';
 
 	interface Props {
-		word: ListWord;
-		glyphs: ListGlyph[] | undefined;
+		word: DictionaryWord;
 		eager?: boolean;
 		onclick?: () => void;
 	}
 
-	const { word, glyphs, eager, onclick }: Props = $props();
+	const { word, eager, onclick }: Props = $props();
 	const settings = getSettings();
 </script>
 
 <Space href={resolve('/[nimi]', { nimi: word.id })} {onclick} id={word.id}>
 	{#if settings.sitelenMode === 'pona'}
-		{#if glyphs?.length}
+		{#if word.glyphs.length}
 			<div
 				class="float-right ml-2 flex flex-col items-end gap-2 text-right"
 			>
-				{#each getShownGlyphs(word, glyphs) as glyph (glyph.id)}
+				{#each getShownGlyphs(word) as glyph (glyph.id)}
 					<img
 						src="/internal/api/glyph/{glyph.id}.svg"
 						alt={glyph.id}

@@ -1,8 +1,8 @@
 <script lang="ts">
-	import type { ListWord } from '#lib/types.js';
+	import type { Word } from '@kulupu-linku/sona';
 
 	interface Props {
-		word: ListWord;
+		word: Word;
 	}
 
 	const { word }: Props = $props();

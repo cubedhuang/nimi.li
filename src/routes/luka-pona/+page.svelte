@@ -39,11 +39,13 @@
 
 		return signs
 			.map(
-				(data) =>
+				(sign) =>
 					[
-						data,
+						sign,
 						Math.max(
-							...data.words.map((word) => scoreSearch(word, q))
+							...sign.words.map((word) =>
+								scoreSearch(word, q, data.lang)
+							)
 						)
 					] as const
 			)

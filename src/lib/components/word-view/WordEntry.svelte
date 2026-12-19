@@ -1,5 +1,5 @@
 <script lang="ts">
-	import type { ListGlyph, ListWord } from '#lib/types.js';
+	import type { DictionaryWord } from '#lib/types.js';
 
 	import {
 		categoryTextColors,
@@ -10,13 +10,12 @@
 	import { resolve } from '$app/paths';
 
 	interface Props {
-		word: ListWord;
-		glyphs: ListGlyph[] | undefined;
+		word: DictionaryWord;
 		eager?: boolean;
 		onclick?: () => void;
 	}
 
-	const { word, glyphs, eager, onclick }: Props = $props();
+	const { word, eager, onclick }: Props = $props();
 	const settings = getSettings();
 </script>
 
@@ -33,10 +32,10 @@
 	class="group flex gap-1 px-2 py-0.5 outline-offset-2 outline-accent transition first:rounded-t-md last:rounded-b-md focus-visible:z-10 focus-visible:outline-2 focus-visible:outline-solid hv:bg-secondary hv:text-secondary-foreground"
 >
 	{#if settings.sitelenMode === 'pona'}
-		{#if glyphs?.length}
+		{#if word.glyphs.length}
 			<img
-				src="/internal/api/glyph/{glyphs[0].id}.svg"
-				alt={glyphs[0].id}
+				src="/internal/api/glyph/{word.glyphs[0].id}.svg"
+				alt={word.glyphs[0].id}
 				width="24"
 				height="24"
 				loading={eager ? 'eager' : 'lazy'}

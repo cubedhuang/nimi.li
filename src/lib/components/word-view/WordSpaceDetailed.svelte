@@ -1,5 +1,5 @@
 <script lang="ts">
-	import type { ListGlyph, ListWord } from '#lib/types.js';
+	import type { DictionaryWord } from '#lib/types.js';
 
 	import { categoryBackgroundColors } from '#lib/util.js';
 	import { getSettings } from '#lib/settings/index.js';
@@ -9,16 +9,15 @@
 	import { getShownGlyphs } from './getShownGlyphs';
 
 	interface Props {
-		word: ListWord;
-		glyphs: ListGlyph[] | undefined;
+		word: DictionaryWord;
 		eager?: boolean;
 		onclick?: () => void;
 	}
 
-	const { word, glyphs, eager, onclick }: Props = $props();
+	const { word, eager, onclick }: Props = $props();
 	const settings = getSettings();
 
-	const shownGlyphs = $derived(getShownGlyphs(word, glyphs));
+	const shownGlyphs = $derived(getShownGlyphs(word));
 
 	const etymology = $derived.by(() => {
 		const text = word.translations.etymology;
@@ -41,7 +40,7 @@
 	class="flex gap-4 p-5 hover:scale-[1.01]"
 >
 	<div class="flex w-10 shrink-0 flex-col items-center gap-2">
-		{#if shownGlyphs?.length}
+		{#if shownGlyphs.length}
 			{#each shownGlyphs as glyph (glyph.id)}
 				<img
 					src="/internal/api/glyph/{glyph.id}.svg"

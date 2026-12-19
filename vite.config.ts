@@ -42,8 +42,11 @@ export default defineConfig({
 					exclude: [
 						'<build>',
 						'<files>',
+						'/',
+						'/sandbox',
 						'/internal/api/ss/*',
-						'/internal/api/glyph/*'
+						'/internal/api/glyph/*',
+						'/internal/api/words/*'
 					]
 				}
 			})

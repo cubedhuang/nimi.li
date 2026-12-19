@@ -14,29 +14,7 @@ export type SignData = {
 	signs: Sign[];
 };
 
-export type ListWord = Pick<
-	Word,
-	| 'id'
-	| 'word'
-	| 'author'
-	| 'book'
-	| 'coined_era'
-	| 'creation_date'
-	| 'deprecated'
-	| 'representations'
-	| 'see_also'
-	| 'source_language'
-	| 'translations'
-	| 'usage_category'
-	| 'usage'
->;
-
-export type ListGlyph = Pick<Glyph, 'id' | 'word_id' | 'usage_category'>;
-
-export type WordDetail = Pick<
-	Word,
-	'audio' | 'ku_data' | 'pu_verbatim' | 'resources'
-> & {
+export type DictionaryWord = Word & {
 	glyphs: Glyph[];
 	lipamanka?: string;
 };

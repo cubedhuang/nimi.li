@@ -1,12 +1,12 @@
 <script lang="ts">
 	import type { Action } from 'svelte/action';
 
-	import type { ListWord } from '#lib/types.js';
+	import type { Word } from '@kulupu-linku/sona';
 
 	import ExternalLink from './icons/ExternalLink.svelte';
 
 	interface Props {
-		word: ListWord;
+		word: Word;
 		content: string;
 		space?: boolean;
 	}

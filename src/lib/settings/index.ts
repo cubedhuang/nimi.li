@@ -1,6 +1,5 @@
 export { SETTINGS_COOKIE, SETTINGS_COOKIE_OPTIONS } from './cookie';
 export {
-	htmlAppearanceAttributes,
 	fonts,
 	isDarkTheme,
 	themes,
@@ -8,7 +7,6 @@ export {
 	type Theme
 } from './appearance.svelte';
 export {
-	createSettings,
 	getSettings,
 	initSettings,
 	screenWidths,

@@ -1,6 +1,4 @@
 <script lang="ts">
-	import { onMount } from 'svelte';
-
 	import { outclick } from '#lib/actions/outclick.js';
 	import PaintBrushIconMini from '#lib/components/icons/PaintBrushIconMini.svelte';
 	import { getSettings } from '#lib/settings/index.js';
@@ -12,10 +10,6 @@
 
 	const settings = getSettings();
 	let opened = $state(false);
-
-	onMount(() => {
-		settings.nthTime += 1;
-	});
 
 	$effect(() => {
 		if (settings.nthTime === 2) {

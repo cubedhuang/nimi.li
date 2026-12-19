@@ -1,9 +1,10 @@
 <script lang="ts">
-	import { getAbortSignal, tick } from 'svelte';
+	import { tick } from 'svelte';
 	import { page } from '$app/state';
-	import type { ListGlyph, ListWord, WordDetail } from '#lib/types.js';
+	import type { DictionaryWord } from '#lib/types.js';
 
 	import { focusFirstElement } from '#lib/actions/focusFirstElement.js';
+	import { dictionaryUrl } from '#lib/dictionary.js';
 	import { filter } from '#lib/search.js';
 	import { getSettings, type SortingMethod } from '#lib/settings/index.js';
 	import {
@@ -32,8 +33,7 @@
 
 	interface Props {
 		search?: string;
-		words: ListWord[];
-		glyphs: Record<string, ListGlyph[]>;
+		words: DictionaryWord[];
 		books?: { name: Book; shown: boolean }[];
 		sortingMethod?: SortingMethod;
 		revealWord: (word: string) => void;
@@ -43,7 +43,6 @@
 	let {
 		search = $bindable(''),
 		words,
-		glyphs,
 		books = $bindable(),
 		sortingMethod = $bindable('alphabetical'),
 		revealWord,
@@ -61,7 +60,7 @@
 		books?.filter((book) => book.shown).map((book) => book.name)
 	);
 
-	function genericFilter(word: ListWord) {
+	function genericFilter(word: DictionaryWord) {
 		return (
 			shownCategories.includes(word.usage_category) &&
 			(!shownBooks || shownBooks.includes(word.book))
@@ -73,27 +72,13 @@
 	);
 
 	let moreOptions = $state(false);
-	let selectedWord = $state<ListWord | null>(null);
+	let selectedWord = $state<DictionaryWord | null>(null);
 
 	const EAGER_WORDS = 24;
 
-	function selectWord(word: ListWord) {
+	function selectWord(word: DictionaryWord) {
 		selectedWord = selectedWord?.id === word.id ? null : word;
 	}
-
-	const lang = $derived(page.data.lang);
-	let details = $state.raw<Record<string, WordDetail>>({});
-
-	$effect(() => {
-		fetch(`/internal/api/words/${lang}`, {
-			priority: 'low',
-			credentials: 'omit',
-			signal: getAbortSignal()
-		})
-			.then((res) => res.json() as Promise<typeof details>)
-			.then((data) => (details = data))
-			.catch(() => {});
-	});
 
 	const genericSorter = $derived(
 		sortingMethod === 'alphabetical'
@@ -106,8 +91,17 @@
 	// TODO: restore missing definitions alert
 
 	const sortedWords = $derived(genericFilteredWords.toSorted(genericSorter));
-	const filteredWords = $derived(filter(sortedWords, search, details, lang));
+	const filteredWords = $derived(filter(sortedWords, search, page.data.lang));
 </script>
+
+<svelte:head>
+	<link
+		rel="preload"
+		as="fetch"
+		crossorigin="anonymous"
+		href={dictionaryUrl(page.data.lang)}
+	/>
+</svelte:head>
 
 <Search
 	placeholder="o alasa..."
@@ -275,7 +269,6 @@
 		{#each filteredWords as word, i (word.id)}
 			<WordEntry
 				{word}
-				glyphs={glyphs[word.id]}
 				eager={i < EAGER_WORDS}
 				onclick={() => selectWord(word)}
 			/>
@@ -290,7 +283,6 @@
 			{#each filteredWords as word, i (word.id)}
 				<WordGlyphEntry
 					{word}
-					glyphs={glyphs[word.id]}
 					eager={i < EAGER_WORDS}
 					onclick={() => selectWord(word)}
 				/>
@@ -302,7 +294,6 @@
 		{#each filteredWords as word, i (word.id)}
 			<WordSpaceDetailed
 				{word}
-				glyphs={glyphs[word.id]}
 				eager={i < EAGER_WORDS}
 				onclick={() => selectWord(word)}
 			/>
@@ -313,7 +304,6 @@
 		{#each filteredWords as word, i (word.id)}
 			<WordSpace
 				{word}
-				glyphs={glyphs[word.id]}
 				eager={i < EAGER_WORDS}
 				onclick={() => selectWord(word)}
 			/>
@@ -328,8 +318,6 @@
 
 <WordDetails
 	bind:word={selectedWord}
-	glyphs={glyphs[selectedWord?.id ?? '']}
-	{details}
 	onrefer={(referred) => {
 		if (!filteredWords.some((word) => word.id === referred)) {
 			search = '';

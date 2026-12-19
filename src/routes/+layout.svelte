@@ -26,10 +26,8 @@
 
 	import type { LayoutProps } from './$types';
 
-	let { children, data }: LayoutProps = $props();
-	// we don't care about updates to this after initial load
-	// svelte-ignore state_referenced_locally
-	const settings = initSettings(data.settingsCookie);
+	let { children }: LayoutProps = $props();
+	const settings = initSettings();
 
 	const routes = [
 		{ name: 'dictionary', id: '/(words)' },
