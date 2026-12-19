@@ -8,7 +8,6 @@
 	import WordUsageSummary from '../WordUsageSummary.svelte';
 	import { resolve } from '$app/paths';
 	import { getShownGlyphs } from './getShownGlyphs';
-	import { loadWordDetail } from '#lib/wordDetail.js';
 
 	interface Props {
 		word: ListWord;
@@ -21,13 +20,7 @@
 	const settings = getSettings();
 </script>
 
-<Space
-	href={resolve('/[nimi]', { nimi: word.id })}
-	{onclick}
-	id={word.id}
-	onpointerdown={() => loadWordDetail(word.id)}
-	onfocus={() => loadWordDetail(word.id)}
->
+<Space href={resolve('/[nimi]', { nimi: word.id })} {onclick} id={word.id}>
 	{#if settings.sitelenMode === 'pona'}
 		{#if glyphs?.length}
 			<div

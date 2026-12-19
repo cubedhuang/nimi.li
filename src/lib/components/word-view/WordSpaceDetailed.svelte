@@ -7,7 +7,6 @@
 	import WordUsageSummary from '../WordUsageSummary.svelte';
 	import { resolve } from '$app/paths';
 	import { getShownGlyphs } from './getShownGlyphs';
-	import { loadWordDetail } from '#lib/wordDetail.js';
 
 	interface Props {
 		word: ListWord;
@@ -39,8 +38,6 @@
 	href={resolve('/[nimi]', { nimi: word.id })}
 	{onclick}
 	id={word.id}
-	onpointerdown={() => loadWordDetail(word.id)}
-	onfocus={() => loadWordDetail(word.id)}
 	class="flex gap-4 p-5 hover:scale-[1.01]"
 >
 	<div class="flex w-10 shrink-0 flex-col items-center gap-2">

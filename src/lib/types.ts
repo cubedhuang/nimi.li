@@ -40,8 +40,10 @@ export type ListGlyph = Pick<
 	'id' | 'word_id' | 'usage_category' | 'svg'
 >;
 
-export type WordDetail = {
-	word: Word;
+export type WordDetail = Pick<
+	Word,
+	'audio' | 'ku_data' | 'pu_verbatim' | 'resources'
+> & {
 	glyphs: Glyph[];
-	lipamanka: string | null;
+	lipamanka?: string;
 };

@@ -1,6 +1,5 @@
 <script lang="ts">
 	import { resolve } from '$app/paths';
-	import { loadWordDetail } from '#lib/wordDetail.js';
 
 	import type { ListGlyph, ListWord } from '#lib/types.js';
 
@@ -34,8 +33,6 @@
 			onclick();
 		}
 	}}
-	onpointerdown={() => loadWordDetail(word.id)}
-	onfocus={() => loadWordDetail(word.id)}
 	id={word.id}
 	class="group flex flex-col items-center border-r border-b p-2 text-center outline-offset-2 outline-accent transition first:rounded-tl-md
 	    focus-visible:z-10 focus-visible:outline-2 focus-visible:outline-solid hv:bg-secondary hv:text-secondary-foreground"

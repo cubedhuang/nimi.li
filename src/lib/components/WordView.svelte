@@ -1,10 +1,10 @@
 <script lang="ts">
-	import { tick } from 'svelte';
-	import type { ListGlyph, ListWord } from '#lib/types.js';
+	import { getAbortSignal, tick } from 'svelte';
+	import { page } from '$app/state';
+	import type { ListGlyph, ListWord, WordDetail } from '#lib/types.js';
 
 	import { focusFirstElement } from '#lib/actions/focusFirstElement.js';
 	import { filter } from '#lib/search.js';
-	import { loadWordDetail } from '#lib/wordDetail.js';
 	import { getSettings, type SortingMethod } from '#lib/settings/index.js';
 	import {
 		azWordSort,
@@ -75,27 +75,25 @@
 	let moreOptions = $state(false);
 	let selectedWord = $state<ListWord | null>(null);
 
-	const OPEN_GRACE_MS = 200;
 	const EAGER_WORDS = 24;
 
-	let pendingWordId: string | null = null;
-	async function selectWord(word: ListWord) {
-		if (selectedWord?.id === word.id || pendingWordId === word.id) {
-			pendingWordId = null;
-			selectedWord = null;
-			return;
-		}
-
-		pendingWordId = word.id;
-		await Promise.race([
-			loadWordDetail(word.id),
-			new Promise((resolve) => setTimeout(resolve, OPEN_GRACE_MS))
-		]);
-		if (pendingWordId !== word.id) return;
-		pendingWordId = null;
-
-		selectedWord = word;
+	function selectWord(word: ListWord) {
+		selectedWord = selectedWord?.id === word.id ? null : word;
 	}
+
+	const lang = $derived(page.data.lang);
+	let details = $state.raw<Record<string, WordDetail>>({});
+
+	$effect(() => {
+		fetch(`/internal/api/words/${lang}`, {
+			priority: 'low',
+			credentials: 'omit',
+			signal: getAbortSignal()
+		})
+			.then((res) => res.json() as Promise<typeof details>)
+			.then((data) => (details = data))
+			.catch(() => {});
+	});
 
 	const genericSorter = $derived(
 		sortingMethod === 'alphabetical'
@@ -331,6 +329,7 @@
 <WordDetails
 	bind:word={selectedWord}
 	glyphs={glyphs[selectedWord?.id ?? '']}
+	{details}
 	onrefer={(referred) => {
 		if (!filteredWords.some((word) => word.id === referred)) {
 			search = '';
