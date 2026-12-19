@@ -145,3 +145,10 @@ export function applyAppearance(settings: Settings) {
 		}
 	});
 }
+
+export function htmlAppearanceAttributes(settings: Settings): string {
+	if (settings.systemTheme) {
+		return `class="${settings.font}" data-light-theme="${settings.lightTheme}" data-dark-theme="${settings.darkTheme}"`;
+	}
+	return `class="${settings.font} ${settings.baseTheme}"`;
+}

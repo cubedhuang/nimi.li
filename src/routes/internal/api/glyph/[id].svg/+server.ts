@@ -1,15 +1,14 @@
 import { error } from '@sveltejs/kit';
-import { getGlyphs, getSandboxGlyphs } from '#lib/server/fetch.js';
+import { getDictionary } from '#lib/server/fetch.js';
 
 export const prerender = true;
 
 export async function entries() {
-	const glyphs = await Promise.all([
-		getGlyphs({ fetch, lang: 'en' }),
-		getSandboxGlyphs({ fetch, lang: 'en' })
-	]);
+	const dictionary = await getDictionary('en');
 
-	return glyphs.flatMap((g) => Object.keys(g)).map((id) => ({ id }));
+	return Object.values(dictionary)
+		.flatMap((word) => word.glyphs)
+		.map(({ id }) => ({ id }));
 }
 
 export async function GET({ fetch, params }) {

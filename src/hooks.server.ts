@@ -4,7 +4,9 @@ import languages from 'virtual:languages';
 import { negotiateLanguage } from '#lib/server/language.js';
 import {
 	SETTINGS_COOKIE,
-	SETTINGS_COOKIE_OPTIONS
+	SETTINGS_COOKIE_OPTIONS,
+	htmlAppearanceAttributes,
+	createSettings
 } from '#lib/settings/index.js';
 
 export async function handle({ event, resolve }) {
@@ -51,8 +53,13 @@ export async function handle({ event, resolve }) {
 			SETTINGS_COOKIE_OPTIONS
 		);
 	}
+	const settings = createSettings(settingsCookie);
 
-	const response = await resolve(event);
+	// crazy hack to get the attributes onto the html
+	const response = await resolve(event, {
+		transformPageChunk: ({ html }) =>
+			html.replace('<html', `<html ${htmlAppearanceAttributes(settings)}`)
+	});
 
 	const { serverTimings } = event.locals;
 	if (serverTimings.length) {

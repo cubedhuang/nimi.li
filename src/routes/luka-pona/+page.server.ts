@@ -1,15 +1,10 @@
-import {
-	getLukaPonaSigns,
-	getSandboxWords,
-	getWords
-} from '#lib/server/fetch.js';
+import { getDictionary, getLukaPonaSigns } from '#lib/server/fetch.js';
 import type { SignData } from '#lib/types.js';
 
-export async function load({ fetch, locals }) {
-	const [words, sandbox, lukaPona] = await Promise.all([
-		getWords({ fetch, lang: locals.lang }),
-		getSandboxWords({ fetch, lang: locals.lang }),
-		getLukaPonaSigns({ fetch, lang: locals.lang })
+export async function load({ locals }) {
+	const [words, lukaPona] = await Promise.all([
+		getDictionary(locals.lang),
+		getLukaPonaSigns(locals.lang)
 	]);
 
 	const lukaPonaData = Object.values(lukaPona);
@@ -21,9 +16,7 @@ export async function load({ fetch, locals }) {
 		} else {
 			signs[sign.definition] = {
 				id: sign.definition,
-				words: sign.definition
-					.split(', ')
-					.map((w) => words[w] ?? sandbox[w]),
+				words: sign.definition.split(', ').map((w) => words[w]),
 				signs: [sign]
 			};
 		}

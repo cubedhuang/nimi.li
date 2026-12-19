@@ -1,4 +1,4 @@
-import { getContext, setContext, untrack } from 'svelte';
+import { getContext, setContext } from 'svelte';
 
 import { browser } from '$app/env';
 
@@ -13,11 +13,7 @@ import {
 	type Font,
 	type Theme
 } from './appearance.svelte';
-import {
-	getSettingsCookie,
-	parseSettingsCookie,
-	writeSettingsCookie
-} from './cookie';
+import { parseSettingsCookie, writeSettingsCookie } from './cookie';
 
 export const sortingMethods = [
 	'alphabetical',
@@ -139,25 +135,24 @@ function toCookieValues(settings: Settings): Record<string, unknown> {
 	return values;
 }
 
-const SETTINGS_CONTEXT = Symbol('settings');
-
-export function initSettings(): Settings {
-	const settings = $state(readSettings(undefined));
-	setContext(SETTINGS_CONTEXT, settings);
+export function createSettings(cookie: string | undefined): Settings {
+	const settings = $state(readSettings(cookie));
 
 	if (browser) {
-		// prerendered pages have the default settings, so wait until hydration
-		$effect(() => {
-			Object.assign(settings, readSettings(getSettingsCookie()));
-			settings.nthTime = untrack(() => settings.nthTime) + 1;
-			document.documentElement.classList.remove('settings-pending');
-		});
 		$effect(() => {
 			writeSettingsCookie(toCookieValues($state.snapshot(settings)));
 		});
 		applyAppearance(settings);
 	}
 
+	return settings;
+}
+
+const SETTINGS_CONTEXT = Symbol('settings');
+
+export function initSettings(cookie: string | undefined): Settings {
+	const settings = createSettings(cookie);
+	setContext(SETTINGS_CONTEXT, settings);
 	return settings;
 }
 

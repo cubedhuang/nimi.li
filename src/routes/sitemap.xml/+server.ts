@@ -1,12 +1,14 @@
 import type { Word } from '@kulupu-linku/sona';
 import type { UsageCategory } from '@kulupu-linku/sona/utils';
-import { getWords } from '#lib/server/fetch.js';
+import { getDictionary } from '#lib/server/fetch.js';
 import { ku } from '#lib/server/ku.js';
 
-export async function GET({ fetch }) {
-	const words = await getWords({ fetch, lang: 'en' });
+export async function GET() {
+	const words = Object.values(await getDictionary('en')).filter(
+		(word) => word.usage_category !== 'sandbox'
+	);
 
-	return new Response(render(Object.values(words), Object.keys(ku)), {
+	return new Response(render(words, Object.keys(ku)), {
 		headers: {
 			'Content-Type': 'application/xml'
 		}

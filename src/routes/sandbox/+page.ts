@@ -1,7 +1,7 @@
-import { getDictionary } from '#lib/dictionary.js';
+import { loadDictionary } from '#lib/dictionary.js';
 
-export const prerender = true;
+export async function load({ fetch, parent }) {
+	const { lang } = await parent();
 
-export async function load({ fetch }) {
-	return { lang: 'en', words: await getDictionary(fetch, 'en') };
+	return { words: await loadDictionary(fetch, lang) };
 }

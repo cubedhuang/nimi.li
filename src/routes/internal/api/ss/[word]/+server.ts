@@ -1,12 +1,12 @@
 import { error } from '@sveltejs/kit';
 import jpeg from 'jpeg-js';
 import { PNG } from 'pngjs/browser';
-import { getWords } from '#lib/server/fetch.js';
+import { getDictionary } from '#lib/server/fetch.js';
 
 export const prerender = true;
 
 export async function entries() {
-	const words = await getWords({ fetch, lang: 'en' });
+	const words = await getDictionary('en');
 
 	return Object.values(words)
 		.filter((word) => word.representations?.sitelen_sitelen)

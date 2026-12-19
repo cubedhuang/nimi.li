@@ -1,18 +1,15 @@
-import type { DictionaryWord } from './types';
+import type { Dictionary } from './types';
 
-export const dictionaryUrl = (lang: string) =>
-	`/internal/api/words/${lang}.json`;
-
-export async function getDictionary(
+export async function loadDictionary(
 	fetch: typeof globalThis.fetch,
 	lang: string
-): Promise<Record<string, DictionaryWord>> {
-	// using fetch while prerendering would embed the dictionary in the page
+): Promise<Dictionary> {
+	// using fetch on the server would embed the whole dictionary in the page
 	if (import.meta.env.SSR) {
-		const { buildDictionary } = await import('./server/dictionary');
-		return buildDictionary(lang);
+		const { getDictionary } = await import('./server/fetch');
+		return getDictionary(lang);
 	}
 
-	const res = await fetch(dictionaryUrl(lang));
+	const res = await fetch(`/internal/api/words/${lang}`);
 	return res.json();
 }

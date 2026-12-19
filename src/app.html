@@ -34,38 +34,13 @@
 			// @ts-check
 			{
 				const html = document.documentElement;
-				// prerendered pages can't include settings, so apply them here
-				let settings = {};
-				try {
-					settings = JSON.parse(
-						decodeURIComponent(
-							document.cookie.match(/(?:^|; )settings=([^;]*)/)[1]
-						)
-					);
-				} catch {}
+				const { lightTheme, darkTheme } = html.dataset;
 
-				const theme = window.matchMedia('(prefers-color-scheme: dark)')
-					.matches
-					? (settings['dark-theme'] ?? 'dark')
-					: (settings['light-theme'] ?? 'light');
-				html.classList.add(
-					settings.font ?? 'font-sans',
-					settings['system-theme'] === false
-						? (settings['base-theme'] ?? 'light')
-						: theme
-				);
-
-				// these change the layout, so hide the page until they're applied
-				if (
-					[
-						'categories',
-						'sortingMethod',
-						'sitelenMode',
-						'viewMode',
-						'screenWidth'
-					].some((key) => key in settings)
-				) {
-					html.classList.add('settings-pending');
+				if (lightTheme && darkTheme) {
+					const isDark = window.matchMedia(
+						'(prefers-color-scheme: dark)'
+					).matches;
+					html.classList.add(isDark ? darkTheme : lightTheme);
 				}
 
 				// see syncThemeColor in appearance.svelte.ts

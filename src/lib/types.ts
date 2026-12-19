@@ -18,3 +18,5 @@ export type DictionaryWord = Word & {
 	glyphs: Glyph[];
 	lipamanka?: string;
 };
+
+export type Dictionary = Record<string, DictionaryWord>;

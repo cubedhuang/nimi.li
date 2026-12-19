@@ -206,10 +206,10 @@
 			</p>
 		{/if}
 
-		{#if data.lipamanka}
-			{#key data.lipamanka}
+		{#if word.lipamanka}
+			{#key word.lipamanka}
 				<div class="mt-4">
-					<LipamankaData {word} content={data.lipamanka} space />
+					<LipamankaData {word} content={word.lipamanka} space />
 				</div>
 			{/key}
 		{/if}
@@ -405,13 +405,13 @@
 	</div>
 
 	<div
-		class:box={data.glyphs.length ||
+		class:box={word.glyphs.length ||
 			word.representations?.ligatures?.length ||
 			word.representations?.ucsur}
 	>
-		{#if data.glyphs.length}
+		{#if word.glyphs.length}
 			<h2 class="mb-2 text-lg">sitelen pona</h2>
-			<GlyphInfo glyphs={data.glyphs} showSandbox />
+			<GlyphInfo glyphs={word.glyphs} showSandbox />
 		{:else if word.representations?.ligatures?.length}
 			<h2 class="text-lg">sitelen pona</h2>
 

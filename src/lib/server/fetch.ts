@@ -7,8 +7,11 @@ import type {
 } from '@cloudflare/workers-types';
 import { waitUntil } from 'cloudflare:workers';
 
+import type { Dictionary } from '#lib/types.js';
+import { getWordRecognition } from '#lib/util.js';
+
 // NOTE: bump if the cache shape ever changes
-const CACHE_PREFIX = 'https://nimi.li/_cache/v2/';
+const CACHE_PREFIX = 'https://nimi.li/_cache/v3/';
 
 // stale while revalidate
 const EDGE_FRESH_MS = 60 * 60 * 1000;
@@ -17,7 +20,7 @@ const EDGE_TTL_SECONDS = 7 * 24 * 60 * 60;
 type Cached<T> = { data: T; lastUpdated: number };
 
 const MEMORY_TTL = 5 * 60 * 1000;
-const MEMORY_MAX_ENTRIES = 40;
+const MEMORY_MAX_ENTRIES = 20;
 
 const memory = new Map<string, { data: unknown; expires: number }>();
 
@@ -139,97 +142,76 @@ async function makeCachedRequest<T>(key: string, fetchData: () => Promise<T>) {
 	return data;
 }
 
-type RequestEvent = {
-	fetch: typeof globalThis.fetch;
-};
+const api = client({ baseUrl: PUBLIC_BASE_URL });
 
-export async function getWords({
-	fetch,
-	lang
-}: RequestEvent & { lang: string }) {
-	return makeCachedRequest(`words:${lang}`, () =>
-		client({ fetch, baseUrl: PUBLIC_BASE_URL })
-			.v2.words.$get({ query: { lang } })
-			.then(ensureOk)
-			.then((res) => res.json())
-	);
+async function json<T>(
+	request: Promise<Parameters<typeof ensureOk>[0] & { json(): Promise<T> }>
+) {
+	return ensureOk(await request).json();
 }
 
-export async function getGlyphs({
-	fetch,
-	lang
-}: RequestEvent & { lang: string }) {
-	return makeCachedRequest(`glyphs:${lang}`, () =>
-		client({ fetch, baseUrl: PUBLIC_BASE_URL })
-			.v2.glyphs.$get({ query: { lang } })
-			.then(ensureOk)
-			.then((res) => res.json())
-	);
-}
+export function getDictionary(lang: string) {
+	return makeCachedRequest(`dictionary:${lang}`, async () => {
+		const query = { lang };
+		const [words, sandboxWords, glyphs, sandboxGlyphs, lipamanka] =
+			await Promise.all([
+				json(api.v2.words.$get({ query })),
+				json(api.v2.sandbox.words.$get({ query })),
+				json(api.v2.glyphs.$get({ query })),
+				json(api.v2.sandbox.glyphs.$get({ query })),
+				getLipamanka().catch((e) => {
+					console.error('lipamanka failed', e);
+					return {} as Record<string, string>;
+				})
+			]);
 
-export async function getSandboxWords({
-	fetch,
-	lang
-}: RequestEvent & { lang: string }) {
-	return makeCachedRequest(`sandbox_words:${lang}`, () =>
-		client({ fetch, baseUrl: PUBLIC_BASE_URL })
-			.v2.sandbox.words.$get({ query: { lang } })
-			.then(ensureOk)
-			.then((res) => res.json())
-	);
-}
+		const wordGlyphs = Object.groupBy(
+			Object.values({ ...glyphs, ...sandboxGlyphs }).sort(
+				(a, b) => getWordRecognition(b) - getWordRecognition(a)
+			),
+			(glyph) => glyph.word_id
+		);
 
-export async function getSandboxGlyphs({
-	fetch,
-	lang
-}: RequestEvent & { lang: string }) {
-	return makeCachedRequest(`sandbox_glyphs:${lang}`, () =>
-		client({ fetch, baseUrl: PUBLIC_BASE_URL })
-			.v2.sandbox.glyphs.$get({ query: { lang } })
-			.then(ensureOk)
-			.then((res) => res.json())
-	);
-}
+		const dictionary: Dictionary = {};
 
-export async function getLukaPonaSigns({
-	fetch,
-	lang
-}: RequestEvent & { lang: string }) {
-	return makeCachedRequest(`luka_pona_signs:${lang}`, () =>
-		client({ fetch, baseUrl: PUBLIC_BASE_URL })
-			.v2.luka_pona.signs.$get({
-				query: { lang }
-			})
-			.then(ensureOk)
-			.then((res) => res.json())
-	);
-}
-
-export async function getLipamanka({ fetch }: RequestEvent) {
-	return makeCachedRequest('lipamanka', async () => {
-		const rawText = await fetch('https://lipamanka.gay/essays/dictionary')
-			.then(ensureOk)
-			.then((res) => res.text());
-
-		const re =
-			/<details(?: open)?>\s*?<summary id="([^"]+)">.*?<\/summary>\s*([\s\S]*?)\s*<\/details>/g;
-
-		const words: Record<string, string> = {};
-
-		let match: RegExpExecArray | null;
-		while ((match = re.exec(rawText))) {
-			const [, word, definition] = match;
-
-			if (word === 'mije-and-meli') {
-				words['mije'] = words['meli'] = definition;
-			}
-
-			words[word] = definition;
+		for (const word of Object.values({ ...words, ...sandboxWords })) {
+			dictionary[word.id] = {
+				...word,
+				glyphs: wordGlyphs[word.id] ?? [],
+				lipamanka: lipamanka[word.id]
+			};
 		}
 
-		return words;
-	}).catch((e) => {
-		console.error('lipamanka failed', e);
-		return {} as Record<string, string>;
+		return dictionary;
 	});
+}
+
+export function getLukaPonaSigns(lang: string) {
+	return makeCachedRequest(`luka_pona_signs:${lang}`, () =>
+		json(api.v2.luka_pona.signs.$get({ query: { lang } }))
+	);
+}
+
+async function getLipamanka() {
+	const rawText = await fetch('https://lipamanka.gay/essays/dictionary')
+		.then(ensureOk)
+		.then((res) => res.text());
+
+	const re =
+		/<details(?: open)?>\s*?<summary id="([^"]+)">.*?<\/summary>\s*([\s\S]*?)\s*<\/details>/g;
+
+	const words: Record<string, string> = {};
+
+	let match: RegExpExecArray | null;
+	while ((match = re.exec(rawText))) {
+		const [, word, definition] = match;
+
+		if (word === 'mije-and-meli') {
+			words['mije'] = words['meli'] = definition;
+		}
+
+		words[word] = definition;
+	}
+
+	return words;
 }

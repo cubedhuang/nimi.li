@@ -4,7 +4,6 @@
 	import type { DictionaryWord } from '#lib/types.js';
 
 	import { focusFirstElement } from '#lib/actions/focusFirstElement.js';
-	import { dictionaryUrl } from '#lib/dictionary.js';
 	import { filter } from '#lib/search.js';
 	import { getSettings, type SortingMethod } from '#lib/settings/index.js';
 	import {
@@ -99,7 +98,7 @@
 		rel="preload"
 		as="fetch"
 		crossorigin="anonymous"
-		href={dictionaryUrl(page.data.lang)}
+		href="/internal/api/words/{page.data.lang}"
 	/>
 </svelte:head>
 
