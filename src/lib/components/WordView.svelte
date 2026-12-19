@@ -76,6 +76,7 @@
 	let selectedWord = $state<ListWord | null>(null);
 
 	const OPEN_GRACE_MS = 200;
+	const EAGER_WORDS = 24;
 
 	let pendingWordId: string | null = null;
 	async function selectWord(word: ListWord) {
@@ -273,10 +274,11 @@
 		class="grid divide-y rounded-lg border-2 bg-card"
 		class:hidden={!filteredWords.length}
 	>
-		{#each filteredWords as word (word.id)}
+		{#each filteredWords as word, i (word.id)}
 			<WordEntry
 				{word}
 				glyphs={glyphs[word.id]}
+				eager={i < EAGER_WORDS}
 				onclick={() => selectWord(word)}
 			/>
 		{/each}
@@ -287,10 +289,11 @@
 		class:hidden={!filteredWords.length}
 	>
 		<div class="-mr-px -mb-px grid grid-cols-fill-40">
-			{#each filteredWords as word (word.id)}
+			{#each filteredWords as word, i (word.id)}
 				<WordGlyphEntry
 					{word}
 					glyphs={glyphs[word.id]}
+					eager={i < EAGER_WORDS}
 					onclick={() => selectWord(word)}
 				/>
 			{/each}
@@ -298,20 +301,22 @@
 	</div>
 {:else if settings.viewMode === 'detailed'}
 	<div class="grid grid-cols-fill-144 gap-2">
-		{#each filteredWords as word (word.id)}
+		{#each filteredWords as word, i (word.id)}
 			<WordSpaceDetailed
 				{word}
 				glyphs={glyphs[word.id]}
+				eager={i < EAGER_WORDS}
 				onclick={() => selectWord(word)}
 			/>
 		{/each}
 	</div>
 {:else}
 	<div class="grid grid-cols-fill-64 gap-2">
-		{#each filteredWords as word (word.id)}
+		{#each filteredWords as word, i (word.id)}
 			<WordSpace
 				{word}
 				glyphs={glyphs[word.id]}
+				eager={i < EAGER_WORDS}
 				onclick={() => selectWord(word)}
 			/>
 		{/each}

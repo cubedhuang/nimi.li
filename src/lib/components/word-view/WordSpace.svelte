@@ -13,10 +13,11 @@
 	interface Props {
 		word: ListWord;
 		glyphs: ListGlyph[] | undefined;
+		eager?: boolean;
 		onclick?: () => void;
 	}
 
-	const { word, glyphs, onclick }: Props = $props();
+	const { word, glyphs, eager, onclick }: Props = $props();
 	const settings = getSettings();
 </script>
 
@@ -39,7 +40,7 @@
 						alt={glyph.id}
 						width="32"
 						height="32"
-						loading="lazy"
+						loading={eager ? 'eager' : 'lazy'}
 						decoding="async"
 						class="h-8 w-8 invertible"
 					/>
@@ -59,7 +60,7 @@
 				alt="{word.word} sitelen sitelen"
 				width="40"
 				height="40"
-				loading="lazy"
+				loading={eager ? 'eager' : 'lazy'}
 				decoding="async"
 				class="float-right ml-2 h-10 w-10 shrink-0 invertible"
 			/>
