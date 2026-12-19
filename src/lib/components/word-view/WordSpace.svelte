@@ -28,8 +28,7 @@
 			>
 				{#each getShownGlyphs(word, glyphs) as glyph (glyph.id)}
 					<img
-						src={glyph.svg}
-						crossorigin="anonymous"
+						src="/internal/api/glyph/{glyph.id}.svg"
 						alt={glyph.id}
 						width="32"
 						height="32"

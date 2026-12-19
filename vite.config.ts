@@ -39,7 +39,12 @@ export default defineConfig({
 				routes: {
 					include: ['/*'],
 					// wildcard instead of a new rule because otherwise we run out of exclude rules on Cloudflare
-					exclude: ['<build>', '<files>', '/internal/api/ss/*']
+					exclude: [
+						'<build>',
+						'<files>',
+						'/internal/api/ss/*',
+						'/internal/api/glyph/*'
+					]
 				}
 			})
 		})

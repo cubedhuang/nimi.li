@@ -42,7 +42,6 @@ export function toListGlyph(glyph: Glyph): ListGlyph {
 	return {
 		id: glyph.id,
 		word_id: glyph.word_id,
-		usage_category: glyph.usage_category,
-		svg: glyph.svg
+		usage_category: glyph.usage_category
 	};
 }

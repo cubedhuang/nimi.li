@@ -35,10 +35,7 @@ export type ListWord = Pick<
 	pu_search?: string;
 };
 
-export type ListGlyph = Pick<
-	Glyph,
-	'id' | 'word_id' | 'usage_category' | 'svg'
->;
+export type ListGlyph = Pick<Glyph, 'id' | 'word_id' | 'usage_category'>;
 
 export type WordDetail = Pick<
 	Word,

@@ -35,8 +35,7 @@
 	{#if settings.sitelenMode === 'pona'}
 		{#if glyphs?.length}
 			<img
-				src={glyphs[0].svg}
-				crossorigin="anonymous"
+				src="/internal/api/glyph/{glyphs[0].id}.svg"
 				alt={glyphs[0].id}
 				width="24"
 				height="24"

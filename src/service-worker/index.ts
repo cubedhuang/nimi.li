@@ -4,32 +4,9 @@ import { resolve } from '$app/paths';
 import { self } from '$app/service-worker';
 
 const CACHE = `cache-${version}`;
-const GLYPH_CACHE = 'glyphs';
 const ASSETS: string[] = [...immutable, ...assets]
 	.map((asset) => resolve(asset.path as string))
 	.filter((file) => !/\.woff2?$/.test(file));
-
-const GLYPH_ORIGIN = 'https://raw.githubusercontent.com';
-const GLYPH_PATH_PREFIX = '/lipu-linku/ijo/';
-
-function isGlyphRequest(url: URL) {
-	return (
-		url.origin === GLYPH_ORIGIN &&
-		url.pathname.startsWith(GLYPH_PATH_PREFIX)
-	);
-}
-
-async function revalidate(cache: Cache, request: Request) {
-	try {
-		const response = await fetch(request);
-
-		if (response.ok) {
-			await cache.put(request, response.clone());
-		}
-	} catch {
-		//
-	}
-}
 
 self.addEventListener('install', (event) => {
 	async function addFilesToCache() {
@@ -44,7 +21,7 @@ self.addEventListener('activate', (event) => {
 	async function deleteOldCaches() {
 		const keys = await caches.keys();
 
-		const old = keys.filter((key) => key !== CACHE && key !== GLYPH_CACHE);
+		const old = keys.filter((key) => key !== CACHE);
 
 		await Promise.all(old.map((key) => caches.delete(key)));
 	}
@@ -57,17 +34,9 @@ self.addEventListener('fetch', (event) => {
 
 	async function respond() {
 		const url = new URL(event.request.url);
-		const isGlyph = isGlyphRequest(url);
-		const cache = await caches.open(isGlyph ? GLYPH_CACHE : CACHE);
+		const cache = await caches.open(CACHE);
 
-		if (isGlyph) {
-			const response = await cache.match(event.request);
-
-			if (response) {
-				event.waitUntil(revalidate(cache, event.request));
-				return response;
-			}
-		} else if (ASSETS.includes(url.pathname)) {
+		if (ASSETS.includes(url.pathname)) {
 			const response = await cache.match(event.request);
 
 			if (response) {

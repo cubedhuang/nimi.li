@@ -38,8 +38,7 @@
 				{/if}
 			</figcaption>
 			<img
-				src={glyph.svg}
-				crossorigin="anonymous"
+				src="/internal/api/glyph/{glyph.id}.svg"
 				alt={glyph.id}
 				class="mt-2 h-12 w-12 invertible"
 			/>

@@ -1,3 +1,6 @@
 /internal/api/ss/*
   Content-Type: image/png
   Cache-Control: public, max-age=2592000
+
+/internal/api/glyph/*
+  Cache-Control: public, max-age=604800
