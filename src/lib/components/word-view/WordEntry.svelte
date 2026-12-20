@@ -4,7 +4,8 @@
 	import {
 		categoryTextColors,
 		getWordDisplayRecognition,
-		getWordRecognition
+		getWordRecognition,
+		isModifiedClick
 	} from '#lib/util.js';
 	import { getSettings } from '#lib/settings/index.js';
 	import { resolve } from '$app/paths';
@@ -22,8 +23,9 @@
 
 <a
 	href={resolve('/[nimi]', { nimi: word.id })}
-	data-sveltekit-preload-data="off"
+	data-sveltekit-preload-data="false"
 	onclick={(e) => {
+		if (isModifiedClick(e)) return;
 		e.preventDefault();
 		if (onclick) {
 			onclick();

@@ -9,8 +9,6 @@
 	const { data } = $props();
 	const settings = getSettings();
 
-	let search = $state('');
-
 	let books = $state(
 		bookNames.map((book) => ({
 			name: book,
@@ -36,7 +34,6 @@
 </p>
 
 <WordView
-	bind:search
 	words={Object.values(data.words)}
 	glyphs={data.glyphs}
 	bind:books

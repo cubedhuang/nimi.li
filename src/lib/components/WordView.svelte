@@ -31,7 +31,6 @@
 	import PencilIconMicro from './icons/PencilIconMicro.svelte';
 
 	interface Props {
-		search?: string;
 		words: ListWord[];
 		glyphs: Record<string, ListGlyph[]>;
 		books?: { name: Book; shown: boolean }[];
@@ -41,7 +40,6 @@
 	}
 
 	let {
-		search = $bindable(''),
 		words,
 		glyphs,
 		books = $bindable(),
@@ -50,6 +48,8 @@
 		isSandbox
 	}: Props = $props();
 	const settings = getSettings();
+
+	let search = $state(page.url.searchParams.get('q') ?? '');
 
 	const shownCategories = $derived(
 		settings.categories

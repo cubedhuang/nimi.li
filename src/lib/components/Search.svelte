@@ -58,7 +58,12 @@
 		? 'border-transparent bg-transparent'
 		: 'z-50 border-border bg-background shadow-md'}"
 >
-	<div class="relative">
+	<form
+		role="search"
+		class="relative"
+		data-sveltekit-reset="false"
+		data-sveltekit-replacestate
+	>
 		<MagnifyingGlassIcon
 			class="pointer-events-none absolute top-1/2 left-3 -translate-y-1/2 text-muted"
 			aria-hidden="true"
@@ -66,6 +71,7 @@
 
 		<input
 			type="search"
+			name="q"
 			autocapitalize="off"
 			{placeholder}
 			bind:value
@@ -83,6 +89,7 @@
 
 			{#if value}
 				<button
+					type="button"
 					transition:slide={{ axis: 'x', duration: 150 }}
 					class="pointer-events-auto ml-1 cursor-pointer rounded p-0.5 text-muted transition-colors hv:text-foreground"
 					onclick={() => {
@@ -104,7 +111,7 @@
 				</button>
 			{/if}
 		</div>
-	</div>
+	</form>
 </div>
 
 <style lang="postcss">

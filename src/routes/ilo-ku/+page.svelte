@@ -11,6 +11,7 @@
 	import Search from '#lib/components/Search.svelte';
 	import Meta from '#lib/components/Meta.svelte';
 	import { tick } from 'svelte';
+	import { page } from '$app/state';
 
 	const { data } = $props();
 
@@ -25,7 +26,7 @@
 		)
 	);
 
-	let search = $state('');
+	let search = $state(page.url.searchParams.get('q') ?? '');
 	let selectedCompound = $state<Compound | null>(null);
 
 	const fixedSearch = $derived(normalize(search));

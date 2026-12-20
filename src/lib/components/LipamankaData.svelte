@@ -70,7 +70,11 @@
 </h3>
 
 <div class:mt-1={space} class="lipamanka text-sm" use:fixLinks>
-	<div class:line-clamp-6={!expanded} bind:this={contentDiv}>
+	<div
+		class="noscript:line-clamp-none"
+		class:line-clamp-6={!expanded}
+		bind:this={contentDiv}
+	>
 		<!-- eslint-disable-next-line svelte/no-at-html-tags -->
 		{@html content}
 	</div>

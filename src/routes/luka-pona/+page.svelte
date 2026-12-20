@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { tick } from 'svelte';
+	import { page } from '$app/state';
 	import type { PageData } from './$types';
 
 	import { focusFirstElement } from '#lib/actions/focusFirstElement.js';
@@ -23,7 +24,7 @@
 
 	const signs = $derived(data.signs);
 
-	let search = $state('');
+	let search = $state(page.url.searchParams.get('q') ?? '');
 	let selectedSign = $state<SignData | null>(null);
 
 	const genericFilteredSigns = $derived(

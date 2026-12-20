@@ -11,6 +11,9 @@ export function getOwn<T>(
 	return Object.hasOwn(record, key) ? record[key] : undefined;
 }
 
+export const isModifiedClick = (e: MouseEvent) =>
+	e.metaKey || e.ctrlKey || e.shiftKey || e.altKey;
+
 export const normalize = (str: string) =>
 	str
 		.normalize('NFD')

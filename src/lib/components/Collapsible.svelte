@@ -15,7 +15,11 @@
 	let button = $state<HTMLButtonElement | undefined>();
 </script>
 
-<p class:line-clamp-2={!expanded} class={className} bind:this={p}>
+<p
+	class:line-clamp-2={!expanded}
+	class={['noscript:line-clamp-none', className]}
+	bind:this={p}
+>
 	{@render children()}
 </p>
 
