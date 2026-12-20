@@ -16,7 +16,12 @@ export async function load({ locals }) {
 		} else {
 			signs[sign.definition] = {
 				id: sign.definition,
-				words: sign.definition.split(', ').map((w) => words[w]),
+				words: sign.definition.split(', ').map((w) => {
+					// reduce page size
+					// eslint-disable-next-line @typescript-eslint/no-unused-vars
+					const { glyphs, lipamanka, ...word } = words[w];
+					return word;
+				}),
 				signs: [sign]
 			};
 		}
