@@ -1,6 +1,6 @@
 # nimi.li &ndash; Toki Pona Dictionary
 
-[**nimi.li**](https://nimi.li) is an interactive dictionary for the constructed language [Toki Pona](https://tokipona.net), using data from [sona Linku](https://linku.la/about/) and the [public subset of _Toki Pona Dictionary_](https://tokipona.org/compounds.txt).
+[**nimi.li**](https://nimi.li) is an interactive dictionary for the constructed language [Toki Pona](https://tokipona.net), using data from [sona Linku](https://github.com/lipu-linku/sona) and the [public subset of _Toki Pona Dictionary_](https://tokipona.org/compounds.txt).
 
 <table>
     <tr>
