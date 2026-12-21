@@ -119,6 +119,7 @@
 
 			<div role="group" aria-label="font" class="mt-2 grid gap-1 text-sm">
 				<FontOption value="font-sans" name="Inter" />
+				<FontOption value="font-system" name="System" />
 				<FontOption
 					value="font-atkinson"
 					name="Atkinson Hyperlegible Next"

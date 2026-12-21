@@ -40,6 +40,7 @@ export function isDarkTheme(theme: Theme): boolean {
 
 export const fonts = [
 	'font-sans',
+	'font-system',
 	'font-serif',
 	'font-iosevka',
 	'font-mono',
