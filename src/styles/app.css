@@ -21,6 +21,7 @@
 	--color-card-foreground: var(--card-foreground);
 
 	--font-sans: 'Inter', sans-serif;
+	--font-system: system-ui, sans-serif;
 	--font-serif: 'SourceSerif', serif;
 	--font-mono: 'IBM Plex Mono', monospace;
 	--font-iosevka: 'Iosevka Aile', monospace;
@@ -164,6 +165,7 @@
 	}
 
 	.font-sans,
+	.font-system,
 	.font-serif,
 	.font-mono,
 	.font-dyslexic,
