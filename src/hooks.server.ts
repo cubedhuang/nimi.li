@@ -1,6 +1,7 @@
 import { redirect } from '@sveltejs/kit';
 import languages from 'virtual:languages';
 
+import { trackSettings } from '#lib/server/analytics.js';
 import { negotiateLanguage } from '#lib/server/language.js';
 import {
 	SETTINGS_COOKIE,
@@ -60,6 +61,8 @@ export async function handle({ event, resolve }) {
 		transformPageChunk: ({ html }) =>
 			html.replace('<html', `<html ${htmlAppearanceAttributes(settings)}`)
 	});
+
+	trackSettings(event, response, settings);
 
 	const { serverTimings } = event.locals;
 	if (serverTimings.length) {

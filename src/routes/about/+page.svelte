@@ -124,13 +124,15 @@
 	</div>
 
 	<div class="box">
-		<h2>{t('ante', 'differences')}</h2>
-
+		<h2>{t('nanpa', 'analytics')}</h2>
 		<p>
 			{t(
-				'ijo mute a lipu li tan sona Linku. taso, mi wan e sona Linku e sona lipamanka la jan li ken lukin e ona tu kepeken lipu wan. (lipamanka li ken e ni.)',
-				"Almost all data on this website is directly from sona Linku. However, I'm also scraping lipamanka's semantic space dictionary (with permission) to make the entries immediately available here."
+				'mi wile sona e ni: jan li kepeken nasin seme lon lipu? mi nanpa e nasin sina li awen e nanpa kulupu taso. sina kin a li ken lukin e',
+				'I would like to know what settings users use most, so I keep aggregate counts of settings. Anyone can'
 			)}
+			<Link href="/analytics"
+				>{t('sona nanpa', 'view analytics here')}</Link
+			>!
 		</p>
 	</div>
 </div>

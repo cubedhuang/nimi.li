@@ -8,3 +8,8 @@ compatibility_flags = ["nodejs_compat"]
 NODE_VERSION = "24"
 PNPM_VERSION = "9"
 PUBLIC_BASE_URL = "https://api.linku.la/"
+
+[[d1_databases]]
+binding = "ANALYTICS"
+database_name = "nimi-li-analytics"
+database_id = "bb6208fd-dc30-4c78-a838-5bd4549c1d21"
