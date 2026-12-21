@@ -17,6 +17,9 @@ export function trackSettings(
 	const day = dayKey(now);
 	if (
 		db &&
+		// nthTime set by saved cookie updated with JS so this should be
+		// a pretty good filter for bots
+		settings.nthTime >= 1 &&
 		event.request.method === 'GET' &&
 		response.ok &&
 		response.headers.get('content-type')?.startsWith('text/html') &&
