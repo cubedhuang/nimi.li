@@ -20,7 +20,7 @@
 	key={(compound) => compound.compound}
 	onclose={(data) => onclose(data.compound)}
 >
-	{#snippet children(compound)}
+	{#snippet header(compound)}
 		<div class="flex">
 			<h2 class="text-2xl">{compound.compound}</h2>
 
@@ -44,7 +44,9 @@
 				</button>
 			</div>
 		</div>
+	{/snippet}
 
+	{#snippet children(compound)}
 		<p class="font-pona text-4xl">
 			{compound.glyphs?.join(' ') || compound.compound}
 		</p>

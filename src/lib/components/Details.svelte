@@ -9,6 +9,7 @@
 		key: (value: T) => string;
 		onclose?: (previous: ReturnType<typeof $state.snapshot<T>>) => void;
 		padding?: boolean;
+		header?: Snippet<[T]>;
 		children: Snippet<[T]>;
 	}
 
@@ -17,6 +18,7 @@
 		key,
 		onclose,
 		padding = true,
+		header,
 		children
 	}: Props = $props();
 
@@ -42,14 +44,34 @@
 		transition:flyAndScale={{ y: 16, start: 0.975 }}
 	>
 		{#key key(value)}
+			{let scrolled = $state(false)}
+
 			<div
 				use:focusFirstElement
 				transition:flyAndScale={{ y: 16, start: 0.975 }}
-				class="absolute right-0 bottom-0 left-0 max-h-[75vh] overflow-y-auto overscroll-contain border-t-2 border-contrast bg-card shadow-[0_-8px_24px_rgb(0_0_0/0.15)]
+				class="absolute right-0 bottom-0 left-0 flex max-h-[75vh] flex-col overflow-hidden border-t-2 border-contrast bg-card shadow-[0_-8px_24px_rgb(0_0_0/0.15)]
 					md:right-4 md:bottom-4 md:left-auto md:max-h-[min(40rem,100vh-2rem)] md:w-xl md:rounded-lg md:border-2 md:shadow-xl"
-				class:p-6={padding}
 			>
-				{@render children(value)}
+				{#if header}
+					<div
+						class={[
+							'z-10 -mb-2 shrink-0 border-b-2 px-6 pt-6 pb-1.5',
+							scrolled ? 'bg-card' : 'border-transparent'
+						]}
+					>
+						{@render header(value)}
+					</div>
+				{/if}
+
+				<div
+					class={[
+						'min-h-0 overflow-y-auto overscroll-contain',
+						padding && (header ? 'px-6 pb-6' : 'p-6')
+					]}
+					onscroll={(e) => (scrolled = e.currentTarget.scrollTop > 0)}
+				>
+					{@render children(value)}
+				</div>
 			</div>
 		{/key}
 	</div>

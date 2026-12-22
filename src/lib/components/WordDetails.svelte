@@ -48,14 +48,29 @@
 	key={(word) => word.id}
 	onclose={(word) => onclose(word.id)}
 >
-	{#snippet children(word)}
+	{#snippet header(word)}
 		{@const detail = details[word.id]}
 		{@const audioUrl = detail?.audio[0]?.link}
 
-		<div class="flex items-end">
-			<h2 lang="tok" class="text-2xl">{word.word}</h2>
+		<span
+			class="pointer-events-none absolute -top-4 -left-4 rounded-full p-4 {categoryBackgroundColors[
+				word.usage_category
+			]}"
+			aria-hidden="true"
+		></span>
 
-			<div class="ml-auto flex items-center gap-1">
+		<div class="flex items-end">
+			<h2
+				lang="tok"
+				class={[
+					'min-w-0 text-2xl wrap-break-word',
+					word.word.length > 12 && 'max-sm:text-xl'
+				]}
+			>
+				{word.word}
+			</h2>
+
+			<div class="ml-auto flex shrink-0 items-center gap-1">
 				<a
 					href={resolve('/[nimi]', { nimi: word.id })}
 					class="interactable px-2 py-1"
@@ -110,6 +125,10 @@
 				</button>
 			</div>
 		</div>
+	{/snippet}
+
+	{#snippet children(word)}
+		{@const detail = details[word.id]}
 
 		<p class="text-muted">
 			<WordUsageSummary {word} />
@@ -287,11 +306,5 @@
 				</p>
 			{/each}
 		{/if}
-
-		<span
-			class="absolute -top-4 -left-4 rounded-full p-4 {categoryBackgroundColors[
-				word.usage_category
-			]}"
-		></span>
 	{/snippet}
 </Details>
